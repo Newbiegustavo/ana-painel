@@ -144,7 +144,7 @@ function tabelaObs(o){const all=o.obs||[],soltas=all.filter(x=>x.fonte!=="zoom"&
     return `<tr><td>${mk(f,10)} ${f}</td><td colspan="2" class="small">${z.length} pontos de ${dm(ds[0])} a ${dm(ds[ds.length-1])}${vs.length?` · menor ${R(Math.min(...vs))}`:""}</td><td></td><td></td></tr>`};
   if(!all.length)return `<p class="small soft">Sem observações nos últimos 180 dias.</p>`;
   return `<table class="obs"><tr><th>Fonte</th><th>Loja</th><th>À vista</th><th>Parcelado</th><th>Data</th></tr>
-  ${soltas.map(x=>`<tr><td>${mk(x.fonte,10)} ${esc(x.fonte)}</td><td>${esc(x.loja||"")}${x.estoque===false?' <span class="soft">· esgotado</span>':""}${x.desconto_anunciado?' <span class="soft">· anuncia desconto</span>':""}</td><td class="num">${x.vista!=null?R(x.vista):"—"}</td><td class="num small">${x.parc?esc(x.parc.n)+"x "+R(x.parc.v):"—"}</td><td>${dm(x.data)}</td></tr>`).join("")}
+  ${soltas.map(x=>`<tr><td>${mk(x.fonte,10)} ${esc(x.fonte)}</td><td>${esc(x.loja||"")}${x.via?` <span class="soft">· visto no ${esc(x.via)}</span>`:""}${x.estoque===false?' <span class="soft">· esgotado</span>':""}${x.desconto_anunciado?' <span class="soft">· anuncia desconto</span>':""}</td><td class="num">${x.vista!=null?R(x.vista):"—"}</td><td class="num small">${x.parc?esc(x.parc.n)+"x "+R(x.parc.v):"—"}</td><td>${dm(x.data)}</td></tr>`).join("")}
   ${resumo("zoom")}${resumo("antigo")}</table>`}
 
 // ---------- qualidade ----------
