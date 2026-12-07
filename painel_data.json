@@ -369,9 +369,9 @@
           "melhor_preco": 3672.57,
           "loja": "zoom",
           "melhor_marca": "coletor",
-          "melhor_vendedor": "Magazine Luiza",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "melhor_vendedor": null,
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "ok",
             "hz_nativo_min": "ok",
@@ -556,6 +556,10 @@
             [
               "2026-12-06",
               3672.57
+            ],
+            [
+              "2026-12-07",
+              3672.57
             ]
           ],
           "serie_por_fonte": {
@@ -579,9 +583,18 @@
               [
                 "2026-12-06",
                 3672.57
+              ],
+              [
+                "2026-12-07",
+                3672.57
               ]
             ],
-            "amazon_firecrawl": [],
+            "amazon_firecrawl": [
+              [
+                "2026-12-07",
+                3751.55
+              ]
+            ],
             "pc": [
               [
                 "2026-10-24",
@@ -770,28 +783,8 @@
             "firecrawl"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
-              {
-                "vendedor": "Magazine Luiza",
-                "preco_vista": 3672.57,
-                "preco_parcelado": 3949.0,
-                "parcelas": 10,
-                "marketplace": "nao",
-                "loja": "zoom",
-                "url": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
-                "marca": "coletor"
-              },
-              {
-                "vendedor": "Magazine Luiza",
-                "preco_vista": 3672.57,
-                "preco_parcelado": 3949.0,
-                "parcelas": 10,
-                "marketplace": "nao",
-                "loja": "buscape",
-                "url": "https://www.buscape.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
-                "marca": "coletor"
-              },
               {
                 "vendedor": "desconhecido",
                 "preco_vista": 3672.57,
@@ -803,6 +796,16 @@
                 "marca": "coletor"
               },
               {
+                "vendedor": "Magalu.",
+                "preco_vista": 3751.55,
+                "preco_parcelado": 3949.0,
+                "parcelas": 12,
+                "marketplace": "sim",
+                "loja": "amazon",
+                "url": "https://www.amazon.com.br/dp/B0F7JZMVKF",
+                "marca": "amazon_firecrawl"
+              },
+              {
                 "vendedor": "Magazine Luiza",
                 "preco_vista": 3751.55,
                 "preco_parcelado": 3949.0,
@@ -810,26 +813,6 @@
                 "marketplace": "sim",
                 "loja": "americanas",
                 "url": "https://www.americanas.com.br/smart-tv-55--tcl-4k-uhd-miniled-55c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb-8296688/p",
-                "marca": "coletor"
-              },
-              {
-                "vendedor": "KaBuM!",
-                "preco_vista": 3949.0,
-                "preco_parcelado": 3949.0,
-                "parcelas": 10,
-                "marketplace": "nao",
-                "loja": "zoom",
-                "url": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
-                "marca": "coletor"
-              },
-              {
-                "vendedor": "KaBuM!",
-                "preco_vista": 3949.0,
-                "preco_parcelado": 3949.0,
-                "parcelas": 10,
-                "marketplace": "nao",
-                "loja": "buscape",
-                "url": "https://www.buscape.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
                 "marca": "coletor"
               },
               {
@@ -2164,6 +2147,7 @@
           },
           "aviso": null,
           "sem_oferta": [
+            "amazon",
             "kabum"
           ],
           "dossie": {
@@ -2329,6 +2313,7 @@
           },
           "aviso": null,
           "sem_oferta": [
+            "amazon",
             "fastshop",
             "zoom"
           ],
@@ -3668,9 +3653,9 @@
           "melhor_preco": 3833.46,
           "loja": "zoom",
           "melhor_marca": "coletor",
-          "melhor_vendedor": "Magazine Luiza",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "melhor_vendedor": null,
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "ok",
             "hz_nativo_min": "ok",
@@ -3751,6 +3736,10 @@
             [
               "2026-12-06",
               3833.46
+            ],
+            [
+              "2026-12-07",
+              3833.46
             ]
           ],
           "serie_por_fonte": {
@@ -3826,6 +3815,10 @@
               [
                 "2026-12-06",
                 3833.46
+              ],
+              [
+                "2026-12-07",
+                3833.46
               ]
             ],
             "amazon_firecrawl": [],
@@ -3858,18 +3851,8 @@
             "firecrawl"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
-              {
-                "vendedor": "Magazine Luiza",
-                "preco_vista": 3833.46,
-                "preco_parcelado": 4122.0,
-                "parcelas": 10,
-                "marketplace": "nao",
-                "loja": "zoom",
-                "url": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
-                "marca": "coletor"
-              },
               {
                 "vendedor": "desconhecido",
                 "preco_vista": 3833.46,
@@ -3877,16 +3860,6 @@
                 "parcelas": 10,
                 "marketplace": "nao",
                 "loja": "magalu",
-                "url": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
-                "marca": "coletor"
-              },
-              {
-                "vendedor": "Amazon",
-                "preco_vista": 4122.0,
-                "preco_parcelado": null,
-                "parcelas": null,
-                "marketplace": "nao",
-                "loja": "zoom",
                 "url": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
                 "marca": "coletor"
               },
@@ -3905,7 +3878,9 @@
             "pc": []
           },
           "aviso": null,
-          "sem_oferta": [],
+          "sem_oferta": [
+            "amazon"
+          ],
           "dossie": {
             "resumo": "Passa todos os requisitos. Sem histórico, ainda não dá nota; R$ 3.998,07 no Magalu.",
             "exigencias": [
@@ -4322,6 +4297,7 @@
           },
           "aviso": null,
           "sem_oferta": [
+            "amazon",
             "zoom"
           ],
           "dossie": {
@@ -4427,8 +4403,8 @@
           "loja": "amazon",
           "melhor_marca": "amazon_firecrawl",
           "melhor_vendedor": "Amazon.com.br",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "ok",
             "hz_nativo_min": "ok",
@@ -4445,6 +4421,10 @@
             [
               "2026-12-06",
               5716.13
+            ],
+            [
+              "2026-12-07",
+              5716.13
             ]
           ],
           "serie_por_fonte": {
@@ -4452,6 +4432,10 @@
             "amazon_firecrawl": [
               [
                 "2026-12-06",
+                5716.13
+              ],
+              [
+                "2026-12-07",
                 5716.13
               ]
             ],
@@ -4467,7 +4451,7 @@
             "valor": 5716.13,
             "fonte": "coletor",
             "loja": "amazon",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 5
           },
           "historico_curto": false,
@@ -4483,7 +4467,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Amazon.com.br",
@@ -4894,12 +4878,12 @@
             "entrada": "2026-12-03",
             "nova": false
           },
-          "melhor_preco": 2728.84,
+          "melhor_preco": 2821.4,
           "loja": "amazon",
           "melhor_marca": "amazon_firecrawl",
           "melhor_vendedor": "Loja Gazin",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "ok",
             "hz_nativo_min": "?",
@@ -4916,6 +4900,10 @@
             [
               "2026-12-06",
               2728.84
+            ],
+            [
+              "2026-12-07",
+              2821.4
             ]
           ],
           "serie_por_fonte": {
@@ -4924,6 +4912,10 @@
               [
                 "2026-12-06",
                 2728.84
+              ],
+              [
+                "2026-12-07",
+                2821.4
               ]
             ],
             "pc": [
@@ -4947,19 +4939,19 @@
             "limite": 3001.72,
             "origem": "10% sobre o menor"
           },
-          "excepcional": true,
+          "excepcional": false,
           "desconto_real": null,
           "fontes_usadas": [
             "alexandria",
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Loja Gazin",
-                "preco_vista": 2728.84,
-                "preco_parcelado": 2877.34,
+                "preco_vista": 2821.4,
+                "preco_parcelado": 2969.9,
                 "parcelas": 12,
                 "marketplace": "sim",
                 "loja": "amazon",
@@ -5516,8 +5508,8 @@
           "loja": "zoom",
           "melhor_marca": "coletor",
           "melhor_vendedor": null,
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -5686,6 +5678,10 @@
             [
               "2026-12-06",
               2699.0
+            ],
+            [
+              "2026-12-07",
+              2699.0
             ]
           ],
           "serie_por_fonte": {
@@ -5849,6 +5845,10 @@
               [
                 "2026-12-06",
                 2699.0
+              ],
+              [
+                "2026-12-07",
+                2699.0
               ]
             ],
             "amazon_firecrawl": [],
@@ -5874,7 +5874,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "desconhecido",
@@ -6002,8 +6002,8 @@
           "loja": "zoom",
           "melhor_marca": "coletor",
           "melhor_vendedor": null,
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6116,6 +6116,10 @@
             [
               "2026-12-06",
               2499.0
+            ],
+            [
+              "2026-12-07",
+              2499.0
             ]
           ],
           "serie_por_fonte": {
@@ -6223,6 +6227,10 @@
               [
                 "2026-12-06",
                 2499.0
+              ],
+              [
+                "2026-12-07",
+                2499.0
               ]
             ],
             "amazon_firecrawl": [],
@@ -6248,7 +6256,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "desconhecido",
@@ -6299,8 +6307,8 @@
           "loja": "carrefour",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Carrefour",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6313,12 +6321,20 @@
             [
               "2026-12-06",
               2849.05
+            ],
+            [
+              "2026-12-07",
+              2849.05
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2849.05
+              ],
+              [
+                "2026-12-07",
                 2849.05
               ]
             ],
@@ -6330,7 +6346,7 @@
             "valor": 2849.05,
             "fonte": "coletor",
             "loja": "carrefour",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -6345,7 +6361,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Carrefour",
@@ -6386,12 +6402,12 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": 3766.39,
-          "loja": "kabum",
+          "melhor_preco": 3799.05,
+          "loja": "carrefour",
           "melhor_marca": "coletor",
-          "melhor_vendedor": "LOJAS COLOMBO",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "melhor_vendedor": "Carrefour",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6404,6 +6420,10 @@
             [
               "2026-12-06",
               3766.39
+            ],
+            [
+              "2026-12-07",
+              3799.05
             ]
           ],
           "serie_por_fonte": {
@@ -6411,6 +6431,10 @@
               [
                 "2026-12-06",
                 3766.39
+              ],
+              [
+                "2026-12-07",
+                3799.05
               ]
             ],
             "amazon_firecrawl": [],
@@ -6430,24 +6454,14 @@
             "limite": 4143.03,
             "origem": "10% sobre o menor"
           },
-          "excepcional": true,
+          "excepcional": false,
           "desconto_real": null,
           "fontes_usadas": [
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
-              {
-                "vendedor": "LOJAS COLOMBO",
-                "preco_vista": 3766.39,
-                "preco_parcelado": 4184.88,
-                "parcelas": 10,
-                "marketplace": "sim",
-                "loja": "kabum",
-                "url": "https://www.kabum.com.br/produto/1071517/smart-tv-samsung-un65m75hagxzd-65-mini-led-4k-preto-bivolt",
-                "marca": "coletor"
-              },
               {
                 "vendedor": "Carrefour",
                 "preco_vista": 3799.05,
@@ -6456,6 +6470,16 @@
                 "marketplace": "nao",
                 "loja": "carrefour",
                 "url": "https://www.carrefour.com.br/produto/samsung-smart-tv-65-mini-led-4k-m75h-2027-vision-ai-companion-modo-futebol-xbox-cloud-gaming-canais-gratuitos-7-anos-de-atualizacao-340396979",
+                "marca": "coletor"
+              },
+              {
+                "vendedor": "LOJAS COLOMBO",
+                "preco_vista": 4394.3,
+                "preco_parcelado": 4882.56,
+                "parcelas": 10,
+                "marketplace": "sim",
+                "loja": "kabum",
+                "url": "https://www.kabum.com.br/produto/1071517/smart-tv-samsung-un65m75hagxzd-65-mini-led-4k-preto-bivolt",
                 "marca": "coletor"
               }
             ],
@@ -6487,8 +6511,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Magalu",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6501,12 +6525,20 @@
             [
               "2026-12-06",
               5099.0
+            ],
+            [
+              "2026-12-07",
+              5099.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5099.0
+              ],
+              [
+                "2026-12-07",
                 5099.0
               ]
             ],
@@ -6518,7 +6550,7 @@
             "valor": 5099.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -6533,7 +6565,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Magalu",
@@ -6574,8 +6606,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Lojas MM",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6588,12 +6620,20 @@
             [
               "2026-12-06",
               5259.9
+            ],
+            [
+              "2026-12-07",
+              5259.9
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5259.9
+              ],
+              [
+                "2026-12-07",
                 5259.9
               ]
             ],
@@ -6605,7 +6645,7 @@
             "valor": 5259.9,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -6620,7 +6660,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Lojas MM",
@@ -6661,8 +6701,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "FAST SHOP",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6675,12 +6715,20 @@
             [
               "2026-12-06",
               3560.8
+            ],
+            [
+              "2026-12-07",
+              3560.8
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                3560.8
+              ],
+              [
+                "2026-12-07",
                 3560.8
               ]
             ],
@@ -6692,7 +6740,7 @@
             "valor": 3560.8,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -6707,7 +6755,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "FAST SHOP",
@@ -6819,8 +6867,8 @@
           "loja": "carrefour",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Carrefour",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6833,12 +6881,20 @@
             [
               "2026-12-06",
               2944.05
+            ],
+            [
+              "2026-12-07",
+              2944.05
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2944.05
+              ],
+              [
+                "2026-12-07",
                 2944.05
               ]
             ],
@@ -6850,7 +6906,7 @@
             "valor": 2944.05,
             "fonte": "coletor",
             "loja": "carrefour",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -6865,7 +6921,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "miranda computação O Carrefour garante a sua compra.",
@@ -6888,16 +6944,6 @@
                 "marca": "coletor"
               },
               {
-                "vendedor": "Magalu",
-                "preco_vista": 3199.0,
-                "preco_parcelado": 3199.0,
-                "parcelas": 10,
-                "marketplace": "sim",
-                "loja": "kabum",
-                "url": "https://www.kabum.com.br/produto/1049021/smart-tv-lg-qned-mini-led-ai-4k-55-com-recurso-para-jogos-google-assistente-e-wi-fi-55qned70bsa-bivolt",
-                "marca": "coletor"
-              },
-              {
                 "vendedor": "taqi O Carrefour garante a sua compra.",
                 "preco_vista": 3216.9,
                 "preco_parcelado": null,
@@ -6905,6 +6951,16 @@
                 "marketplace": "sim",
                 "loja": "carrefour",
                 "url": "https://www.carrefour.com.br/produto/smart-tv-lg-55-polegadas-qned-mini-led-ai-4k-qned70-2026-340457487",
+                "marca": "coletor"
+              },
+              {
+                "vendedor": "MIRANDA",
+                "preco_vista": 3269.0,
+                "preco_parcelado": 3269.0,
+                "parcelas": 10,
+                "marketplace": "sim",
+                "loja": "kabum",
+                "url": "https://www.kabum.com.br/produto/1049021/smart-tv-lg-qned-mini-led-ai-4k-55-com-recurso-para-jogos-google-assistente-e-wi-fi-55qned70bsa-bivolt",
                 "marca": "coletor"
               }
             ],
@@ -7113,8 +7169,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Magalu",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7127,12 +7183,20 @@
             [
               "2026-12-06",
               5149.0
+            ],
+            [
+              "2026-12-07",
+              5149.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5149.0
+              ],
+              [
+                "2026-12-07",
                 5149.0
               ]
             ],
@@ -7144,7 +7208,7 @@
             "valor": 5149.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7159,7 +7223,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Magalu",
@@ -7200,8 +7264,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "TCL",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7214,12 +7278,20 @@
             [
               "2026-12-06",
               5497.2
+            ],
+            [
+              "2026-12-07",
+              5497.2
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5497.2
+              ],
+              [
+                "2026-12-07",
                 5497.2
               ]
             ],
@@ -7231,7 +7303,7 @@
             "valor": 5497.2,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7246,7 +7318,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "TCL",
@@ -7283,12 +7355,12 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": 3059.1,
+          "melhor_preco": 2359.39,
           "loja": "kabum",
           "melhor_marca": "coletor",
-          "melhor_vendedor": "WEBCONTINENTAL MARKETPLACE",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "melhor_vendedor": "NegociuN",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7301,6 +7373,10 @@
             [
               "2026-12-06",
               3059.1
+            ],
+            [
+              "2026-12-07",
+              2359.39
             ]
           ],
           "serie_por_fonte": {
@@ -7308,6 +7384,10 @@
               [
                 "2026-12-06",
                 3059.1
+              ],
+              [
+                "2026-12-07",
+                2359.39
               ]
             ],
             "amazon_firecrawl": [],
@@ -7315,16 +7395,16 @@
           },
           "min_60d": 3059.1,
           "referencia": {
-            "valor": 3059.1,
+            "valor": 2359.39,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
           "bom_preco": {
             "ok": true,
-            "limite": 3365.01,
+            "limite": 2595.33,
             "origem": "10% sobre o menor"
           },
           "excepcional": true,
@@ -7333,12 +7413,12 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
-                "vendedor": "WEBCONTINENTAL MARKETPLACE",
-                "preco_vista": 3059.1,
-                "preco_parcelado": 3399.0,
+                "vendedor": "NegociuN",
+                "preco_vista": 2359.39,
+                "preco_parcelado": 2509.99,
                 "parcelas": 10,
                 "marketplace": "sim",
                 "loja": "kabum",
@@ -7492,8 +7572,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "ELETRONICA SANTANA",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7506,12 +7586,20 @@
             [
               "2026-12-06",
               4461.85
+            ],
+            [
+              "2026-12-07",
+              4461.85
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                4461.85
+              ],
+              [
+                "2026-12-07",
                 4461.85
               ]
             ],
@@ -7523,7 +7611,7 @@
             "valor": 4461.85,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7538,7 +7626,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "ELETRONICA SANTANA",
@@ -7579,8 +7667,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Belmicro",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7593,12 +7681,20 @@
             [
               "2026-12-06",
               2426.0
+            ],
+            [
+              "2026-12-07",
+              2426.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2426.0
+              ],
+              [
+                "2026-12-07",
                 2426.0
               ]
             ],
@@ -7610,7 +7706,7 @@
             "valor": 2426.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7625,7 +7721,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Belmicro",
@@ -7666,8 +7762,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Belmicro",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7680,12 +7776,20 @@
             [
               "2026-12-06",
               3099.0
+            ],
+            [
+              "2026-12-07",
+              3099.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                3099.0
+              ],
+              [
+                "2026-12-07",
                 3099.0
               ]
             ],
@@ -7697,7 +7801,7 @@
             "valor": 3099.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7712,7 +7816,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Belmicro",
@@ -7753,8 +7857,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Belmicro",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7767,12 +7871,20 @@
             [
               "2026-12-06",
               2489.0
+            ],
+            [
+              "2026-12-07",
+              2489.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2489.0
+              ],
+              [
+                "2026-12-07",
                 2489.0
               ]
             ],
@@ -7784,7 +7896,7 @@
             "valor": 2489.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7799,7 +7911,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Belmicro",
@@ -7840,8 +7952,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "ESHOP",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7854,12 +7966,20 @@
             [
               "2026-12-06",
               2990.0
+            ],
+            [
+              "2026-12-07",
+              2990.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2990.0
+              ],
+              [
+                "2026-12-07",
                 2990.0
               ]
             ],
@@ -7871,7 +7991,7 @@
             "valor": 2990.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7886,7 +8006,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "ESHOP",
@@ -7927,8 +8047,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "ELETRONICA SANTANA",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -7941,12 +8061,20 @@
             [
               "2026-12-06",
               4371.79
+            ],
+            [
+              "2026-12-07",
+              4371.79
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                4371.79
+              ],
+              [
+                "2026-12-07",
                 4371.79
               ]
             ],
@@ -7958,7 +8086,7 @@
             "valor": 4371.79,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -7973,7 +8101,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "ELETRONICA SANTANA",
@@ -8014,8 +8142,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "EASYTECH TECNOLOGIA COMERCIO E SERVICOS LTDA",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8028,12 +8156,20 @@
             [
               "2026-12-06",
               3599.0
+            ],
+            [
+              "2026-12-07",
+              3599.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                3599.0
+              ],
+              [
+                "2026-12-07",
                 3599.0
               ]
             ],
@@ -8045,7 +8181,7 @@
             "valor": 3599.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8060,7 +8196,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "EASYTECH TECNOLOGIA COMERCIO E SERVICOS LTDA",
@@ -8101,8 +8237,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "GAZIN",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8115,12 +8251,20 @@
             [
               "2026-12-06",
               4152.65
+            ],
+            [
+              "2026-12-07",
+              4152.65
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                4152.65
+              ],
+              [
+                "2026-12-07",
                 4152.65
               ]
             ],
@@ -8132,7 +8276,7 @@
             "valor": 4152.65,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8147,7 +8291,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "GAZIN",
@@ -8188,8 +8332,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "LOJAS COLOMBO",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8202,12 +8346,20 @@
             [
               "2026-12-06",
               5440.82
+            ],
+            [
+              "2026-12-07",
+              5440.82
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5440.82
+              ],
+              [
+                "2026-12-07",
                 5440.82
               ]
             ],
@@ -8219,7 +8371,7 @@
             "valor": 5440.82,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8234,7 +8386,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "LOJAS COLOMBO",
@@ -8275,8 +8427,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Tudo Forte",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8289,12 +8441,20 @@
             [
               "2026-12-06",
               3679.08
+            ],
+            [
+              "2026-12-07",
+              3679.08
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                3679.08
+              ],
+              [
+                "2026-12-07",
                 3679.08
               ]
             ],
@@ -8306,7 +8466,7 @@
             "valor": 3679.08,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8321,7 +8481,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Tudo Forte",
@@ -8362,8 +8522,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Magalu",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8376,12 +8536,20 @@
             [
               "2026-12-06",
               8739.05
+            ],
+            [
+              "2026-12-07",
+              8739.05
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                8739.05
+              ],
+              [
+                "2026-12-07",
                 8739.05
               ]
             ],
@@ -8393,7 +8561,7 @@
             "valor": 8739.05,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8408,7 +8576,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Magalu",
@@ -8449,8 +8617,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "WEBCONTINENTAL MARKETPLACE",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8463,12 +8631,20 @@
             [
               "2026-12-06",
               2989.71
+            ],
+            [
+              "2026-12-07",
+              2989.71
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2989.71
+              ],
+              [
+                "2026-12-07",
                 2989.71
               ]
             ],
@@ -8480,7 +8656,7 @@
             "valor": 2989.71,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8495,7 +8671,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "WEBCONTINENTAL MARKETPLACE",
@@ -8532,12 +8708,12 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": 5649.0,
+          "melhor_preco": 5299.0,
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Magalu",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8550,6 +8726,10 @@
             [
               "2026-12-06",
               5649.0
+            ],
+            [
+              "2026-12-07",
+              5299.0
             ]
           ],
           "serie_por_fonte": {
@@ -8557,6 +8737,10 @@
               [
                 "2026-12-06",
                 5649.0
+              ],
+              [
+                "2026-12-07",
+                5299.0
               ]
             ],
             "amazon_firecrawl": [],
@@ -8564,16 +8748,16 @@
           },
           "min_60d": 5649.0,
           "referencia": {
-            "valor": 5649.0,
+            "valor": 5299.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
           "bom_preco": {
             "ok": true,
-            "limite": 6213.9,
+            "limite": 5828.9,
             "origem": "10% sobre o menor"
           },
           "excepcional": true,
@@ -8582,12 +8766,12 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Magalu",
-                "preco_vista": 5649.0,
-                "preco_parcelado": 5649.0,
+                "preco_vista": 5299.0,
+                "preco_parcelado": 5299.0,
                 "parcelas": 10,
                 "marketplace": "sim",
                 "loja": "kabum",
@@ -8623,8 +8807,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Net Alfa Computadores",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8637,12 +8821,20 @@
             [
               "2026-12-06",
               2973.94
+            ],
+            [
+              "2026-12-07",
+              2973.94
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2973.94
+              ],
+              [
+                "2026-12-07",
                 2973.94
               ]
             ],
@@ -8654,7 +8846,7 @@
             "valor": 2973.94,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8669,7 +8861,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Net Alfa Computadores",
@@ -8706,12 +8898,12 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": 7149.0,
+          "melhor_preco": 6899.0,
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Magalu",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8724,6 +8916,10 @@
             [
               "2026-12-06",
               7149.0
+            ],
+            [
+              "2026-12-07",
+              6899.0
             ]
           ],
           "serie_por_fonte": {
@@ -8731,6 +8927,10 @@
               [
                 "2026-12-06",
                 7149.0
+              ],
+              [
+                "2026-12-07",
+                6899.0
               ]
             ],
             "amazon_firecrawl": [],
@@ -8738,16 +8938,16 @@
           },
           "min_60d": 7149.0,
           "referencia": {
-            "valor": 7149.0,
+            "valor": 6899.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
           "bom_preco": {
             "ok": true,
-            "limite": 7863.9,
+            "limite": 7588.9,
             "origem": "10% sobre o menor"
           },
           "excepcional": true,
@@ -8756,12 +8956,12 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Magalu",
-                "preco_vista": 7149.0,
-                "preco_parcelado": 7149.0,
+                "preco_vista": 6899.0,
+                "preco_parcelado": 6899.0,
                 "parcelas": 10,
                 "marketplace": "sim",
                 "loja": "kabum",
@@ -8856,8 +9056,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "AQUI QUE TEM",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8870,12 +9070,20 @@
             [
               "2026-12-06",
               5207.0
+            ],
+            [
+              "2026-12-07",
+              5207.0
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                5207.0
+              ],
+              [
+                "2026-12-07",
                 5207.0
               ]
             ],
@@ -8887,7 +9095,7 @@
             "valor": 5207.0,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8902,7 +9110,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "AQUI QUE TEM",
@@ -8943,8 +9151,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "Loja Gazin",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -8957,12 +9165,20 @@
             [
               "2026-12-06",
               2772.9
+            ],
+            [
+              "2026-12-07",
+              2772.9
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                2772.9
+              ],
+              [
+                "2026-12-07",
                 2772.9
               ]
             ],
@@ -8974,7 +9190,7 @@
             "valor": 2772.9,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -8989,7 +9205,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "Loja Gazin",
@@ -9030,8 +9246,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "MERCADÃO DA INFORMATICA",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -9044,12 +9260,20 @@
             [
               "2026-12-06",
               3556.18
+            ],
+            [
+              "2026-12-07",
+              3556.18
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                3556.18
+              ],
+              [
+                "2026-12-07",
                 3556.18
               ]
             ],
@@ -9061,7 +9285,7 @@
             "valor": 3556.18,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -9076,7 +9300,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "MERCADÃO DA INFORMATICA",
@@ -9117,8 +9341,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -9131,12 +9355,20 @@
             [
               "2026-12-06",
               6422.09
+            ],
+            [
+              "2026-12-07",
+              6422.09
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                6422.09
+              ],
+              [
+                "2026-12-07",
                 6422.09
               ]
             ],
@@ -9148,7 +9380,7 @@
             "valor": 6422.09,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -9163,7 +9395,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "FLER EQUIPAMENTOS E INTERMEDICAO DE NEGOCIOS LTDA",
@@ -9263,8 +9495,8 @@
           "loja": "kabum",
           "melhor_marca": "coletor",
           "melhor_vendedor": "TRUEX INFORMATICA E HARDWARE",
-          "idade_oferta_dias": 1,
-          "data_oferta": "2026-12-06",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -9277,12 +9509,20 @@
             [
               "2026-12-06",
               12591.08
+            ],
+            [
+              "2026-12-07",
+              12591.08
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
+                12591.08
+              ],
+              [
+                "2026-12-07",
                 12591.08
               ]
             ],
@@ -9294,7 +9534,7 @@
             "valor": 12591.08,
             "fonte": "coletor",
             "loja": "kabum",
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "dias_historico": 2
           },
           "historico_curto": true,
@@ -9309,7 +9549,7 @@
             "coletor"
           ],
           "ofertas": {
-            "data": "2026-12-06",
+            "data": "2026-12-07",
             "lista": [
               {
                 "vendedor": "TRUEX INFORMATICA E HARDWARE",
@@ -9322,6 +9562,152 @@
                 "marca": "coletor"
               }
             ],
+            "antiga": false,
+            "pc": []
+          },
+          "aviso": null,
+          "sem_oferta": [],
+          "dossie": null
+        },
+        {
+          "opcao": {
+            "id": "tv-55-ps5-lg-un85c-55",
+            "item_id": "tv-55-ps5",
+            "modelo": "Smart Tv Lg 55 \" 4k Ultra Hd Nano Ai LED Com Hdr 55un85cbpsa.bwz",
+            "urls": [
+              {
+                "loja": "kabum",
+                "url": "https://www.kabum.com.br/produto/1085771/smart-tv-lg-55-4k-ultra-hd-nano-ai-led-com-hdr-55un85cbpsa-bwz"
+              }
+            ],
+            "link": "https://www.kabum.com.br/produto/1085771/smart-tv-lg-55-4k-ultra-hd-nano-ai-led-com-hdr-55un85cbpsa-bwz",
+            "estado": "a_confirmar",
+            "origem": "busca KaBuM, lista parcial",
+            "entrada": "2026-12-07",
+            "nova": true
+          },
+          "melhor_preco": 2547.39,
+          "loja": "kabum",
+          "melhor_marca": "coletor",
+          "melhor_vendedor": "NegociuN",
+          "idade_oferta_dias": 0,
+          "data_oferta": "2026-12-07",
+          "avaliacao": {
+            "tamanho_min": "?",
+            "hz_nativo_min": "?",
+            "hdmi21_min": "?",
+            "vrr": "?",
+            "allm": "?"
+          },
+          "nota_requisitos": 0.5,
+          "serie_180d": [
+            [
+              "2026-12-07",
+              2547.39
+            ]
+          ],
+          "serie_por_fonte": {
+            "coletor": [
+              [
+                "2026-12-07",
+                2547.39
+              ]
+            ],
+            "amazon_firecrawl": [],
+            "pc": []
+          },
+          "min_60d": null,
+          "referencia": {
+            "valor": 2547.39,
+            "fonte": "coletor",
+            "loja": "kabum",
+            "data": "2026-12-07",
+            "dias_historico": 1
+          },
+          "historico_curto": true,
+          "bom_preco": {
+            "ok": true,
+            "limite": 2802.13,
+            "origem": "10% sobre o menor"
+          },
+          "excepcional": true,
+          "desconto_real": null,
+          "fontes_usadas": [
+            "coletor"
+          ],
+          "ofertas": {
+            "data": "2026-12-07",
+            "lista": [
+              {
+                "vendedor": "NegociuN",
+                "preco_vista": 2547.39,
+                "preco_parcelado": 2709.99,
+                "parcelas": 10,
+                "marketplace": "sim",
+                "loja": "kabum",
+                "url": "https://www.kabum.com.br/produto/1085771/smart-tv-lg-55-4k-ultra-hd-nano-ai-led-com-hdr-55un85cbpsa-bwz",
+                "marca": "coletor"
+              }
+            ],
+            "antiga": false,
+            "pc": []
+          },
+          "aviso": null,
+          "sem_oferta": [],
+          "dossie": null
+        },
+        {
+          "opcao": {
+            "id": "tv-55-ps5-tcl-t6c-65",
+            "item_id": "tv-55-ps5",
+            "modelo": "Smart TV TCL 65 Polegadas QLED 4K T6C WiFi Bluetooth Google TV Tela HVA e HDR10+ 65T6C",
+            "urls": [
+              {
+                "loja": "kabum",
+                "url": "https://www.kabum.com.br/produto/1048034/smart-tv-4k-tcl-advanced-qled-65-com-processador-aipq-dolby-vision-google-tv-hdr10-e-wi-fi-65t6c-bivolt"
+              }
+            ],
+            "link": "https://www.kabum.com.br/produto/1048034/smart-tv-4k-tcl-advanced-qled-65-com-processador-aipq-dolby-vision-google-tv-hdr10-e-wi-fi-65t6c-bivolt",
+            "estado": "verificadas",
+            "origem": "busca KaBuM, lista parcial",
+            "entrada": "2026-12-07",
+            "nova": false,
+            "motivo": "Reprova obrigatório: 120 Hz nativo: a loja diz «Frequência Real: 60 Hz» (ficha na KaBuM)",
+            "verificada_por": "ana",
+            "specs": {
+              "hz_nativo": 60
+            }
+          },
+          "melhor_preco": null,
+          "loja": null,
+          "melhor_marca": null,
+          "melhor_vendedor": null,
+          "idade_oferta_dias": null,
+          "data_oferta": null,
+          "avaliacao": {
+            "tamanho_min": "?",
+            "hz_nativo_min": "falha",
+            "hdmi21_min": "?",
+            "vrr": "?",
+            "allm": "?"
+          },
+          "nota_requisitos": 0.4,
+          "serie_180d": [],
+          "serie_por_fonte": {
+            "coletor": [],
+            "amazon_firecrawl": [],
+            "pc": []
+          },
+          "min_60d": null,
+          "referencia": null,
+          "historico_curto": false,
+          "bom_preco": null,
+          "excepcional": null,
+          "desconto_real": null,
+          "fontes_usadas": [],
+          "ofertas": {
+            "data": null,
+            "lista": [],
             "antiga": false,
             "pc": []
           },
@@ -9505,8 +9891,8 @@
       ],
       "contagem_estados": {
         "catalogo": 13,
-        "a_confirmar": 32,
-        "verificadas": 17
+        "a_confirmar": 33,
+        "verificadas": 18
       }
     }
   ],
@@ -9517,61 +9903,61 @@
       {
         "loja": "amazon",
         "marca": "amazon_firecrawl",
-        "tentativas": 7,
-        "com_preco": 2,
-        "sem_estoque": 4,
+        "tentativas": 14,
+        "com_preco": 5,
+        "sem_estoque": 8,
         "falhas": 1,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "atencao"
       },
       {
         "loja": "americanas",
         "marca": "coletor",
-        "tentativas": 7,
-        "com_preco": 7,
+        "tentativas": 8,
+        "com_preco": 8,
         "sem_estoque": 0,
         "falhas": 0,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "ok"
       },
       {
         "loja": "carrefour",
         "marca": "coletor",
-        "tentativas": 15,
-        "com_preco": 5,
+        "tentativas": 20,
+        "com_preco": 10,
         "sem_estoque": 0,
         "falhas": 10,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "atencao"
       },
       {
         "loja": "fastshop",
         "marca": "coletor",
-        "tentativas": 14,
+        "tentativas": 16,
         "com_preco": 0,
-        "sem_estoque": 14,
+        "sem_estoque": 16,
         "falhas": 0,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "ok"
       },
       {
         "loja": "kabum",
         "marca": "coletor",
-        "tentativas": 105,
-        "com_preco": 91,
-        "sem_estoque": 14,
+        "tentativas": 137,
+        "com_preco": 121,
+        "sem_estoque": 16,
         "falhas": 0,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "ok"
       },
       {
         "loja": "zoom",
         "marca": "coletor",
-        "tentativas": 62,
-        "com_preco": 20,
-        "sem_estoque": 42,
+        "tentativas": 72,
+        "com_preco": 24,
+        "sem_estoque": 48,
         "falhas": 0,
-        "ultima": "2026-12-06",
+        "ultima": "2026-12-07",
         "saude": "ok"
       }
     ],
@@ -9585,7 +9971,7 @@
   },
   "custos": {
     "mes_usd": 0.0,
-    "mes_creditos": 214,
+    "mes_creditos": 221,
     "rodadas": [
       {
         "data": "2026-12-02",
@@ -9722,12 +10108,68 @@
         "creditos_firecrawl": "1",
         "itens": "tv-55-ps5",
         "detalhe": "Amazon tv-m75h-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-c6k-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-p8k-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-u7q-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-a400m-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-qned85-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-r85h-55: http_200"
+      },
+      {
+        "data": "2026-12-07",
+        "tipo_rodada": "amazon_firecrawl",
+        "usd": "0.0",
+        "creditos_firecrawl": "1",
+        "itens": "tv-55-ps5",
+        "detalhe": "Amazon tv-m75h-55: http_200"
       }
     ]
   },
   "alertas": [
     "TV 55\"+ para PS5: 4 preço(s) com mais de 3 dias",
-    "TV 55\"+ para PS5: 32 opção(ões) ativas sem veredito"
+    "TV 55\"+ para PS5: 33 opção(ões) ativas sem veredito"
   ],
   "bastidores": {
     "rodada": "04/12, sob demanda (só fontes grátis: teto da missão em 199/200)",
@@ -9897,7 +10339,7 @@
       "Mais relatos em texto da C6K, B6 e A400M",
       "Créditos: a missão está em 199 de 200; buscas pagas pararam"
     ],
-    "custo": "214 créditos no mês, US$ não medido",
-    "creditos_mes": 214
+    "custo": "221 créditos no mês, US$ não medido",
+    "creditos_mes": 221
   }
 }
