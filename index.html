@@ -5,301 +5,239 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Painel da Ana</title>
 <!--
-  Painel público da Ana (issue 23, ADR-0004). Lê painel_data.json, gerado por
-  `python -m ana exportar` a cada coleta e publicado pelo Actions no repositório ana-painel.
-  Layout: barra lateral com os itens; tabela com o detalhe ao lado; abas Catálogo,
-  A confirmar, Verificadas e Comparar. Fonte de cada preço por cor E forma:
-  ● coletor sem PC · ◆ Amazon pelo Firecrawl · ○ rodada no PC.
+  Painel da Ana (variante H do protótipo 3). Lê painel_data.json, gerado por `python -m ana exportar`
+  (contrato da Tarefa 5). O painel não calcula preço nem selo: só filtra, ordena e desenha.
+  É estático: não grava nada. Os botões das candidatas mostram o comando que o Carrara manda no chat.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* porcelana · ameixa · laranja (texto sobre laranja é sempre ameixa) */
 :root{color-scheme:light dark;
 --p:light-dark(#f3f1ec,#160e1c);--p2:light-dark(#fcfbf8,#20162a);--p3:light-dark(#e4dfd6,#33263d);
 --s:light-dark(#24152f,#efe9f3);--s-soft:light-dark(#685a71,#ada0b6);
---rail:light-dark(#24152f,#0f0914);--on-rail:#f3f1ec;--on-rail-soft:#b6a6c2;
---l:light-dark(#ff5a36,#ff6a48);--on-l:#24152f;
---ok:light-dark(#1f6b4a,#7fd4a8);--ok-bg:light-dark(#dcefe4,#163326);
---f-coletor:light-dark(#24152f,#efe9f3);--f-amazon_firecrawl:light-dark(#12708a,#6cc6dc);--f-pc:light-dark(#a35f00,#e3a34a);
+--l:light-dark(#ff5a36,#ff6a48);--ok:light-dark(#1f6b4a,#7fd4a8);--ok-bg:light-dark(#dcefe4,#163326);
+--warn:light-dark(#8a5a00,#e3a34a);--warn-bg:light-dark(#fbefd6,#3a2a10);
+--bad:light-dark(#a3271a,#ff8a7a);--bad-bg:light-dark(#f8dfdb,#3a1712);
+--f-zoom:light-dark(#24152f,#efe9f3);--f-rodada:light-dark(#ff5a36,#ff6a48);--f-google:light-dark(#12708a,#6cc6dc);--f-video:light-dark(#a35f00,#e3a34a);--f-antigo:light-dark(#8d8196,#8d8196);
 --serif:"Bricolage Grotesque",system-ui,sans-serif;--sans:"Instrument Sans",system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--p);color:var(--s);font:400 15px/1.5 var(--sans)}
-a{color:inherit;text-decoration-color:var(--l);text-decoration-thickness:2px;text-underline-offset:3px}
-button{font:inherit;color:inherit;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--p);color:var(--s);font:15px/1.5 var(--sans);padding-bottom:60px}
+h1,h2,h3{font-family:var(--serif);margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--l);outline-offset:2px;border-radius:6px}
-.num{font-variant-numeric:tabular-nums;white-space:nowrap}
-.soft,.sub{color:var(--s-soft)}.sub{font-size:13px}
-.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
-.rail{background:var(--rail);color:var(--on-rail);padding:24px 14px;position:sticky;top:0;height:100vh;overflow:auto}
-.logo{font:800 30px/1 var(--serif);letter-spacing:-.03em;padding:0 8px 18px;display:flex;align-items:center;gap:10px}
-.logo i{width:12px;height:12px;border-radius:50%;background:var(--l)}
-.rail h2{font:500 13px/1 var(--sans);color:var(--on-rail-soft);margin:20px 8px 8px}
-.mi{display:block;width:100%;text-align:left;background:none;border:1px solid transparent;padding:11px 12px;border-radius:12px;margin-bottom:4px;color:var(--on-rail)}
-.mi:hover{background:rgba(255,255,255,.06)}
-.mi[aria-current=true]{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18)}
-.mi b{font:600 16px/1.2 var(--serif);display:flex;justify-content:space-between;gap:8px;align-items:center}
-.mi small{display:block;color:var(--on-rail-soft);font-size:13px;margin-top:4px}
-.flag{font:600 12px/1 var(--sans);background:var(--l);color:var(--on-l);padding:4px 7px;border-radius:99px;white-space:nowrap}
-.railnote{margin:22px 8px 0;font-size:13px;color:var(--on-rail-soft)}
-.railnote ul{padding-left:16px;margin:6px 0}
-main{padding:28px clamp(14px,3vw,32px) 80px}
-h1{font:800 clamp(28px,3.4vw,38px)/1.05 var(--serif);letter-spacing:-.02em;margin:0 0 6px}
-h3.dh{font:600 17px/1.2 var(--serif);margin:0 0 8px}
-h4{font:600 13px/1.2 var(--sans);color:var(--s-soft);margin:16px 0 6px;text-transform:uppercase;letter-spacing:.05em}
-.modo{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--s-soft);flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;gap:5px;font:600 12px/1 var(--sans);padding:5px 8px;border-radius:99px;border:1px solid var(--p3);background:var(--p2);white-space:nowrap}
-.pill.l{background:var(--l);border-color:var(--l);color:var(--on-l)}
-.pill.ok{background:var(--ok-bg);border-color:transparent;color:var(--ok)}
-.pill.dash{border-style:dashed}
-.card{background:var(--p2);border:1px solid var(--p3);border-radius:16px;padding:16px 18px}
-.seg{display:inline-flex;flex-wrap:wrap;background:var(--p3);border-radius:12px;padding:3px;gap:2px;margin:18px 0 10px}
-.seg button{border:0;background:none;padding:8px 14px;border-radius:9px;font-weight:600;font-size:14px;min-height:40px}
-.seg button[aria-pressed=true]{background:var(--p2);box-shadow:0 1px 2px rgba(0,0,0,.12)}
-table{width:100%;border-collapse:collapse}
-th{font:500 13px/1.2 var(--sans);color:var(--s-soft);text-align:left;padding:8px 10px;border-bottom:1px solid var(--p3)}
-td{padding:11px 10px;border-bottom:1px solid var(--p3);vertical-align:top}
-tr.row{cursor:pointer}tr.row:hover td{background:color-mix(in srgb,var(--p3) 35%,transparent)}
-tr.row.sel td{background:color-mix(in srgb,var(--l) 12%,transparent)}
-.mod{font:600 16px/1.25 var(--serif)}
-.mk{display:inline-flex;gap:3px;vertical-align:-1px}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--s-soft);margin:4px 0 0}
-.legend span{display:inline-flex;align-items:center;gap:5px}
-.bar{position:relative;height:8px;border-radius:99px;background:var(--p3);width:130px;margin-top:6px}
-.bar .band{position:absolute;left:0;top:0;bottom:0;border-radius:99px 0 0 99px;background:var(--ok-bg);outline:1px solid var(--ok)}
-.bar .dot{position:absolute;top:-4px;width:16px;height:16px;border-radius:50%;background:var(--s);border:2px solid var(--p2);transform:translateX(-50%)}
-.req{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
-.req li{display:grid;grid-template-columns:22px 1fr;gap:6px;font-size:14px}
-.req li i{font-style:normal;font-weight:700;text-align:center;border-radius:6px;background:var(--p3);height:22px;line-height:22px}
-.req li i.y{background:var(--ok-bg);color:var(--ok)}.req li i.n{background:var(--l);color:var(--on-l)}
-.req li small,.pc small{display:block;color:var(--s-soft);font-size:13px}
-ul.pc{margin:0;padding-left:18px;font-size:14px}ul.pc li{margin-bottom:4px}
-.resumo{font:500 17px/1.45 var(--serif);margin:10px 0 4px}
-.ofs td,.ofs th{padding:6px 8px;font-size:14px}
-.chart svg{width:100%;height:auto;display:block}
-.chart text{font:12px var(--sans);fill:var(--s-soft)}
-.chart .lead{font-size:14px;margin:0 0 6px}
-.tw{overflow:auto}
-.cmp{border-collapse:separate;border-spacing:0;font-size:14px}
-.cmp th,.cmp td{padding:11px 12px;border-top:1px solid var(--p3);border-bottom:0;text-align:left;vertical-align:top;min-width:210px}
-.cmp th:first-child,.cmp td:first-child{position:sticky;left:0;background:var(--p2);color:var(--s-soft);font-weight:500;min-width:130px;width:130px;z-index:1}
-.cmp thead th{border-top:0;font:600 18px/1.2 var(--serif);color:var(--s)}
-.cmp tr.g td{background:var(--p3);font:600 12px/1 var(--sans);padding:8px 12px;color:var(--s-soft);text-transform:uppercase;letter-spacing:.05em}
-.cmp .best{background:var(--ok-bg)}
-.cmp ul{margin:0;padding-left:16px}
-.pick{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
-.pick button{min-height:40px;border-radius:999px;border:2px solid var(--p3);background:var(--p2);padding:0 14px;font-weight:500;text-align:left}
-.pick button[aria-pressed=true]{background:var(--s);color:var(--p);border-color:var(--s)}
-details.crit{margin-top:12px}details.crit summary{cursor:pointer;font-weight:600;font-size:14px;min-height:32px}
-.critg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
-.critg ul{margin:0;padding-left:16px;font-size:14px}.critg li{margin-bottom:6px}.critg small{display:block;color:var(--s-soft);font-size:13px}
-.v1{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:24px;align-items:start}
-.insp{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
-.alert{border-left:4px solid var(--l);padding:8px 12px;background:var(--p2);border-radius:8px;margin:6px 0;font-size:14px}
-.lojas{margin-top:36px}
-.saude{display:inline-flex;align-items:center;gap:6px}
-.saude i{font-style:normal;font-weight:700}
-.empty{padding:40px;text-align:center;color:var(--s-soft)}
-@media(max-width:1200px){.v1{grid-template-columns:1fr}.insp{position:static;max-height:none}.critg{grid-template-columns:1fr 1fr}}
-@media(max-width:820px){.app{grid-template-columns:1fr}.rail{position:static;height:auto;padding:16px 12px}
-  #railItems{display:flex;gap:6px;overflow-x:auto}#railItems h2{display:none}.mi{min-width:200px}.railnote{display:none}
-  .critg{grid-template-columns:1fr}.hide-m{display:none}.bar{width:52px}
-  .opt td,.opt th{padding:9px 5px;font-size:14px}.opt .mod{font-size:15px}.opt .pill{white-space:normal;line-height:1.2}}
-.only-m{display:none}@media(max-width:820px){.only-m{display:block}}
+.wrap{max-width:1180px;margin:0 auto;padding:24px}
+.soft{color:var(--s-soft)} .small{font-size:13px} .num{font-variant-numeric:tabular-nums}
+.empty{margin:40px auto;max-width:560px;padding:18px;border:1px dashed var(--s-soft);border-radius:14px;text-align:center;color:var(--s-soft)}
+.selo{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap;margin:2px 4px 2px 0}
+.s-queda_real{background:var(--ok-bg);color:var(--ok)} .s-promocao_falsa,.s-dominada{background:var(--bad-bg);color:var(--bad)}
+.s-sem_historico,.s-acima_min30,.s-padrao{background:var(--p3);color:var(--s-soft)}
+.s-ultimo_visto{border:1px dashed var(--s-soft);color:var(--s-soft)}
+.s-pix{background:var(--warn-bg);color:var(--warn)}
+.preco{font-family:var(--serif);font-size:22px;font-weight:700;line-height:1.1}
+.preco.velho{color:var(--s-soft);text-decoration:line-through;font-size:18px}
+.card{background:var(--p2);border:1px solid var(--p3);border-radius:14px;padding:16px}
+.btn{display:inline-block;background:var(--l);color:#24152f;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:8px;font-size:13px;white-space:nowrap}
+.btn.ghost{background:transparent;border:1px solid var(--p3);color:var(--s)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--p3);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--s-soft);font-weight:600}
+.reco{border-left:4px solid var(--l);padding:4px 0 4px 14px;margin:14px 0}
+.reco h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--s-soft)}
+.reco p{margin:4px 0;white-space:pre-line}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;padding:10px 12px;background:var(--p2);border:1px solid var(--p3);border-radius:12px}
+.filtros select,.chip{font:600 13px var(--sans);border:1px solid var(--p3);background:var(--p);color:var(--s);border-radius:99px;padding:5px 10px;cursor:pointer}
+.chip.on{background:var(--s);color:var(--p)}
+.tabs{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
+.tabs button{border:1px solid var(--p3);background:var(--p2);padding:6px 12px;border-radius:8px;cursor:pointer;font:600 13px var(--sans)}
+.tabs button[aria-pressed=true]{background:var(--s);color:var(--p)}
+.rank{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--s-soft);width:34px}
+.nota{font-weight:700}
+.chart text{font-size:11px;fill:var(--s-soft)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--s-soft);margin-top:4px}
+.legend span{display:inline-flex;gap:5px;align-items:center}
+.hpanel h4{margin:0 0 6px;font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.05em;color:var(--s-soft)}
+.obs td{padding:5px 6px;font-size:13px}
+ul.check{padding-left:18px;margin:4px 0} ul.check li{margin:2px 0}
+.md{display:grid;grid-template-columns:380px 1fr;gap:18px;align-items:start}
+.md .lista .it{padding:10px 12px;border:1px solid var(--p3);border-radius:12px;margin-bottom:8px;background:var(--p2);cursor:pointer;display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center}
+.md .lista .it.on{border-color:var(--l);box-shadow:0 0 0 2px var(--l) inset}
+.md .det{position:sticky;top:16px}
+.cmp td.melhor{background:var(--ok-bg);color:var(--ok);font-weight:700}
+code.cmd{display:block;margin-top:6px;padding:6px 8px;background:var(--p3);border-radius:8px;font-size:12px;user-select:all;word-break:break-all}
+@media (max-width:900px){.md{grid-template-columns:1fr}.md .det{position:static}}
 </style>
 </head>
 <body>
-<div class="app">
-  <nav class="rail" aria-label="Itens"><div class="logo"><i></i>Ana</div><div id="railItems"></div><div class="railnote" id="railNote"></div></nav>
-  <main id="main"><div class="empty">Carregando…</div></main>
-</div>
+<div id="app"><div class="empty">Carregando…</div></div>
 <script>
-/* ================= formatação ================= */
-const FONTES={coletor:{nome:'Coletor sem PC',det:'GitHub, 3×/dia'},amazon_firecrawl:{nome:'Amazon pelo Firecrawl',det:'1×/dia, só itens preciso'},pc:{nome:'Rodada no PC',det:'quando você pede; não gera aviso'}};
-const ROTULOS={tamanho_min:'Tela mínima',hz_nativo_min:'120 Hz nativo',hdmi21_min:'HDMI 2.1 em 2+ portas',vrr:'VRR',allm:'ALLM'};
-const LOJAS={zoom:'Zoom',kabum:'KaBuM',americanas:'Americanas',fastshop:'Fast Shop',carrefour:'Carrefour',amazon:'Amazon',magalu:'Magalu',casasbahia:'Casas Bahia',mercadolivre:'Mercado Livre',buscape:'Buscapé'};
-const brl=v=>v==null?'—':v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const dm=iso=>iso?iso.slice(8,10)+'/'+iso.slice(5,7):'';
-const loja=l=>LOJAS[l]||l||'—';
-const fmtPct=x=>x==null?'':(x>0?'+':'')+x.toFixed(1).replace('.',',')+'%';
-const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:null;
-const dias=n=>`${n} ${n===1?'dia':'dias'}`;
+const FONTES={zoom:"Zoom (menor entre lojas)",rodada:"Rodada com você",google:"Google Shopping (vigia)",video:"Preço no vídeo",antigo:"Dado antigo (não migrado)"};
+const TITULOS={preco:"Preços agora",rank:"Dossiê · qualidade",cb:"Nota por real"};
+const ESTILO_SELO=new Set(["queda_real","promocao_falsa","dominada","sem_historico","acima_min30","ultimo_visto","pix"]);
 
-function mk(m,s=12){const c=`var(--f-${m})`,h=s/2,nome=FONTES[m]?.nome||m;
-  const shape=m==='amazon_firecrawl'?`<rect x="${h-h*.62}" y="${h-h*.62}" width="${h*1.24}" height="${h*1.24}" transform="rotate(45 ${h} ${h})" fill="${c}"/>`
-    :m==='pc'?`<circle cx="${h}" cy="${h}" r="${h-2}" fill="none" stroke="${c}" stroke-width="2.4"/>`:`<circle cx="${h}" cy="${h}" r="${h-1}" fill="${c}"/>`;
-  return`<svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" role="img" aria-label="${nome}"><title>${nome}</title>${shape}</svg>`}
-const legenda=()=>`<div class="legend">${Object.keys(FONTES).map(k=>`<span>${mk(k)} ${FONTES[k].nome} <span class="soft">(${FONTES[k].det})</span></span>`).join('')}</div>`;
+let DATA=null,ITEM=null,SEL=null,CMP=new Set(),OPEN_RODAPE=false;
+const F={ordem:"rank",soAtual:false,soQueda:false};
+let HOJE=new Date();
 
-/* ================= leitura dos dados ================= */
-let DATA,ITEM,TAB='catalogo',SEL=null,CMP=new Set(),OPENCONF=false;
-const item=()=>DATA.itens.find(i=>i.item.id===ITEM);
-const estado=o=>o.opcao.estado;
-const ref=o=>o.referencia?.valor??null;
-const dist=o=>o.melhor_preco!=null&&ref(o)?(o.melhor_preco/ref(o)-1)*100:null;
-const veredito=(it,o)=>it.vereditos.find(v=>v.opcao_id===o.opcao.id)||null;
-// mesma régua do aviso (ADR-0004): com menos de 7 dias de histórico, "no menor" não quer dizer nada
-const MIN_DIAS=7;
-function faixa(it,o){if(o.melhor_preco==null||(o.referencia?.dias_historico??0)<MIN_DIAS)return null;
-  if(it.item.modo==='desejo')return o.excepcional?'exc':null;return o.bom_preco?.ok?'bom':null}
-function faixaPill(it,o){const f=faixa(it,o),d=o.referencia?.dias_historico;
-  const curto=d&&d<MIN_DIAS?` <span class="pill dash">${dias(d)} de histórico</span>`:'';
-  return(f==='exc'?'<span class="pill l">★ preço excepcional</span>':f==='bom'?'<span class="pill ok">✓ bom preço</span>':'')+curto}
-function ofertas(o){const of=o.ofertas||{};
-  const l=(of.lista||[]).map(x=>({...x,data:of.data})).concat(of.pc||[]);
-  return l.filter(x=>x.preco_vista!=null).sort((a,b)=>a.preco_vista-b.preco_vista)}
-const marcadores=o=>`<span class="mk">${ofertas(o).map(x=>mk(x.marca)).join('')}</span>`;
-const lista=a=>a&&a.length?`<ul class="pc">${a.map(x=>`<li>${esc(x.texto??x)}${x.fonte||x.porque?`<small>${esc(x.fonte||x.porque)}</small>`:''}</li>`).join('')}</ul>`:'<p class="sub">Ainda não pesquisado.</p>';
+// ---------- utilidades (só formatação) ----------
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const R=v=>v==null?"—":esc("R$ "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2}));
+const dt=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");return m?new Date(+m[1],+m[2]-1,+m[3]):null};
+const dm=s=>{const m=/^\d{4}-(\d{2})-(\d{2})/.exec(s||"");return m?m[2]+"/"+m[1]:"—"};
+const totalParc=o=>o&&o.parc?Math.round(o.parc.n*o.parc.v*100)/100:null;
+const valor=o=>o?(o.vista??totalParc(o)):null;          // valor para desenhar; não decide preço atual
+const seguro=u=>/^https?:\/\//i.test(u||"")?u:null;
+const ehNum=v=>typeof v==="number"&&isFinite(v);
+const txt=v=>v===true?"Sim":v===false?"Não":ehNum(v)?v.toLocaleString("pt-BR"):v==null||v===""?"—":Array.isArray(v)?v.join(", "):String(v);
+const lista=a=>(a||[]).map(x=>typeof x==="string"?x:(x&&(x.texto||x.nome))||JSON.stringify(x));
 
-/* ================= gráfico do histórico ================= */
-function chart(it,o,{w=640,h=220,mini=false}={}){
-  const sp=o.serie_por_fonte||{},pts=[];
-  for(const m in sp)for(const [d,p] of sp[m])pts.push({m,t:Date.parse(d),d,p});
-  if(!pts.length)return`<div class="chart"><p class="sub">Sem histórico de preço para esta opção.</p></div>`;
-  const P=mini?{l:4,r:4,t:6,b:6}:{l:78,r:14,t:14,b:26},r0=ref(o);
-  const hoje=Date.parse(DATA.gerado_em),t0=Math.min(...pts.map(x=>x.t),hoje-86400000),t1=hoje;
-  const top=r0?(it.item.modo==='preciso'?(o.bom_preco?.limite??r0*1.1):r0):null;
-  let lo=Math.min(...pts.map(x=>x.p),r0??Infinity),hi=Math.max(...pts.map(x=>x.p),top??0);const pad=(hi-lo)*.12||hi*.05;lo-=pad;hi+=pad;
-  const X=t=>P.l+(t-t0)/(t1-t0||1)*(w-P.l-P.r),Y=p=>P.t+(1-(p-lo)/(hi-lo))*(h-P.t-P.b);
-  let g='';
-  if(r0){if(it.item.modo==='preciso')g+=`<rect x="${P.l}" y="${Y(top)}" width="${w-P.l-P.r}" height="${Math.max(0,Y(r0)-Y(top))}" fill="var(--ok-bg)"/>`;
-    g+=`<line x1="${P.l}" x2="${w-P.r}" y1="${Y(r0)}" y2="${Y(r0)}" stroke="var(--ok)" stroke-dasharray="5 4" stroke-width="1.5"/>`;
-    if(!mini)g+=`<text x="${w-P.r}" y="${Y(r0)+15}" text-anchor="end" style="fill:var(--ok)">menor ${brl(r0)}</text>`}
-  if(!mini){[lo+pad,hi-pad].forEach(v=>g+=`<text x="${P.l-8}" y="${Y(v)+4}" text-anchor="end">${brl(Math.round(v))}</text>`);
-    const iso=t=>new Date(t).toISOString().slice(0,10);
-    [[t0,'start'],[(t0+t1)/2,'middle'],[t1,'end']].forEach(([t,a])=>g+=`<text x="${X(t)}" y="${h-6}" text-anchor="${a}">${t===t1?'hoje':dm(iso(t))}</text>`)}
-  for(const m of ['coletor','pc','amazon_firecrawl']){const s=(sp[m]||[]).map(([d,p])=>[Date.parse(d),p,d]),c=`var(--f-${m})`;if(!s.length)continue;
-    if(s.length>1)g+=`<path d="${s.map(([t,p],i)=>(i?'L':'M')+X(t).toFixed(1)+','+Y(p).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="${mini?1.4:1.8}" stroke-linejoin="round" ${m==='coletor'?'':'stroke-dasharray="3 3" opacity=".7"'}/>`;
-    const r=mini?2.5:4.5;
-    s.forEach(([t,p,d],i)=>{if(s.length>12&&i!==s.length-1&&p!==r0)return;
-      const tt=`<title>${FONTES[m].nome} · ${dm(d)} · ${brl(p)}</title>`;
-      g+=m==='amazon_firecrawl'?`<rect x="${X(t)-r}" y="${Y(p)-r}" width="${r*2}" height="${r*2}" transform="rotate(45 ${X(t)} ${Y(p)})" fill="${c}">${tt}</rect>`
-        :m==='pc'?`<circle cx="${X(t)}" cy="${Y(p)}" r="${r}" fill="var(--p2)" stroke="${c}" stroke-width="2.4">${tt}</circle>`
-        :`<circle cx="${X(t)}" cy="${Y(p)}" r="${r}" fill="${c}">${tt}</circle>`})}
-  const x=dist(o),R=o.referencia;
-  const lead=mini?'':`<p class="lead">${o.melhor_preco!=null?`Hoje <b class="num">${brl(o.melhor_preco)}</b>${x!=null?` · <b>${fmtPct(x)}</b> sobre o menor`:''}. `:''}${R?`Menor do período: <b class="num">${brl(R.valor)}</b> em ${dm(R.data)} (${esc(R.loja)}, ${esc(FONTES[fonteMarca(R)]?.nome)}). ${dias(R.dias_historico)} de histórico${R.dias_historico<MIN_DIAS?': pouco para comparar':''}.`:''}</p>`;
-  return`<div class="chart">${lead}<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Histórico de preço de ${esc(o.opcao.modelo)}. ${r0?'Menor '+brl(r0)+'. ':''}${o.melhor_preco!=null?'Hoje '+brl(o.melhor_preco)+'.':''}">${g}</svg></div>`}
-function fonteMarca(r){if(r.fonte!=='coletor')return'pc';return String(r.loja||'').toLowerCase().startsWith('amazon')?'amazon_firecrawl':'coletor'}
+const item=()=>DATA.itens.find(i=>i.id===ITEM);
+const refOp=o=>o.atual||o.ultimo;
 
-/* ================= blocos do detalhe ================= */
-function exige(it,o){const av=o.avaliacao||{},ks=Object.keys(av);if(!ks.length)return'';
-  const ex=o.dossie?.exigencias||[],par=ex.length===ks.length;
-  return`<h4>O que você exige</h4><ul class="req">${ks.map((k,i)=>{const s=av[k];
-    return`<li><i class="${s==='ok'?'y':s==='falha'?'n':''}" aria-label="${s==='ok'?'atende':s==='falha'?'não atende':'não confirmado'}">${s==='ok'?'✓':s==='falha'?'✕':'?'}</i><span>${esc(ROTULOS[k]||k)}${par?`<small>${esc(ex[i].texto)}${ex[i].porque?' · '+esc(ex[i].porque):''}</small>`:''}</span></li>`}).join('')}</ul>${!par&&ex.length?lista(ex):''}`}
-function elimina(it,o){const c=it.dossie?.criterios?.elimina_na_hora||[];if(!c.length)return'';
-  return`<h4>Elimina na hora?</h4>${estado(o)==='verificadas'?`<p style="margin:0;font-size:14px">${esc(o.opcao.motivo)}</p>`:`<p class="sub" style="margin:0 0 6px">Nada disto foi achado nesta opção; se a Ana achar, ela vai para Verificadas.</p>`}${lista(c)}`}
-function ofertasHTML(o){const l=ofertas(o),sem=o.sem_oferta||[];
-  if(!l.length&&!sem.length)return'<p class="sub">Nenhuma oferta lida.</p>';
-  return`<div class="tw"><table class="ofs"><thead><tr><th><span class="hide-m">Fonte</span></th><th>Loja</th><th>Vendedor</th><th>Preço</th><th>Quando</th></tr></thead><tbody>${l.map(x=>{const u=safeUrl(x.url);
-    return`<tr><td>${mk(x.marca)}</td><td>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(loja(x.loja))}</a>`:esc(loja(x.loja))}</td><td>${x.vendedor==='desconhecido'||!x.vendedor?'<span class="soft">desconhecido</span>':esc(x.vendedor)}</td><td class="num">${brl(x.preco_vista)}${x.preco_parcelado&&x.preco_parcelado!==x.preco_vista?`<div class="sub">${brl(x.preco_parcelado)} parcelado</div>`:''}</td><td class="num sub">${dm(x.data)}</td></tr>`}).join('')}
-    ${sem.map(s=>`<tr><td>${mk('coletor')}</td><td>${esc(loja(s))}</td><td></td><td class="soft">sem estoque</td><td></td></tr>`).join('')}</tbody></table></div>${o.ofertas?.antiga?'<p class="sub">Lista antiga: pode não valer mais.</p>':''}`}
-function quantoPagar(it,o){const R=o.referencia,av=o.aviso;
-  if(!R&&!o.bom_preco)return'<p class="sub">Sem referência ainda.</p>';
-  const t=it.item.modo==='preciso'?`Bom preço até <b class="num">${brl(o.bom_preco?.limite)}</b> (${esc(o.bom_preco?.origem||'')}). Chega e-mail se uma loja vigiada sem PC chegar lá.`
-    :`Preço excepcional: <b class="num">${brl(R.valor)}</b> ou menos. Só então chega e-mail.`;
-  const aviso=estado(o)!=='catalogo'?' <span class="sub">Fora do catálogo: não avisa.</span>':av?.ultimo_preco?` <span class="sub">Último aviso: ${brl(av.ultimo_preco)} (${esc(loja(av.loja))}).</span>`:'';
-  return`<p style="margin:0;font-size:14px">${t}${aviso}</p>`}
-function cabOpcao(it,o){return`<div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap"><div><div class="mod" style="font-size:21px">${esc(o.opcao.modelo)}</div><div class="sub">${esc(subOpcao(o))}</div></div>
-  <div style="text-align:right">${o.melhor_preco!=null?`<div class="num" style="font:800 22px var(--serif)">${brl(o.melhor_preco)}</div><div class="sub">${mk(o.melhor_marca)} ${esc(loja(o.loja))}${o.melhor_vendedor?' · vend. '+esc(o.melhor_vendedor):''}</div>`:''}<div>${faixaPill(it,o)}</div></div></div>`}
-function subOpcao(o){const op=o.opcao;if(op.estado==='a_confirmar')return[op.origem,op.entrada&&'entrou '+dm(op.entrada)].filter(Boolean).join(' · ');return o.dossie?.sub||op.segmento||''}
+function selos(o){return (o.selos||[]).map(s=>{
+  const t=ESTILO_SELO.has(s.tipo)?s.tipo:"padrao";
+  const dica=s.tipo==="dominada"&&o.dominada_por?` title="dominada por ${esc(o.dominada_por)}"`:(o.min30!=null?` title="menor em 30 dias: ${R(o.min30)}"`:"");
+  return `<span class="selo s-${t}"${dica}>${esc(s.texto)}</span>`}).join("")}
 
-/* ================= comparar ================= */
-function comparar(it,ids){const cols=ids.map(id=>it.opcoes.find(o=>o.opcao.id===id)).filter(Boolean);
-  if(cols.length<2)return'<p class="sub">Escolha pelo menos duas opções.</p>';
-  const R_=(l,f,c)=>`<tr><td>${l}</td>${cols.map(o=>`<td class="${c?c(o):''}">${f(o)}</td>`).join('')}</tr>`;
-  // a melhor célula só se destaca quando há diferença entre as opções
-  const melhor=f=>{const v=cols.map(f).filter(x=>x!=null);const m=Math.min(...v);return v.length>1&&v.some(x=>x!==m)?m:null};
-  const mp=melhor(o=>o.melhor_preco),md=melhor(dist);
-  const ks=[...new Set(cols.flatMap(o=>Object.keys(o.avaliacao||{})))];
-  return`<div class="tw"><table class="cmp"><thead><tr><th></th>${cols.map(o=>`<th>${esc(o.opcao.modelo)}</th>`).join('')}</tr></thead><tbody>
-  ${R_('Veredito',o=>{const v=veredito(it,o);return estado(o)==='a_confirmar'?'<b>a confirmar</b>':v?`<b>${esc(v.carimbo)}</b><div class="sub">confiança ${esc(v.confianca||'—')} · ${dm(v.data)}</div>`:'—'})}
-  ${R_('Preço hoje',o=>o.melhor_preco!=null?`<b class="num">${brl(o.melhor_preco)}</b><div class="sub">${mk(o.melhor_marca)} ${esc(loja(o.loja))}${o.melhor_vendedor?' · vend. '+esc(o.melhor_vendedor):''}</div>`:'<span class="soft">sem preço</span>',o=>mp!=null&&o.melhor_preco===mp?'best':'')}
-  ${R_('Menor do período',o=>o.referencia?`<span class="num">${brl(ref(o))}</span><div class="sub">${dm(o.referencia.data)} · ${esc(o.referencia.loja)} · ${dias(o.referencia.dias_historico)}</div>`:'<span class="soft">—</span>')}
-  ${R_('Distância do menor',o=>{const x=dist(o);return x!=null?`<b>${fmtPct(x)}</b> ${faixaPill(it,o)}`:'—'},o=>md!=null&&dist(o)===md?'best':'')}
-  ${R_('Histórico',o=>chart(it,o,{w:220,h:70,mini:true}))}
-  ${ks.length?`<tr class="g"><td colspan="${cols.length+1}">O que você exige</td></tr>`+ks.map(k=>R_(esc(ROTULOS[k]||k),o=>{const s=(o.avaliacao||{})[k];return`<b>${s==='ok'?'✓ atende':s==='falha'?'✕ não atende':'? não confirmado'}</b>`},o=>(o.avaliacao||{})[k]==='ok'&&cols.some(c=>(c.avaliacao||{})[k]!=='ok')?'best':'')).join(''):''}
-  <tr class="g"><td colspan="${cols.length+1}">Como a Ana vê</td></tr>
-  ${R_('Resumo',o=>esc(o.dossie?.resumo||'—'))}${R_('A favor',o=>lista(o.dossie?.a_favor))}${R_('Contra',o=>lista(o.dossie?.contra))}${R_('Maior risco',o=>esc(o.dossie?.maior_risco||'—'))}
-  </tbody></table></div>`}
+function precoBloco(o,grande=true){const a=o.atual;
+  if(!a){const u=o.ultimo;
+    return u?`<div class="preco velho num">${R(valor(u))}</div><div class="small soft">${esc(u.loja)} · ${dm(u.data)}${u.estoque===false?" · esgotado":""}</div>`
+            :`<span class="soft small">sem preço visto</span>`}
+  return `<div class="preco num"${grande?"":" style='font-size:18px'"}>${R(valor(a))}</div>
+  <div class="small soft">${a.vista!=null?"à vista/Pix":"parcelado"} · ${esc(a.loja)} · ${dm(a.data)}</div>
+  ${a.parc&&a.vista!=null?`<div class="small">ou ${esc(a.parc.n)}x ${R(a.parc.v)} = ${R(totalParc(a))}</div>`:a.parc?`<div class="small">${esc(a.parc.n)}x ${R(a.parc.v)}</div>`:""}`}
 
-/* ================= casca ================= */
-function naFaixa(it){return it.opcoes.filter(o=>estado(o)==='catalogo'&&faixa(it,o)&&veredito(it,o)?.carimbo!=='Evitar').length}
-function rail(){const grp=m=>DATA.itens.filter(i=>i.item.modo===m).map(i=>{const n=naFaixa(i),c=i.contagem_estados||{},nn=i.opcoes.filter(o=>o.opcao.nova).length;
-  return`<button class="mi" data-item="${esc(i.item.id)}" aria-current="${i.item.id===ITEM}"><b>${esc(i.item.nome)}${n?`<span class="flag">${n} ${m==='preciso'?'bom preço':'excepcional'}</span>`:''}</b><small>${i.opcoes.length?`${c.catalogo||0} no catálogo${c.a_confirmar?` · ${c.a_confirmar} a confirmar`:''}${nn&&nn!==c.a_confirmar?` · ${nn} novas`:''}`:'sem opções ainda'}</small></button>`}).join('');
-  document.getElementById('railItems').innerHTML=`<h2>Preciso</h2>${grp('preciso')}<h2>Desejo</h2>${grp('desejo')}`;
-  document.getElementById('railNote').innerHTML=`Dados de ${dm(DATA.gerado_em)}/${DATA.gerado_em.slice(0,4)}.${(DATA.alertas||[]).length?`<ul>${DATA.alertas.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}`;
-  document.querySelectorAll('.mi').forEach(b=>b.onclick=()=>{ITEM=b.dataset.item;TAB='catalogo';SEL=null;CMP.clear();render(true)})}
-function cab(it){const C=it.dossie?.criterios||{};
-  const col=(t,a)=>`<div><h4 style="margin-top:0">${t}</h4>${a&&a.length?`<ul>${a.map(x=>`<li>${esc(x.texto)}${x.porque?`<small>${esc(x.porque)}</small>`:''}</li>`).join('')}</ul>`:'<p class="sub">—</p>'}</div>`;
-  const tem=['obrigatorio','conta_a_favor','elimina_na_hora','nao_pague_a_mais_por'].some(k=>(C[k]||[]).length);
-  return`<h1>${esc(it.item.nome)}</h1><div class="modo"><span class="pill">${esc(it.item.modo)}</span>${it.item.modo==='preciso'?'Aviso por e-mail quando uma loja vigiada sem PC fica até 10% acima do menor preço do período (6 meses, todas as fontes). Só opções do catálogo, com 7 dias de histórico.':'Aviso por e-mail só no preço excepcional: igual ou abaixo do menor do período.'}</div>
-  <details class="crit"><summary>Como a Ana avalia</summary>${tem?`<div class="critg">${col('Obrigatório',C.obrigatorio)}${col('Conta a favor',C.conta_a_favor)}${col('Elimina na hora',C.elimina_na_hora)}${col('Não pague a mais por',C.nao_pague_a_mais_por)}</div>`:'<p class="sub">Este item ainda não tem critérios no dossiê.</p>'}</details>`}
-function seg(it){const c=it.contagem_estados||{},nn=it.opcoes.filter(o=>o.opcao.nova).length;
-  return`<div class="seg" role="group" aria-label="Estado das opções">${[['catalogo','Catálogo',c.catalogo||0],['a_confirmar','A confirmar',(c.a_confirmar||0)+(nn?` · ${nn} novas`:'')],['verificadas','Verificadas',c.verificadas||0],['cmp','Comparar','']].map(([k,t,n])=>`<button data-tab="${k}" aria-pressed="${TAB===k}">${t} ${n}</button>`).join('')}</div>`}
-const chave=o=>(o.referencia?.dias_historico??0)<MIN_DIAS?1e9+(dist(o)??0):(dist(o)??1e9);
-function rows(it){return it.opcoes.filter(o=>estado(o)===TAB).sort((a,b)=>(dist(a)??1e9)-(dist(b)??1e9)||(a.melhor_preco??1e12)-(b.melhor_preco??1e12))}
-function linha(it,o){const x=dist(o),v=veredito(it,o);
-  return`<td><div class="mod">${esc(o.opcao.modelo)} ${o.opcao.nova?'<span class="pill l">nova</span>':''}</div><div class="sub">${esc(subOpcao(o))}</div><div class="only-m" style="margin-top:4px"><b>${estado(o)==='a_confirmar'?'a confirmar':esc(v?.carimbo||'')}</b></div></td>
-  <td>${o.melhor_preco!=null?`<div class="num"><b>${brl(o.melhor_preco)}</b></div><div class="sub">${esc(loja(o.loja))}${o.melhor_vendedor?' · vend. '+esc(o.melhor_vendedor):''}</div><div style="margin-top:4px">${marcadores(o)}</div>`:'<span class="soft">sem preço</span>'}</td>
-  <td>${x!=null?`<div class="num"><b>${fmtPct(x)}</b> <span class="sub hide-m">sobre ${brl(ref(o))}</span></div><div class="bar" aria-hidden="true"><span class="band" style="width:${10/60*100}%"></span><span class="dot" style="left:${Math.min(100,Math.max(0,x/60*100))}%"></span></div><div style="margin-top:6px">${faixaPill(it,o)}</div>`:'<span class="soft">sem referência</span>'}</td>
-  <td class="hide-m"><b>${estado(o)==='a_confirmar'?'a confirmar':esc(v?.carimbo||'—')}</b></td>`}
-function verificadas(it){const l=it.opcoes.filter(o=>estado(o)==='verificadas');if(!l.length)return'<p class="sub">Nenhuma opção verificada.</p>';
-  return`<div class="tw"><table><thead><tr><th>Opção</th><th>Por que saiu</th><th>Quem verificou</th></tr></thead><tbody>${l.map(o=>`<tr><td class="mod">${esc(o.opcao.modelo)}</td><td>${esc(o.opcao.motivo||'—')}</td><td class="soft">${o.opcao.verificada_por==='carrara'?'você':'Ana'}</td></tr>`).join('')}</tbody></table></div>`}
-function detalhe(it,o){const v=veredito(it,o),link=safeUrl(o.opcao.link);
-  return`<aside class="insp card" id="detalhe" aria-label="Detalhe de ${esc(o.opcao.modelo)}">${cabOpcao(it,o)}
-    ${v?`<p class="sub" style="margin:8px 0 0">Veredito: <b style="color:var(--s)">${esc(v.carimbo)}</b> · confiança ${esc(v.confianca||'—')} · ${dm(v.data)}</p>`:''}
-    <p class="resumo">${esc(o.dossie?.resumo||(estado(o)==='a_confirmar'?'Entrou pela busca automática. Falta comprovar os obrigatórios (python -m ana confirmar).':''))}</p>
-    ${link?`<p style="margin:0;font-size:14px"><a href="${esc(link)}" target="_blank" rel="noopener">Ver o anúncio achado pela busca</a></p>`:''}
-    <h4>Histórico de preço</h4>${chart(it,o,{w:430,h:190})}
-    <h4>Quanto pagar</h4>${quantoPagar(it,o)}
-    ${exige(it,o)}
-    <h4>A favor</h4>${lista(o.dossie?.a_favor)}<h4>Contra</h4>${lista(o.dossie?.contra)}
-    ${elimina(it,o)}
-    <h4>Maior risco</h4><p style="margin:0;font-size:14px">${esc(o.dossie?.maior_risco||'—')}</p>
-    <h4>Ofertas</h4>${ofertasHTML(o)}</aside>`}
-function lojas(){const L=DATA.lojas;if(!L)return'';
-  const S={ok:['✓','tudo lido'],atencao:['!','algumas falhas'],falha:['✕','só falhas'],sem_leitura:['–','sem leitura']};
-  return`<section class="lojas"><h3 class="dh">Lojas vigiadas sem PC</h3><p class="sub" style="margin-top:0">Saúde dos últimos ${L.dias} dias: cada tentativa de leitura do coletor no GitHub. "Sem estoque" conta como lido.</p>
-  <div class="tw"><table><thead><tr><th>Loja</th><th>Saúde</th><th class="num">Tentativas</th><th class="num">Com preço</th><th class="num hide-m">Sem estoque</th><th class="num">Falhas</th><th class="hide-m">Última</th></tr></thead><tbody>
-  ${L.vigiadas.map(x=>`<tr><td>${mk(x.marca)} ${esc(loja(x.loja))}</td><td><span class="saude"><i>${S[x.saude][0]}</i>${S[x.saude][1]}</span></td><td class="num">${x.tentativas}</td><td class="num">${x.com_preco}</td><td class="num hide-m">${x.sem_estoque}</td><td class="num">${x.falhas}</td><td class="sub hide-m">${dm(x.ultima)||'—'}</td></tr>`).join('')}</tbody></table></div>
-  <p style="font-size:14px">${mk('pc')} <b>Só a rodada no PC lê:</b> ${L.so_pc.length?L.so_pc.map(l=>esc(loja(l))).join(', '):'nenhuma'}.</p></section>`}
+function botaoLink(o){const a=o.atual,u=o.ultimo,l=seguro((a||u||{}).link);
+  if(!l)return "";return `<a class="btn${a?"":" ghost"}" href="${esc(l)}" target="_blank" rel="noopener noreferrer">${a?"Abrir oferta ↗":"Última oferta ↗"}</a>`}
 
-function V(){const it=item();
-  if(TAB==='cmp'){const all=it.opcoes.filter(o=>estado(o)!=='verificadas');
-    if(CMP.size<2){all.filter(o=>estado(o)==='catalogo'&&veredito(it,o)?.carimbo!=='Evitar').sort((a,b)=>chave(a)-chave(b)).slice(0,3).forEach(o=>CMP.add(o.opcao.id))}
-    const bt=o=>`<button data-pick="${esc(o.opcao.id)}" aria-pressed="${CMP.has(o.opcao.id)}">${esc(o.opcao.modelo)}</button>`;
-    const cat=all.filter(o=>estado(o)==='catalogo'),conf=all.filter(o=>estado(o)==='a_confirmar');
-    const nConf=conf.filter(o=>CMP.has(o.opcao.id)).length;
-    return`${cab(it)}${seg(it)}<p class="sub" style="margin:0">Escolha as opções do catálogo:</p><div class="pick" role="group" aria-label="Opções do catálogo a comparar">${cat.map(bt).join('')}</div>
-    ${conf.length?`<details class="crit" ${nConf||OPENCONF?'open':''} id="conf"><summary>Incluir opções a confirmar (${conf.length}${nConf?`, ${nConf} escolhidas`:''})</summary><div class="pick" role="group" aria-label="Opções a confirmar">${conf.map(bt).join('')}</div></details>`:''}
-    ${comparar(it,all.map(o=>o.opcao.id).filter(id=>CMP.has(id)))}${lojas()}`}
-  if(TAB==='verificadas')return`${cab(it)}${seg(it)}${verificadas(it)}${lojas()}`;
-  const rs=rows(it);const o=rs.find(x=>x.opcao.id===SEL)||rs[0];SEL=o?.opcao.id||null;
-  const tabela=rs.length?`<div class="tw"><table class="opt"><thead><tr><th>Opção</th><th>Melhor preço agora</th><th>Comparado ao menor</th><th class="hide-m">Veredito</th></tr></thead><tbody>${rs.map(x=>`<tr class="row ${x.opcao.id===SEL?'sel':''}" data-sel="${esc(x.opcao.id)}" tabindex="0" aria-selected="${x.opcao.id===SEL}">${linha(it,x)}</tr>`).join('')}</tbody></table></div><p class="sub">Clique numa linha para ver o detalhe ao lado.</p>`:'<p class="sub">Nenhuma opção aqui.</p>';
-  return`${cab(it)}${seg(it)}${legenda()}<div class="v1" style="margin-top:12px"><div>${tabela}</div>${o?detalhe(it,o):''}</div>${lojas()}`}
+// ---------- gráfico: uma marca por fonte, linha tracejada = menor de 30 dias ----------
+function mk(f,s=12){f=FONTES[f]?f:"zoom";const c=`var(--f-${f})`,h=s/2;
+  return `<svg width="${s}" height="${s}" aria-hidden="true">${f==="google"?`<rect x="${h-h*.6}" y="${h-h*.6}" width="${h*1.2}" height="${h*1.2}" transform="rotate(45 ${h} ${h})" fill="${c}"/>`
+   :f==="rodada"?`<circle cx="${h}" cy="${h}" r="${h-2}" fill="none" stroke="${c}" stroke-width="2.4"/>`
+   :f==="video"?`<rect x="1" y="1" width="${s-2}" height="${s-2}" fill="${c}"/>`
+   :f==="antigo"?`<path d="M${h} 1 L${s-1} ${s-1} L1 ${s-1} Z" fill="none" stroke="${c}" stroke-width="1.6"/>`
+   :`<circle cx="${h}" cy="${h}" r="${h-1}" fill="${c}"/>`}</svg>`}
+function legenda(fontes,temMin){return `<div class="legend">${fontes.map(f=>`<span>${mk(f)} ${esc(FONTES[f]||f)}</span>`).join("")}${temMin?`<span><svg width="18" height="6" aria-hidden="true"><line x1="0" x2="18" y1="3" y2="3" stroke="var(--ok)" stroke-dasharray="4 3" stroke-width="1.5"/></svg> menor de 30 dias</span>`:""}</div>`}
+function chart(o,w=520,h=200){
+  const pts=(o.obs||[]).map(x=>({...x,p:valor(x),d:dt(x.data)})).filter(x=>x.p!=null&&x.d);
+  if(!pts.length)return `<p class="small soft">Sem preços registrados.</p>`;
+  const P={l:74,r:12,t:12,b:24},m=o.min30,t1=HOJE.getTime(),t0=Math.min(...pts.map(x=>x.d.getTime()),t1-30*864e5);
+  let lo=Math.min(...pts.map(x=>x.p),...(m!=null?[m]:[])),hi=Math.max(...pts.map(x=>x.p),...(m!=null?[m]:[]));const pad=(hi-lo)*.15||hi*.05;lo-=pad;hi+=pad;
+  const X=t=>P.l+(t-t0)/((t1-t0)||1)*(w-P.l-P.r),Y=p=>P.t+(1-(p-lo)/((hi-lo)||1))*(h-P.t-P.b);let g="";
+  if(m!=null)g+=`<line x1="${P.l}" x2="${w-P.r}" y1="${Y(m)}" y2="${Y(m)}" stroke="var(--ok)" stroke-dasharray="5 4" stroke-width="1.5"/><text x="${w-P.r}" y="${Y(m)-5}" text-anchor="end" style="fill:var(--ok)">menor 30 dias ${R(m)}</text>`;
+  [lo+pad,hi-pad].forEach(v=>g+=`<text x="${P.l-8}" y="${Y(v)+4}" text-anchor="end">${R(Math.round(v)).replace(",00","")}</text>`);
+  [[t0,"start"],[(t0+t1)/2,"middle"],[t1,"end"]].forEach(([t,a])=>{const d=new Date(t);g+=`<text x="${X(t)}" y="${h-6}" text-anchor="${a}">${t===t1?"hoje":String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")}</text>`});
+  const z=pts.filter(x=>x.fonte==="zoom").sort((a,b)=>a.d-b.d);
+  if(z.length>1)g+=`<path d="${z.map((x,i)=>(i?"L":"M")+X(x.d.getTime()).toFixed(1)+","+Y(x.p).toFixed(1)).join("")}" fill="none" stroke="var(--f-zoom)" stroke-width="1.8"/>`;
+  pts.forEach(x=>{const f=FONTES[x.fonte]?x.fonte:"zoom",c=`var(--f-${f})`,r=4.5,X0=X(x.d.getTime()),Y0=Y(x.p),op=x.estoque===false?' opacity=".35"':"";
+    const tt=`<title>${esc(FONTES[f])} · ${esc(x.loja||"")} · ${dm(x.data)} · ${R(x.p)}${x.vista!=null?"":" (parcelado)"}${x.estoque===false?" · esgotado":""}</title>`;
+    g+=f==="google"?`<rect x="${X0-r}" y="${Y0-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${X0} ${Y0})" fill="${c}"${op}>${tt}</rect>`
+     :f==="rodada"?`<circle cx="${X0}" cy="${Y0}" r="${r+.5}" fill="var(--p2)" stroke="${c}" stroke-width="2.6"${op}>${tt}</circle>`
+     :f==="video"?`<rect x="${X0-r}" y="${Y0-r}" width="${2*r}" height="${2*r}" fill="${c}"${op}>${tt}</rect>`
+     :f==="antigo"?`<path d="M${X0} ${Y0-r-1} L${X0+r+1} ${Y0+r} L${X0-r-1} ${Y0+r} Z" fill="none" stroke="${c}" stroke-width="1.8"${op}>${tt}</path>`
+     :`<circle cx="${X0}" cy="${Y0}" r="3" fill="${c}"${op}>${tt}</circle>`});
+  const fontes=Object.keys(FONTES).filter(f=>pts.some(x=>(FONTES[x.fonte]?x.fonte:"zoom")===f));
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="Histórico de preços de ${esc(o.modelo)}">${g}</svg>${legenda(fontes,m!=null)}`}
 
-function render(rolar){
-  location.hash=new URLSearchParams({item:ITEM,aba:TAB,...(SEL?{opcao:SEL}:{})}).toString();
-  rail();const m=document.getElementById('main');m.innerHTML=V();
-  m.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;SEL=null;render()});
-  m.querySelectorAll('[data-sel]').forEach(r=>{const f=()=>{SEL=r.dataset.sel;render();
-      if(matchMedia('(max-width:1200px)').matches)document.getElementById('detalhe')?.scrollIntoView({behavior:'smooth'});
-      else document.querySelector(`[data-sel="${CSS.escape(SEL)}"]`)?.focus()};
-    r.onclick=f;r.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
-  const dc=m.querySelector('#conf');if(dc)dc.ontoggle=()=>{OPENCONF=dc.open};
-  m.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{const y=scrollY;const id=b.dataset.pick;CMP.has(id)?CMP.delete(id):CMP.add(id);render();scrollTo(0,y)});
-  if(rolar)scrollTo(0,0)}
+function tabelaObs(o){const all=o.obs||[],soltas=all.filter(x=>x.fonte!=="zoom"&&x.fonte!=="antigo").sort((a,b)=>b.data.localeCompare(a.data));
+  const resumo=f=>{const z=all.filter(x=>x.fonte===f);if(!z.length)return "";const vs=z.map(valor).filter(v=>v!=null),ds=z.map(x=>x.data).sort();
+    return `<tr><td>${mk(f,10)} ${f}</td><td colspan="2" class="small">${z.length} pontos de ${dm(ds[0])} a ${dm(ds[ds.length-1])}${vs.length?` · menor ${R(Math.min(...vs))}`:""}</td><td></td><td></td></tr>`};
+  if(!all.length)return `<p class="small soft">Sem observações nos últimos 180 dias.</p>`;
+  return `<table class="obs"><tr><th>Fonte</th><th>Loja</th><th>À vista</th><th>Parcelado</th><th>Data</th></tr>
+  ${soltas.map(x=>`<tr><td>${mk(x.fonte,10)} ${esc(x.fonte)}</td><td>${esc(x.loja||"")}${x.estoque===false?' <span class="soft">· esgotado</span>':""}${x.desconto_anunciado?' <span class="soft">· anuncia desconto</span>':""}</td><td class="num">${x.vista!=null?R(x.vista):"—"}</td><td class="num small">${x.parc?esc(x.parc.n)+"x "+R(x.parc.v):"—"}</td><td>${dm(x.data)}</td></tr>`).join("")}
+  ${resumo("zoom")}${resumo("antigo")}</table>`}
+
+// ---------- qualidade ----------
+const notasBloco=o=>`<div><span class="nota" style="font-size:20px">${ehNum(o.nota)?o.nota.toFixed(1):"—"}</span> <span class="small soft">nota da Ana</span></div>
+  ${(o.notas||[]).length?`<ul class="check small">${o.notas.map(n=>`<li><b>${ehNum(n.valor)?n.valor.toFixed(1):esc(n.valor)}</b> · ${esc(n.fonte)}</li>`).join("")}</ul>`:""}`;
+const ul=a=>a&&a.length?`<ul class="check small">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<span class="small soft">—</span>`;
+const prosCons=o=>`<div style="margin:8px 0"><h4>Prós</h4>${ul(o.pros)}<h4>Contras</h4>${ul(o.contras)}</div>`;
+const conferir=o=>`<h4>⚠ conferir antes de comprar</h4>${ul(o.conferir)}`;
+function detalhe(o){return `<div style="display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap"><div><h2>${esc(o.rank)}. ${esc(o.modelo)}</h2>${selos(o)}</div><div style="text-align:right">${precoBloco(o)}<div style="margin-top:6px">${botaoLink(o)}</div></div></div>
+  <div class="hpanel"><div style="margin:14px 0"><h4>Preços encontrados</h4>${chart(o,640,220)}</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"><div><h4>Por fonte</h4>${tabelaObs(o)}</div><div><h4>Qualidade</h4>${notasBloco(o)}${prosCons(o)}${conferir(o)}</div></div></div>`}
+
+// ---------- comparação (largura total) ----------
+function comparacao(ops,comparar){
+  const melhorDe=(vs,modo)=>{const n=vs.filter(ehNum);if(n.length<2||!modo)return null;const b=modo==="maior"?Math.max(...n):Math.min(...n);return n.filter(v=>v===b).length===n.length?null:b};
+  const crit=f=>String(f==null?"":f).split(" (")[0].trim();
+  const criterios=[...new Set(ops.flatMap(o=>(o.notas||[]).map(n=>crit(n.fonte))))];
+  const precoRef=o=>{const r=refOp(o);return r?valor(r):null};
+  const linhas=[["Ranking",o=>o.rank,"menor"],["Nota da Ana",o=>o.nota,"maior"],
+    ...criterios.map(c=>[c,o=>(o.notas||[]).find(n=>crit(n.fonte)===c),"maior"]),
+    ...comparar.map(c=>[c.rotulo||c.chave,o=>(o.specs||{})[c.chave],c.melhor]),
+    ["Menor preço",precoRef,"menor"],["Selos",o=>(o.selos||[]).map(s=>s.texto).join("; "),null],
+    ["Prós",o=>(o.pros||[]).join("; "),null],["Contras",o=>(o.contras||[]).join("; "),null],["⚠ conferir antes de comprar",o=>(o.conferir||[]).join("; "),null]];
+  return `<table class="cmp"><tr><th></th>${ops.map(o=>`<th style="text-transform:none;font-size:14px;color:var(--s)">${esc(o.rank)}. ${esc(o.modelo)}</th>`).join("")}</tr>
+  ${linhas.map(([n,f,modo])=>{const cel=ops.map(f),vs=cel.map(v=>v&&typeof v==="object"&&!Array.isArray(v)?v.valor:v),b=melhorDe(vs,modo);
+    return `<tr><td class="small soft">${esc(n)}</td>${vs.map((v,i)=>`<td class="small${b!=null&&v===b?" melhor":""}"${cel[i]&&cel[i].fonte?` title="${esc(cel[i].fonte)}"`:""}>${n==="Menor preço"?(v==null?"sem preço visto":R(v)):esc(txt(v))}</td>`).join("")}</tr>`}).join("")}</table>`}
+
+// ---------- filtros e ordenação ----------
+function filtrar(it){let l=it.opcoes.slice();
+  if(F.soAtual)l=l.filter(o=>o.atual);
+  if(F.soQueda)l=l.filter(o=>(o.selos||[]).some(s=>s.tipo==="queda_real"));
+  const pr=o=>{const r=refOp(o);return r?valor(r):null};
+  const nulosPorUltimo=(f,dir)=>(a,b)=>{const x=f(a),y=f(b);if(x==null&&y==null)return a.rank-b.rank;if(x==null)return 1;if(y==null)return -1;return dir*(x-y)||a.rank-b.rank};
+  return l.sort(F.ordem==="rank"?(a,b)=>a.rank-b.rank:F.ordem==="preco"?nulosPorUltimo(pr,1):nulosPorUltimo(o=>o.nota_por_real,-1))}
+const barra=()=>`<div class="filtros"><b class="small">Ordenar</b>
+  <select id="ordem" aria-label="Ordenar"><option value="rank">Melhor → pior (ranking da Ana)</option><option value="preco">Menor preço</option><option value="cb">Nota por real</option></select>
+  <span class="soft">|</span><button class="chip ${F.soAtual?"on":""}" data-tg="soAtual" aria-pressed="${F.soAtual}">Só com preço atual</button><button class="chip ${F.soQueda?"on":""}" data-tg="soQueda" aria-pressed="${F.soQueda}">Só queda real</button></div>`;
+
+// ---------- cabeçalho, texto do topo, rodapé ----------
+function cab(it){const s=DATA.sentinela;
+  const sent=s&&s.data?`sentinela ${dm(s.data)}, ${Array.isArray(s.sinais)?s.sinais.length:0} sinal(is)`:"sentinela sem dados";
+  return `<h1>${esc(it.nome)}</h1><p class="soft small">${esc(it.modo||"")} · última rodada ${DATA.ultima_rodada?dm(DATA.ultima_rodada):"nenhuma ainda"} · ${esc(sent)} · dados de ${dm(DATA.gerado_em)}</p>`}
+function caixaTexto(it){const t=(it.textos||{})[F.ordem];if(!t)return "";
+  return `<div class="reco"><h3>${TITULOS[F.ordem]} <span class="soft" style="text-transform:none;letter-spacing:0;font-weight:400">· muda com a ordenação</span></h3><p>${esc(t)}</p></div>`}
+function rodape(it){const c=it.candidatas||[],r=it.reprovadas||[];
+  const cand=c.map(x=>{const pend=lista(x.pendentes),nao=lista(x.nao_atende);
+    return `<tr><td>${esc(x.modelo||x.id)}<div class="small soft">${esc(x.origem||"")}</div>
+      ${nao.length?`<div class="small"><b>Não atende:</b> ${esc(nao.join("; "))}</div>`:""}${pend.length?`<div class="small"><b>Falta confirmar:</b> ${esc(pend.join("; "))}</div>`:""}
+      ${x.pedido?`<div class="small soft">Pedido atual: ${x.pedido==="busca"?"Ana busca em outra fonte":"Carrara confere"}</div>`:""}
+      <code class="cmd" id="cmd-${esc(x.id)}" hidden></code></td>
+      <td><button class="chip" data-pedir="${esc(x.id)}" data-como="busca">Ana busca em outra fonte</button> <button class="chip" data-pedir="${esc(x.id)}" data-como="confere">Eu confiro</button></td></tr>`}).join("");
+  const rep=r.map(x=>`<tr><td>${esc(x.modelo||x.id)}<div class="small soft">${esc(x.motivo||"")}${x.fonte?" · "+esc(x.fonte):""}${x.por?" · por "+esc(x.por):""}</div></td><td></td></tr>`).join("");
+  return `<details id="rodape" style="margin-top:18px"${OPEN_RODAPE?" open":""}><summary class="small"><b>${c.length} aguardando decisão</b> · ${r.length} reprovadas</summary>
+  <table>${cand}${rep}</table>${c.length?`<p class="small soft">O painel não grava. Os botões mostram o comando para você mandar no chat.</p>`:""}</details>`}
+
+// ---------- tela ----------
+function render(){const app=document.getElementById("app"),it=item();
+  const abas=DATA.itens.length>1?`<div class="tabs">${DATA.itens.map(i=>`<button data-item="${esc(i.id)}" aria-pressed="${i.id===ITEM}">${esc(i.nome)}</button>`).join("")}</div>`:"";
+  if(!it.opcoes.length){app.innerHTML=`<div class="wrap">${abas}${cab(it)}<div class="empty">Nenhuma opção no catálogo deste item ainda.</div>${rodape(it)}</div>`;ligar();return}
+  const l=filtrar(it);if(!l.find(o=>o.id===SEL)&&l[0])SEL=l[0].id;
+  const o=it.opcoes.find(x=>x.id===SEL&&l.includes(x));
+  const cmpOps=it.opcoes.filter(x=>CMP.has(x.id)).sort((a,b)=>a.rank-b.rank);
+  app.innerHTML=`<div class="wrap">${abas}${cab(it)}${caixaTexto(it)}${barra()}
+  <div class="card" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;align-items:center"><b>Comparação direta</b><span>${CMP.size>=2?`<button class="chip" id="limpacmp">limpar</button>`:""}</span></div>
+   ${cmpOps.length>=2?`<div style="overflow:auto;margin-top:8px">${comparacao(cmpOps,it.comparar||[])}</div>`:`<p class="small soft" style="margin:4px 0">Marque "comparar" em 2 ou mais opções da lista: a tabela aparece aqui, lado a lado.</p>`}</div>
+  <div class="md"><div class="lista">${l.length?l.map(x=>`<div class="it ${x.id===SEL?"on":""}" data-sel="${esc(x.id)}" tabindex="0" role="button"><div class="rank">${esc(x.rank)}</div>
+     <div><b>${esc(x.modelo)}</b> <span class="small soft">nota ${ehNum(x.nota)?x.nota.toFixed(1):"—"}</span><br>${selos(x)}<br><label class="small soft" style="display:inline-flex;gap:4px;align-items:center"><input type="checkbox" data-cmp="${esc(x.id)}" ${CMP.has(x.id)?"checked":""}> comparar</label></div>
+     <div style="text-align:right">${precoBloco(x,false)}</div></div>`).join(""):`<p class="soft">Nenhuma opção com esses filtros.</p>`}${rodape(it)}</div>
+  <div class="det card">${o?detalhe(o):"Nenhuma opção com esses filtros."}</div></div></div>`;
+  ligar()}
+
+function ligar(){const q=s=>document.querySelectorAll(s),g=id=>document.getElementById(id);
+  const ord=g("ordem");if(ord){ord.value=F.ordem;ord.onchange=()=>{F.ordem=ord.value;render()}}
+  q("[data-tg]").forEach(b=>b.onclick=()=>{F[b.dataset.tg]=!F[b.dataset.tg];render()});
+  q("[data-item]").forEach(b=>b.onclick=()=>{ITEM=b.dataset.item;SEL=null;CMP.clear();try{history.replaceState(null,"","#item="+encodeURIComponent(ITEM))}catch(e){}render()});
+  q("[data-sel]").forEach(r=>{const f=()=>{SEL=r.dataset.sel;render();document.querySelector(`[data-sel="${CSS.escape(SEL)}"]`)?.focus()};
+    r.onclick=e=>{if(e.target.closest("label,input"))return;f()};r.onkeydown=e=>{if(e.target!==r)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}}});
+  q("[data-cmp]").forEach(c=>c.onchange=()=>{c.checked?CMP.add(c.dataset.cmp):CMP.delete(c.dataset.cmp);const y=scrollY;render();scrollTo(0,y)});
+  if(g("limpacmp"))g("limpacmp").onclick=()=>{CMP.clear();render()};
+  const rod=g("rodape");if(rod)rod.ontoggle=()=>{OPEN_RODAPE=rod.open};
+  q("[data-pedir]").forEach(b=>b.onclick=()=>{const c=g("cmd-"+b.dataset.pedir);if(!c)return;
+    c.textContent=`python -m ana pedir ${b.dataset.pedir} --como ${b.dataset.como}`;c.hidden=false;
+    try{navigator.clipboard.writeText(c.textContent).catch(()=>{})}catch(e){}})}
 
 (async()=>{
-  try{const r=await fetch('painel_data.json',{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json()}
-  catch(e){document.getElementById('main').innerHTML='<div class="empty">Não consegui ler painel_data.json (dados da última coleta).</div>';return}
+  const app=document.getElementById("app");
+  try{const r=await fetch('painel_data.json',{cache:'no-store'});if(!r.ok)throw 0;DATA=await r.json();if(!DATA||!Array.isArray(DATA.itens))throw 0}
+  catch(e){app.innerHTML='<div class="empty">Não consegui ler painel_data.json (dados da última coleta).</div>';return}
+  HOJE=dt(DATA.gerado_em)||new Date();
   const h=new URLSearchParams(location.hash.slice(1));
-  ITEM=DATA.itens.some(i=>i.item.id===h.get('item'))?h.get('item'):(DATA.itens.find(i=>i.item.modo==='preciso')||DATA.itens[0])?.item.id;
-  if(!ITEM){document.getElementById('main').innerHTML='<div class="empty">Nenhum item ainda.</div>';return}
-  if(['catalogo','a_confirmar','verificadas','cmp'].includes(h.get('aba')))TAB=h.get('aba');
-  SEL=h.get('opcao');render();
+  ITEM=DATA.itens.some(i=>i.id===h.get("item"))?h.get("item"):(DATA.itens.find(i=>i.modo==="preciso")||DATA.itens[0])?.id;
+  if(!ITEM){app.innerHTML='<div class="empty">Nenhum item ainda.</div>';return}
+  render();
 })();
 </script>
 </body>
