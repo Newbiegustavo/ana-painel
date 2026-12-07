@@ -5,7 +5,7 @@
     "data": "2026-12-07",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 12
+      "2026-12": 18
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -604,12 +604,61 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-b5",
               "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Casa & Video",
+              "vista": 5643.17,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": null,
+          "atual": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Casa & Video",
+            "vista": 5643.17,
+            "parc": {
+              "n": 10,
+              "v": 679.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Casa & Video",
+            "vista": 5643.17,
+            "parc": {
+              "n": 10,
+              "v": 679.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
+            "via": null
+          },
           "min30": 4939.0,
-          "selos": [],
+          "selos": [
+            {
+              "tipo": "acima_min30",
+              "texto": "14% acima do menor de 30 dias"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 17% mais barato"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         },
@@ -881,7 +930,7 @@
               "data": "2026-12-07",
               "fonte": "rodada",
               "loja": "LG",
-              "vista": 5851.05,
+              "vista": 6159.0,
               "parc": null,
               "estoque": false,
               "desconto_anunciado": false,
@@ -925,7 +974,7 @@
               "data": "2026-12-07",
               "fonte": "rodada",
               "loja": "LG",
-              "vista": 5851.05,
+              "vista": 6159.0,
               "parc": null,
               "estoque": false,
               "desconto_anunciado": false,
@@ -1429,6 +1478,17 @@
               "estoque": true,
               "desconto_anunciado": true,
               "link": "https://www.magazineluiza.com.br/smart-tv-55-lg-4k-uhd-oled-evo-ai-oled55c6psa-webos-26-2026/p/241766200/et/elit/",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 8399.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:5481905729325278573,headlineOfferDocid:5481905729325278573,imageDocid:3507364844562029348,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
             }
           ],
@@ -2292,6 +2352,17 @@
               "desconto_anunciado": false,
               "link": "https://site.fastshop.com.br/smart-tv-4k-tcl-qd-mini-led-55%E2%80%9D-polegadas-com-hdmi-2-1--dolby-vision-iq--subwoofer--144hz-vrr-e-wi-fi---55c6k-tk55c6kpto_prd-121394/p",
               "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
@@ -2682,6 +2753,17 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
               "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4180.0,
+              "parc": null,
+              "estoque": false,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?q=TV+LG+QNED85+55+polegadas&udm=28",
+              "via": "Google Shopping"
             }
           ],
           "atual": null,
