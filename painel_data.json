@@ -6282,7 +6282,7 @@
           "opcao": {
             "id": "tv-55-ps5-samsung-qef1-55",
             "item_id": "tv-55-ps5",
-            "modelo": "Samsung Vision AI TV 55\" QLED 4K 55QEF1 4K 2025 Pontos QuÃ¢nticos Processador com AI Xbox Cloud Gaming 7 Anos de AtualizaÃ§Ã£o",
+            "modelo": "Samsung Vision AI TV 55\" QLED 4K 55QEF1 4K 2025 Pontos Quânticos Processador com AI Xbox Cloud Gaming 7 Anos de Atualização",
             "urls": [
               {
                 "loja": "carrefour",
@@ -6295,12 +6295,12 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": null,
-          "loja": null,
-          "melhor_marca": null,
-          "melhor_vendedor": null,
-          "idade_oferta_dias": null,
-          "data_oferta": null,
+          "melhor_preco": 2849.05,
+          "loja": "carrefour",
+          "melhor_marca": "coletor",
+          "melhor_vendedor": "Carrefour",
+          "idade_oferta_dias": 1,
+          "data_oferta": "2026-12-06",
           "avaliacao": {
             "tamanho_min": "?",
             "hz_nativo_min": "?",
@@ -6309,22 +6309,55 @@
             "allm": "?"
           },
           "nota_requisitos": 0.5,
-          "serie_180d": [],
+          "serie_180d": [
+            [
+              "2026-12-06",
+              2849.05
+            ]
+          ],
           "serie_por_fonte": {
-            "coletor": [],
+            "coletor": [
+              [
+                "2026-12-06",
+                2849.05
+              ]
+            ],
             "amazon_firecrawl": [],
             "pc": []
           },
-          "min_60d": null,
-          "referencia": null,
-          "historico_curto": false,
-          "bom_preco": null,
-          "excepcional": null,
+          "min_60d": 2849.05,
+          "referencia": {
+            "valor": 2849.05,
+            "fonte": "coletor",
+            "loja": "carrefour",
+            "data": "2026-12-06",
+            "dias_historico": 2
+          },
+          "historico_curto": true,
+          "bom_preco": {
+            "ok": true,
+            "limite": 3133.96,
+            "origem": "10% sobre o menor"
+          },
+          "excepcional": true,
           "desconto_real": null,
-          "fontes_usadas": [],
+          "fontes_usadas": [
+            "coletor"
+          ],
           "ofertas": {
-            "data": null,
-            "lista": [],
+            "data": "2026-12-06",
+            "lista": [
+              {
+                "vendedor": "Carrefour",
+                "preco_vista": 2849.05,
+                "preco_parcelado": 2999.0,
+                "parcelas": 15,
+                "marketplace": "nao",
+                "loja": "carrefour",
+                "url": "https://www.carrefour.com.br/produto/samsung-vision-ai-tv-55-qled-4k-55qef1-4k-2025-pontos-quanticos-processador-com-ai-xbox-cloud-gaming-7-anos-de-atualizacao-336453673",
+                "marca": "coletor"
+              }
+            ],
             "antiga": false,
             "pc": []
           },
@@ -6336,7 +6369,7 @@
           "opcao": {
             "id": "tv-55-ps5-samsung-m75h-65",
             "item_id": "tv-55-ps5",
-            "modelo": "Samsung Smart TV 65\" Mini LED 4K M75H 2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de AtualizaÃ§Ã£o",
+            "modelo": "Samsung Smart TV 65\" Mini LED 4K M75H 2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de Atualização",
             "urls": [
               {
                 "loja": "carrefour",
@@ -6413,6 +6446,16 @@
                 "marketplace": "sim",
                 "loja": "kabum",
                 "url": "https://www.kabum.com.br/produto/1071517/smart-tv-samsung-un65m75hagxzd-65-mini-led-4k-preto-bivolt",
+                "marca": "coletor"
+              },
+              {
+                "vendedor": "Carrefour",
+                "preco_vista": 3799.05,
+                "preco_parcelado": 3999.0,
+                "parcelas": 15,
+                "marketplace": "nao",
+                "loja": "carrefour",
+                "url": "https://www.carrefour.com.br/produto/samsung-smart-tv-65-mini-led-4k-m75h-2027-vision-ai-companion-modo-futebol-xbox-cloud-gaming-canais-gratuitos-7-anos-de-atualizacao-340396979",
                 "marca": "coletor"
               }
             ],
@@ -6772,10 +6815,10 @@
             "entrada": "2026-12-06",
             "nova": true
           },
-          "melhor_preco": 3199.0,
-          "loja": "kabum",
+          "melhor_preco": 2944.05,
+          "loja": "carrefour",
           "melhor_marca": "coletor",
-          "melhor_vendedor": "Magalu",
+          "melhor_vendedor": "Carrefour",
           "idade_oferta_dias": 1,
           "data_oferta": "2026-12-06",
           "avaliacao": {
@@ -6789,31 +6832,31 @@
           "serie_180d": [
             [
               "2026-12-06",
-              3199.0
+              2944.05
             ]
           ],
           "serie_por_fonte": {
             "coletor": [
               [
                 "2026-12-06",
-                3199.0
+                2944.05
               ]
             ],
             "amazon_firecrawl": [],
             "pc": []
           },
-          "min_60d": 3199.0,
+          "min_60d": 2944.05,
           "referencia": {
-            "valor": 3199.0,
+            "valor": 2944.05,
             "fonte": "coletor",
-            "loja": "kabum",
+            "loja": "carrefour",
             "data": "2026-12-06",
             "dias_historico": 2
           },
           "historico_curto": true,
           "bom_preco": {
             "ok": true,
-            "limite": 3518.9,
+            "limite": 3238.46,
             "origem": "10% sobre o menor"
           },
           "excepcional": true,
@@ -6825,6 +6868,26 @@
             "data": "2026-12-06",
             "lista": [
               {
+                "vendedor": "miranda computação O Carrefour garante a sua compra.",
+                "preco_vista": 2811.6,
+                "preco_parcelado": null,
+                "parcelas": null,
+                "marketplace": "sim",
+                "loja": "carrefour",
+                "url": "https://www.carrefour.com.br/produto/smart-tv-lg-55-qned-mini-led-ai-4k-55qned70bsa-wifi-bluetooth-hdr10-webos-26-340951716",
+                "marca": "coletor"
+              },
+              {
+                "vendedor": "Carrefour",
+                "preco_vista": 2944.05,
+                "preco_parcelado": null,
+                "parcelas": null,
+                "marketplace": "nao",
+                "loja": "carrefour",
+                "url": "https://www.carrefour.com.br/produto/smart-tv-lg-55-polegadas-55qned70bsa-4k-uhd-qned-mini-led-ai-340269861",
+                "marca": "coletor"
+              },
+              {
                 "vendedor": "Magalu",
                 "preco_vista": 3199.0,
                 "preco_parcelado": 3199.0,
@@ -6832,6 +6895,16 @@
                 "marketplace": "sim",
                 "loja": "kabum",
                 "url": "https://www.kabum.com.br/produto/1049021/smart-tv-lg-qned-mini-led-ai-4k-55-com-recurso-para-jogos-google-assistente-e-wi-fi-55qned70bsa-bivolt",
+                "marca": "coletor"
+              },
+              {
+                "vendedor": "taqi O Carrefour garante a sua compra.",
+                "preco_vista": 3216.9,
+                "preco_parcelado": null,
+                "parcelas": null,
+                "marketplace": "sim",
+                "loja": "carrefour",
+                "url": "https://www.carrefour.com.br/produto/smart-tv-lg-55-polegadas-qned-mini-led-ai-4k-qned70-2026-340457487",
                 "marca": "coletor"
               }
             ],
@@ -9454,8 +9527,8 @@
       {
         "loja": "americanas",
         "marca": "coletor",
-        "tentativas": 6,
-        "com_preco": 6,
+        "tentativas": 7,
+        "com_preco": 7,
         "sem_estoque": 0,
         "falhas": 0,
         "ultima": "2026-12-06",
@@ -9464,19 +9537,19 @@
       {
         "loja": "carrefour",
         "marca": "coletor",
-        "tentativas": 10,
-        "com_preco": 0,
+        "tentativas": 15,
+        "com_preco": 5,
         "sem_estoque": 0,
         "falhas": 10,
         "ultima": "2026-12-06",
-        "saude": "falha"
+        "saude": "atencao"
       },
       {
         "loja": "fastshop",
         "marca": "coletor",
-        "tentativas": 12,
+        "tentativas": 14,
         "com_preco": 0,
-        "sem_estoque": 12,
+        "sem_estoque": 14,
         "falhas": 0,
         "ultima": "2026-12-06",
         "saude": "ok"
@@ -9484,9 +9557,9 @@
       {
         "loja": "kabum",
         "marca": "coletor",
-        "tentativas": 74,
-        "com_preco": 62,
-        "sem_estoque": 12,
+        "tentativas": 105,
+        "com_preco": 91,
+        "sem_estoque": 14,
         "falhas": 0,
         "ultima": "2026-12-06",
         "saude": "ok"
@@ -9494,9 +9567,9 @@
       {
         "loja": "zoom",
         "marca": "coletor",
-        "tentativas": 52,
-        "com_preco": 16,
-        "sem_estoque": 36,
+        "tentativas": 62,
+        "com_preco": 20,
+        "sem_estoque": 42,
         "falhas": 0,
         "ultima": "2026-12-06",
         "saude": "ok"
@@ -9654,8 +9727,7 @@
   },
   "alertas": [
     "TV 55\"+ para PS5: 4 preço(s) com mais de 3 dias",
-    "TV 55\"+ para PS5: 32 opção(ões) ativas sem veredito",
-    "5 falha(s) de coleta na última rodada do coletor"
+    "TV 55\"+ para PS5: 32 opção(ões) ativas sem veredito"
   ],
   "bastidores": {
     "rodada": "04/12, sob demanda (só fontes grátis: teto da missão em 199/200)",
