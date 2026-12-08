@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-07",
+  "gerado_em": "2026-12-08",
   "ultima_rodada": "2026-12-07",
   "sentinela": {
-    "data": "2026-12-07",
+    "data": "2026-12-08",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 18
+      "2026-12": 22
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -137,9 +137,373 @@
       ],
       "opcoes": [
         {
+          "id": "tv-55-ps5-lg-mrgb85-55",
+          "modelo": "LG Mini RGB MRGB85 55\" (55MRGB85BSC, 2026)",
+          "rank": 1,
+          "nota": null,
+          "notas": [],
+          "pros": [],
+          "contras": [],
+          "conferir": [
+            "Antes de pagar, confirme VRR e ALLM na ficha da LG Brasil"
+          ],
+          "specs": {
+            "hz_nativo": 120,
+            "hdmi21_portas": 4,
+            "vrr": null,
+            "allm": null,
+            "inferido": [],
+            "polegadas": 55
+          },
+          "obs": [
+            {
+              "data": "2026-12-06",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5149.0,
+              "parc": {
+                "n": 10,
+                "v": 514.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1053703/smart-tv-55-lg-4k-ultra-hd-mini-rgb-55mrgb85bsc-webos-26-2026",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5149.0,
+              "parc": {
+                "n": 10,
+                "v": 514.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1053703/smart-tv-55-lg-4k-ultra-hd-mini-rgb-55mrgb85bsc-webos-26-2026",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 4199.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4559.05,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4799.0,
+              "parc": {
+                "n": 10,
+                "v": 479.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1053703",
+              "via": null
+            }
+          ],
+          "atual": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Fast Shop",
+            "vista": 4199.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 4799.0,
+            "parc": {
+              "n": 10,
+              "v": 479.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.kabum.com.br/produto/1053703",
+            "via": null
+          },
+          "min30": null,
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            }
+          ],
+          "nota_por_real": null,
+          "dominada_por": null
+        },
+        {
+          "id": "tv-55-ps5-tcl-c6k-65",
+          "modelo": "TCL C6K 65\" (QD-Mini LED, 144 Hz)",
+          "rank": 2,
+          "nota": null,
+          "notas": [],
+          "pros": [],
+          "contras": [],
+          "conferir": [
+            "Antes de pagar, confirme que pelo menos 2 das 4 HDMI são 2.1"
+          ],
+          "specs": {
+            "hz_nativo": 144,
+            "hdmi21_portas": null,
+            "vrr": true,
+            "allm": true,
+            "inferido": [],
+            "polegadas": 65
+          },
+          "obs": [
+            {
+              "data": "2026-12-06",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5099.0,
+              "parc": {
+                "n": 10,
+                "v": 509.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5099.0,
+              "parc": {
+                "n": 10,
+                "v": 509.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4691.08,
+              "parc": {
+                "n": 10,
+                "v": 509.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 4699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 5599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/938060",
+              "via": null
+            }
+          ],
+          "atual": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Magalu",
+            "vista": 4691.08,
+            "parc": {
+              "n": 10,
+              "v": 509.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+            "via": "Zoom"
+          },
+          "ultimo": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 5599.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.kabum.com.br/produto/938060",
+            "via": null
+          },
+          "min30": null,
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 8% mais barato"
+            }
+          ],
+          "nota_por_real": null,
+          "dominada_por": null
+        },
+        {
+          "id": "tv-55-ps5-tcl-q7d-65",
+          "modelo": "TCL Q7D Pro 65\" (SQD-Mini LED, 144 Hz)",
+          "rank": 3,
+          "nota": null,
+          "notas": [],
+          "pros": [],
+          "contras": [],
+          "conferir": [
+            "Antes de pagar, confirme que pelo menos 2 das 4 HDMI são 2.1"
+          ],
+          "specs": {
+            "hz_nativo": 144,
+            "hdmi21_portas": null,
+            "vrr": true,
+            "allm": true,
+            "inferido": [],
+            "polegadas": 65
+          },
+          "obs": [
+            {
+              "data": "2026-12-06",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5497.2,
+              "parc": {
+                "n": 10,
+                "v": 610.8
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1060886/smart-tv-tcl-65-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10-144-hz-65q7dpro",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "antigo",
+              "loja": "kabum",
+              "vista": 5497.2,
+              "parc": {
+                "n": 10,
+                "v": 610.8
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1060886/smart-tv-tcl-65-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10-144-hz-65q7dpro",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 5497.2,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.kabum.com.br/produto/1060886",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5680.44,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5802.6,
+              "parc": {
+                "n": 8,
+                "v": 763.5
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
+              "via": "Zoom"
+            }
+          ],
+          "atual": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 5497.2,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": true,
+            "link": "https://www.kabum.com.br/produto/1060886",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Fast Shop",
+            "vista": 5802.6,
+            "parc": {
+              "n": 8,
+              "v": 763.5
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
+            "via": "Zoom"
+          },
+          "min30": null,
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            }
+          ],
+          "nota_por_real": null,
+          "dominada_por": null
+        },
+        {
           "id": "tv-a400m-55",
           "modelo": "TCL A400M 55\" (QD-Mini LED, 144 Hz)",
-          "rank": 1,
+          "rank": 4,
           "nota": null,
           "notas": [],
           "pros": [
@@ -475,6 +839,17 @@
               "desconto_anunciado": true,
               "link": "https://www.magazineluiza.com.br/smart-tv-tcl-55-polegadas-qd-mini-led-4k-a400m-wifi-bluetooth-google-tv-hdr10-144-hz-vrr-55a400m/p/jgee978h8f/et/elit/",
               "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3833.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
             }
           ],
           "atual": {
@@ -526,7 +901,7 @@
         {
           "id": "tv-b5-55",
           "modelo": "LG OLED B5 55\" (2025)",
-          "rank": 2,
+          "rank": 5,
           "nota": null,
           "notas": [],
           "pros": [
@@ -663,336 +1038,9 @@
           "dominada_por": null
         },
         {
-          "id": "tv-b6-55",
-          "modelo": "LG OLED B6 55\" (2026, OLED55B6PSA)",
-          "rank": 3,
-          "nota": null,
-          "notas": [],
-          "pros": [
-            "Único que confirma todos os 5 obrigatórios — loja LG",
-            "PIX com 5% de desconto, ou 12x sem juros — loja LG",
-            "De R$ 7.499 por R$ 5.851,05 — loja LG"
-          ],
-          "contras": [
-            "Mais caro que a C6K em cerca de R$ 2.600 — preços de 02/12 e 03/12",
-            "Preço igual ao topo do histórico do Zoom (5.099 a 5.851) — Zoom, até 18/11",
-            "Uma loja só — Buscapé"
-          ],
-          "conferir": [
-            "Burn-in (marca permanente): evite jogar o mesmo jogo todo dia por horas, não desligue as proteções e não use brilho máximo (vídeo EscolhaSegura)",
-            "Compare com o preço da Amazon e do Mercado Livre antes de fechar",
-            "Se for parcelar, 12x sem juros sai R$ 308 mais caro que o PIX"
-          ],
-          "specs": {
-            "hz_nativo": 120,
-            "hdmi21_portas": 4,
-            "vrr": true,
-            "allm": true,
-            "inferido": [],
-            "polegadas": 55
-          },
-          "obs": [
-            {
-              "data": "2026-10-28",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5099.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-10-29",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5099.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-10-30",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5399.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-10-31",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5399.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-01",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5399.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-02",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5399.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-03",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5235.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-04",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5235.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-05",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5235.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-06",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5235.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-07",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5235.15,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-08",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5543.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-09",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5543.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-10",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5543.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-13",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-14",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-15",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-16",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-17",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-11-18",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5851.05,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-hdr-oled55b6psa",
-              "via": null
-            },
-            {
-              "data": "2026-12-03",
-              "fonte": "antigo",
-              "loja": "loja lg",
-              "vista": 5851.05,
-              "parc": {
-                "n": 12,
-                "v": 513.25
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b6psa/",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "LG",
-              "vista": 6159.0,
-              "parc": null,
-              "estoque": false,
-              "desconto_anunciado": false,
-              "link": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b6psa/",
-              "via": null
-            }
-          ],
-          "atual": null,
-          "ultimo": null,
-          "min30": 5235.15,
-          "selos": [],
-          "nota_por_real": null,
-          "dominada_por": null
-        },
-        {
-          "id": "tv-c5-55",
-          "modelo": "LG OLED evo C5 55\" (2025, OLED55C5PSA)",
-          "rank": 4,
-          "nota": null,
-          "notas": [],
-          "pros": [
-            "Melhor imagem entre as do vídeo — vídeo EscolhaSegura"
-          ],
-          "contras": [
-            "Geração anterior ao B6 e ao C6 — LG",
-            "Brilho menor em sala clara — veredito da Ana"
-          ],
-          "conferir": [
-            "Burn-in (marca permanente): evite jogar o mesmo jogo todo dia por horas, não desligue as proteções e não use brilho máximo (vídeo EscolhaSegura)"
-          ],
-          "specs": {
-            "hz_nativo": 120,
-            "hdmi21_portas": 4,
-            "vrr": true,
-            "allm": true,
-            "inferido": [],
-            "polegadas": 55
-          },
-          "obs": [
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "LG",
-              "vista": 6159.0,
-              "parc": null,
-              "estoque": false,
-              "desconto_anunciado": false,
-              "link": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c5psa/",
-              "via": null
-            }
-          ],
-          "atual": null,
-          "ultimo": null,
-          "min30": null,
-          "selos": [],
-          "nota_por_real": null,
-          "dominada_por": null
-        },
-        {
           "id": "tv-c6-55",
           "modelo": "LG OLED evo C6 55\" (referência)",
-          "rank": 5,
+          "rank": 6,
           "nota": null,
           "notas": [],
           "pros": [
@@ -1541,7 +1589,7 @@
         {
           "id": "tv-c6k-55",
           "modelo": "TCL C6K 55\" (QD-Mini LED, 144 Hz)",
-          "rank": 6,
+          "rank": 7,
           "nota": null,
           "notas": [],
           "pros": [
@@ -2363,6 +2411,17 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3672.57,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
             }
           ],
           "atual": {
@@ -2401,382 +2460,152 @@
           "dominada_por": null
         },
         {
-          "id": "tv-qned85-55",
-          "modelo": "LG QNED85 55\" (QNED evo Mini LED)",
-          "rank": 7,
+          "id": "tv-r85h-55",
+          "modelo": "Samsung Micro RGB R85H 55\" (2026)",
+          "rank": 8,
           "nota": null,
           "notas": [],
           "pros": [
-            "Nota 4,4 em 150 avaliações — Amazon"
+            "Ficha de jogo completa — RTINGS"
           ],
           "contras": [
-            "Preço perto do OLED B6 — Amazon e Loja LG"
+            "Preço de OLED — Amazon",
+            "Tecnologia nova, sem histórico de defeitos — veredito da Ana"
           ],
           "conferir": [
-            "Confira na nota o código do modelo brasileiro"
+            "Antes de pagar, confirme o ALLM na ficha da Samsung Brasil: até aqui só uma análise em vídeo o cita"
           ],
           "specs": {
-            "hz_nativo": 120,
+            "hz_nativo": 144,
             "hdmi21_portas": 4,
             "vrr": true,
-            "allm": true,
+            "allm": null,
             "inferido": [],
             "polegadas": 55
           },
           "obs": [
             {
-              "data": "2026-11-05",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5211.46,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-06",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5211.46,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-07",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5211.46,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-08",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5211.46,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-09",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-10",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-11",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-12",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-13",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-14",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-15",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-16",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-17",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-18",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-19",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-20",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-21",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-22",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-23",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-24",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5225.32,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-25",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-26",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-27",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-28",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-29",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-11-30",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-12-01",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
-              "data": "2026-12-02",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
-              "via": null
-            },
-            {
               "data": "2026-12-03",
               "fonte": "antigo",
               "loja": "amazon",
-              "vista": 5243.41,
+              "vista": 5716.13,
               "parc": null,
               "estoque": true,
               "desconto_anunciado": false,
-              "link": "https://www.amazon.com.br/dp/B0F5WZYP2Y",
+              "link": "https://www.amazon.com.br/dp/B0HJFCWFJM",
               "via": null
             },
             {
-              "data": "2026-12-03",
-              "fonte": "zoom",
-              "loja": "Zoom (histórico)",
-              "vista": 5243.41,
-              "parc": null,
+              "data": "2026-12-06",
+              "fonte": "antigo",
+              "loja": "amazon",
+              "vista": 5716.13,
+              "parc": {
+                "n": 12,
+                "v": 501.41
+              },
               "estoque": true,
               "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qned-55-lg-evo-4k-hdr-qned85a",
+              "link": "https://www.amazon.com.br/dp/B0HJFCWFJM",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "antigo",
+              "loja": "amazon",
+              "vista": 5716.13,
+              "parc": {
+                "n": 12,
+                "v": 501.41
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.amazon.com.br/dp/B0HJFCWFJM",
               "via": null
             },
             {
               "data": "2026-12-07",
               "fonte": "rodada",
               "loja": "KaBuM",
-              "vista": 4180.0,
-              "parc": null,
-              "estoque": false,
+              "vista": 5653.77,
+              "parc": {
+                "n": 10,
+                "v": 628.2
+              },
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.kabum.com.br/produto/1065869",
+              "via": null
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5658.92,
+              "parc": {
+                "n": 10,
+                "v": 615.1
+              },
+              "estoque": true,
               "desconto_anunciado": false,
-              "link": "https://www.google.com/search?q=TV+LG+QNED85+55+polegadas&udm=28",
-              "via": "Google Shopping"
+              "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-07",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5899.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
+              "via": "Zoom"
             }
           ],
-          "atual": null,
-          "ultimo": null,
-          "min30": 5211.46,
-          "selos": [],
+          "atual": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 5653.77,
+            "parc": {
+              "n": 10,
+              "v": 628.2
+            },
+            "estoque": true,
+            "desconto_anunciado": true,
+            "link": "https://www.kabum.com.br/produto/1065869",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-07",
+            "fonte": "rodada",
+            "loja": "Fast Shop",
+            "vista": 5899.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
+            "via": "Zoom"
+          },
+          "min30": null,
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 10% mais barato"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         },
         {
           "id": "tv-s85f-55",
           "modelo": "Samsung OLED S85F 55\" (QN55S85FAGXZD, 2025)",
-          "rank": 8,
+          "rank": 9,
           "nota": null,
           "notas": [],
           "pros": [],
@@ -2849,7 +2678,7 @@
         {
           "id": "tv-s85h-55",
           "modelo": "Samsung OLED S85H 55\" (referência)",
-          "rank": 9,
+          "rank": 10,
           "nota": null,
           "notas": [],
           "pros": [],
@@ -2947,54 +2776,36 @@
           ],
           "nota_por_real": null,
           "dominada_por": null
-        },
-        {
-          "id": "tv-u7q-55",
-          "modelo": "Hisense U7Q 55\" (55U7QG, mini-LED 144 Hz)",
-          "rank": 10,
-          "nota": null,
-          "notas": [],
-          "pros": [
-            "Ficha de jogo completa em mini-LED — Fast Shop",
-            "4,5 estrelas na Amazon — Amazon"
-          ],
-          "contras": [
-            "Sem preço lido — Fast Shop, Amazon"
-          ],
-          "conferir": [],
-          "specs": {
-            "hz_nativo": 144,
-            "hdmi21_portas": null,
-            "vrr": true,
-            "allm": true,
-            "inferido": [],
-            "polegadas": 55
-          },
-          "obs": [
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 3084.04,
-              "parc": null,
-              "estoque": false,
-              "desconto_anunciado": false,
-              "link": "https://site.fastshop.com.br/smart-tv-hisense-miniled-4k-55--polegadas-com-processador-ai--filmmaker-mode--alexa-e-wi-fi---55u7qg-hh55u7qgpto_prd/p",
-              "via": null
-            }
-          ],
-          "atual": null,
-          "ultimo": null,
-          "min30": null,
-          "selos": [],
-          "nota_por_real": null,
-          "dominada_por": null
         }
       ],
       "candidatas": [
         {
-          "id": "tv-r85h-55",
-          "modelo": "Samsung Micro RGB R85H 55\" (2026)",
+          "id": "tv-b6-55",
+          "modelo": "LG OLED B6 55\" (2026, OLED55B6PSA)",
+          "origem": "levantamento da Ana no Cowork (antes do coletor)",
+          "pendentes": [],
+          "nao_atende": [],
+          "pedido": null
+        },
+        {
+          "id": "tv-u7q-55",
+          "modelo": "Hisense U7Q 55\" (55U7QG, mini-LED 144 Hz)",
+          "origem": "levantamento da Ana no Cowork (antes do coletor)",
+          "pendentes": [],
+          "nao_atende": [],
+          "pedido": null
+        },
+        {
+          "id": "tv-qned85-55",
+          "modelo": "LG QNED85 55\" (QNED evo Mini LED)",
+          "origem": "levantamento da Ana no Cowork (antes do coletor)",
+          "pendentes": [],
+          "nao_atende": [],
+          "pedido": null
+        },
+        {
+          "id": "tv-c5-55",
+          "modelo": "LG OLED evo C5 55\" (2025, OLED55C5PSA)",
           "origem": "levantamento da Ana no Cowork (antes do coletor)",
           "pendentes": [],
           "nao_atende": [],
@@ -3041,14 +2852,6 @@
           "pedido": null
         },
         {
-          "id": "tv-55-ps5-tcl-c6k-65",
-          "modelo": "Smart TV 65\" TCL 4K UHD MiniLED 65C6K 120Hz Google TV AiPQ Google Assistente 4 HDMI 2 USB",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
           "id": "tv-55-ps5-philips-pug8100-65",
           "modelo": "Smart Tv 65 \" Philips 4k Ambilight 65pug8100/78 Titan Os Hdr10+ Dolby Atmos",
           "origem": "busca KaBuM, lista parcial",
@@ -3068,22 +2871,6 @@
           "id": "tv-55-ps5-lg-qned70-55",
           "modelo": "Smart Tv Lg Qned Mini LED Ai 4k 55\" \" Com Recurso Para Jogos, Google Assistente E Wi-fi - 55qned70bsa Bivolt",
           "origem": "busca Carrefour e KaBuM, lista parcial na KaBuM",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-lg-mrgb85-55",
-          "modelo": "Smart TV 55\" LG 4K Ultra HD Mini RGB 55MRGB85BSC WebOS 26 2026",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-q7d-65",
-          "modelo": "Smart TV TCL 65 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 65Q7DPRO",
-          "origem": "busca KaBuM, lista parcial",
           "pendentes": [],
           "nao_atende": [],
           "pedido": null
