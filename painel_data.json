@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-11",
+  "gerado_em": "2026-12-12",
   "ultima_rodada": "2026-12-07",
   "sentinela": {
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 34
+      "2026-12": 38
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -838,6 +838,17 @@
             },
             {
               "data": "2026-12-10",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3833.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
+            },
+            {
+              "data": "2026-12-11",
               "fonte": "zoom",
               "loja": "Zoom (histórico)",
               "vista": 3833.46,
@@ -2489,6 +2500,28 @@
             },
             {
               "data": "2026-12-11",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-11",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3599.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
               "fonte": "google",
               "loja": "Uau CAIXA",
               "vista": 3998.98,
