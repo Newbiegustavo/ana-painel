@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-12",
-  "ultima_rodada": "2026-12-07",
+  "gerado_em": "2026-12-13",
+  "ultima_rodada": "2026-12-12",
   "sentinela": {
-    "data": "2026-12-12",
+    "data": "2026-12-13",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 38
+      "2026-12": 42
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -46,11 +46,65 @@
           "contras": [],
           "conferir": [],
           "specs": {},
-          "obs": [],
-          "atual": null,
-          "ultimo": null,
+          "obs": [
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 1259.08,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+Samsung+HW-B650F",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 1340.84,
+              "parc": {
+                "n": 10,
+                "v": 148.98
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/home-theater/home-theater-soundbar-samsung-370-w-3-1-canais-2-hdmi-hw-b650f-zd",
+              "via": "Zoom"
+            }
+          ],
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Amazon",
+            "vista": 1259.08,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+Samsung+HW-B650F",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 1340.84,
+            "parc": {
+              "n": 10,
+              "v": 148.98
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.zoom.com.br/home-theater/home-theater-soundbar-samsung-370-w-3-1-canais-2-hdmi-hw-b650f-zd",
+            "via": "Zoom"
+          },
           "min30": null,
-          "selos": [],
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         },
@@ -64,11 +118,70 @@
           "contras": [],
           "conferir": [],
           "specs": {},
-          "obs": [],
-          "atual": null,
-          "ultimo": null,
+          "obs": [
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 777.96,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+JBL+SB180",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 897.54,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+JBL+SB180",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 909.41,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+JBL+SB180",
+              "via": "Google Shopping"
+            }
+          ],
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Amazon",
+            "vista": 777.96,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+JBL+SB180",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 909.41,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+JBL+SB180",
+            "via": "Google Shopping"
+          },
           "min30": null,
-          "selos": [],
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         },
@@ -82,11 +195,79 @@
           "contras": [],
           "conferir": [],
           "specs": {},
-          "obs": [],
-          "atual": null,
-          "ultimo": null,
+          "obs": [
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 904.51,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+LG+S40T",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 997.91,
+              "parc": {
+                "n": 8,
+                "v": 134.12
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/home-theater/home-theater-soundbar-lg-300-w-2-1-canais-s40t",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 1099.9,
+              "parc": {
+                "n": 10,
+                "v": 122.21
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+LG+S40T",
+              "via": "Google Shopping"
+            }
+          ],
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 904.51,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+LG+S40T",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 1099.9,
+            "parc": {
+              "n": 10,
+              "v": 122.21
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=soundbar+LG+S40T",
+            "via": "Google Shopping"
+          },
           "min30": null,
-          "selos": [],
+          "selos": [
+            {
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         }
@@ -219,18 +400,58 @@
               "desconto_anunciado": false,
               "link": "https://www.kabum.com.br/produto/1053703",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4559.05,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 4559.05,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4799.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1053703",
+              "via": null
             }
           ],
-          "atual": null,
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Magalu",
+            "vista": 4559.05,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+55MRGB85BSC",
+            "via": "Google Shopping"
+          },
           "ultimo": {
-            "data": "2026-12-07",
+            "data": "2026-12-12",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 4799.0,
-            "parc": {
-              "n": 10,
-              "v": 479.9
-            },
+            "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
             "link": "https://www.kabum.com.br/produto/1053703",
@@ -239,8 +460,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -329,25 +550,85 @@
               "desconto_anunciado": false,
               "link": "https://www.kabum.com.br/produto/938060",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 4098.71,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4167.31,
+              "parc": {
+                "n": 10,
+                "v": 452.96
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/911480",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4177.26,
+              "parc": {
+                "n": 10,
+                "v": 464.14
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 4299.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+              "via": "Zoom"
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
-            "loja": "KaBuM",
-            "vista": 5599.0,
+            "loja": "Amazon",
+            "vista": 4098.71,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.kabum.com.br/produto/938060",
-            "via": null
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Fast Shop",
+            "vista": 4299.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
+            "via": "Zoom"
           },
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -436,28 +717,95 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
               "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5680.44,
+              "parc": {
+                "n": 10,
+                "v": 610.8
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5802.6,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5802.6,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 6108.0,
+              "parc": {
+                "n": 10,
+                "v": 610.79
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1060886",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
-            "loja": "Fast Shop",
-            "vista": 5802.6,
+            "loja": "Magalu",
+            "vista": 5680.44,
             "parc": {
-              "n": 8,
-              "v": 763.5
+              "n": 10,
+              "v": 610.8
             },
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
-            "via": "Zoom"
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "KaBuM",
+            "vista": 6108.0,
+            "parc": {
+              "n": 10,
+              "v": 610.79
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.kabum.com.br/produto/1060886",
+            "via": null
           },
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 7% mais barato"
             }
           ],
           "nota_por_real": null,
@@ -857,28 +1205,86 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 3419.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://lista.mercadolivre.com.br/smart-tv-tcl-55a400m",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 3833.46,
+              "parc": {
+                "n": 10,
+                "v": 412.2
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3833.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55A400M",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3833.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
-            "loja": "Magalu",
-            "vista": 3833.46,
-            "parc": {
-              "n": 10,
-              "v": 412.2
-            },
+            "loja": "Mercado Livre",
+            "vista": 3419.0,
+            "parc": null,
             "estoque": true,
             "desconto_anunciado": true,
-            "link": "https://www.magazineluiza.com.br/smart-tv-tcl-55-polegadas-qd-mini-led-4k-a400m-wifi-bluetooth-google-tv-hdr10-144-hz-vrr-55a400m/p/jgee978h8f/et/elit/",
+            "link": "https://lista.mercadolivre.com.br/smart-tv-tcl-55a400m",
             "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Amazon",
+            "vista": 3833.46,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55A400M",
+            "via": "Google Shopping"
           },
           "min30": 2699.9,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "promocao_falsa",
+              "texto": "promoção falsa"
+            },
+            {
+              "tipo": "acima_min30",
+              "texto": "27% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -1007,28 +1413,77 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:53279872327716708,headlineOfferDocid:53279872327716708,imageDocid:18439499778082228598,rds:PC_2975984253917521676|PROD_PC_2975984253917521676,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
+              "via": null
+            },
+            {
+              "data": "2026-12-13",
+              "fonte": "google",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:53279872327716708,headlineOfferDocid:53279872327716708,imageDocid:18439499778082228598,rds:PC_2975984253917521676|PROD_PC_2975984253917521676,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
             "loja": "Casa & Video",
-            "vista": 5643.17,
+            "vista": 5507.19,
             "parc": {
               "n": 10,
               "v": 679.9
             },
             "estoque": true,
-            "desconto_anunciado": false,
+            "desconto_anunciado": true,
+            "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Casa & Video",
+            "vista": 5507.19,
+            "parc": {
+              "n": 10,
+              "v": 679.9
+            },
+            "estoque": true,
+            "desconto_anunciado": true,
             "link": "https://www.casaevideo.com.br/smart-tv-lg-oled-ai-b5-4k-de-55-polegadas-2025-bivolt-4465816/p",
             "via": null
           },
           "min30": 4939.0,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "promocao_falsa",
+              "texto": "promoção falsa"
+            },
+            {
+              "tipo": "acima_min30",
+              "texto": "12% acima do menor de 30 dias"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 19% mais barato"
             }
           ],
           "nota_por_real": null,
@@ -1578,6 +2033,17 @@
               "estoque": true,
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:5481905729325278573,headlineOfferDocid:5481905729325278573,imageDocid:3507364844562029348,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "LG",
+              "vista": 6569.1,
+              "parc": null,
+              "estoque": false,
+              "desconto_anunciado": false,
+              "link": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c6psa/",
               "via": null
             }
           ],
@@ -2530,11 +2996,115 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 3599.1,
+              "parc": {
+                "n": 10,
+                "v": 399.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 3649.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 3999.0,
+              "parc": {
+                "n": 10,
+                "v": 399.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/938048",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3599.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-13",
+              "fonte": "google",
+              "loja": "bi-sipariş",
+              "vista": 3595.67,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:18105375185405542245,headlineOfferDocid:18105375185405542245,imageDocid:3420687161696726390,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-13",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": null,
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 3599.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55C6K",
+            "via": "Google Shopping"
+          },
           "ultimo": {
-            "data": "2026-12-07",
+            "data": "2026-12-12",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 3999.0,
@@ -2550,8 +3120,8 @@
           "min30": 2499.98,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "acima_min30",
+              "texto": "44% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -2659,15 +3229,64 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
               "via": "Zoom"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 5653.77,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.kabum.com.br/produto/1065869",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 6019.36,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+Micro+RGB+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 6044.4,
+              "parc": {
+                "n": 10,
+                "v": 671.6
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
+              "via": "Zoom"
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
-            "loja": "Fast Shop",
-            "vista": 5899.0,
+            "loja": "KaBuM",
+            "vista": 5653.77,
             "parc": null,
+            "estoque": true,
+            "desconto_anunciado": true,
+            "link": "https://www.kabum.com.br/produto/1065869",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Magalu",
+            "vista": 6044.4,
+            "parc": {
+              "n": 10,
+              "v": 671.6
+            },
             "estoque": true,
             "desconto_anunciado": false,
             "link": "https://www.zoom.com.br/tv/smart-tv-lcd-55-samsung-4k-micro-rgb-r85h",
@@ -2676,8 +3295,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -2722,25 +3341,57 @@
               "desconto_anunciado": false,
               "link": "https://shop.samsung.com/br/samsung-vision-ai-tv-55-oled-4k-s85f-2025/p",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Samsung",
+              "vista": 5998.89,
+              "parc": null,
+              "estoque": false,
+              "desconto_anunciado": false,
+              "link": "https://shop.samsung.com/br/samsung-vision-ai-tv-55-oled-4k-s85f-2025/p",
+              "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 6999.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=QN55S85FAGXZD",
+              "via": "Google Shopping"
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-07",
+          "atual": {
+            "data": "2026-12-12",
             "fonte": "rodada",
             "loja": "Mercado Livre",
             "vista": 6999.0,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.mercadolivre.com.br/tv-samsung-oled-4k-s85f-vision-ai-2025-de-55-polegadas/p/MLB57091359",
-            "via": null
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=QN55S85FAGXZD",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 6999.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=QN55S85FAGXZD",
+            "via": "Google Shopping"
           },
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -2804,11 +3455,68 @@
               "desconto_anunciado": false,
               "link": "https://www.kabum.com.br/produto/1060843/samsung-tv-55-oled-s85h",
               "via": null
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5303.23,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5398.2,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5799.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-12",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 6699.0,
+              "parc": {
+                "n": 10,
+                "v": 669.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1060843",
+              "via": null
             }
           ],
-          "atual": null,
+          "atual": {
+            "data": "2026-12-12",
+            "fonte": "rodada",
+            "loja": "Amazon",
+            "vista": 5303.23,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+S85H+55",
+            "via": "Google Shopping"
+          },
           "ultimo": {
-            "data": "2026-12-07",
+            "data": "2026-12-12",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 6699.0,
@@ -2818,14 +3526,14 @@
             },
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.kabum.com.br/produto/1060843/samsung-tv-55-oled-s85h",
+            "link": "https://www.kabum.com.br/produto/1060843",
             "via": null
           },
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 07/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
