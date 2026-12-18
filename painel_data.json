@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-17",
+  "gerado_em": "2026-12-18",
   "ultima_rodada": "2026-12-17",
   "sentinela": {
-    "data": "2026-12-17",
+    "data": "2026-12-18",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 58
+      "2026-12": 62
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -1523,16 +1523,27 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55A400M",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-17",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
             }
           ],
           "atual": {
-            "data": "2026-12-15",
+            "data": "2026-12-17",
             "fonte": "rodada",
-            "loja": "Amazon",
-            "vista": 3419.0,
+            "loja": "Mercado Livre",
+            "vista": 3899.0,
             "parc": null,
             "estoque": true,
-            "desconto_anunciado": true,
+            "desconto_anunciado": false,
             "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55A400M",
             "via": "Google Shopping"
           },
@@ -1550,12 +1561,8 @@
           "min30": 2699.9,
           "selos": [
             {
-              "tipo": "promocao_falsa",
-              "texto": "promoção falsa"
-            },
-            {
               "tipo": "acima_min30",
-              "texto": "27% acima do menor de 30 dias"
+              "texto": "44% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -1846,6 +1853,42 @@
               "fonte": "google",
               "loja": "Desertcart.ae",
               "vista": 11099.71,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-17",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4939.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-55-lg-4k-b5",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:53279872327716708,headlineOfferDocid:53279872327716708,imageDocid:18439499778082228598,rds:PC_2975984253917521676|PROD_PC_2975984253917521676,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 11045.47,
               "parc": null,
               "estoque": true,
               "desconto_anunciado": false,
@@ -2646,6 +2689,42 @@
               "fonte": "google",
               "loja": "Desertcart.ae",
               "vista": 12471.7,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:4363313410852696258,headlineOfferDocid:4363313410852696258,imageDocid:11154958967624978115,rds:PC_11276182879648868733|PROD_PC_11276182879648868733,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-17",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "WebContinental",
+              "vista": 6732.06,
+              "parc": {
+                "n": 8,
+                "v": 870.52
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:2611620126063335265,headlineOfferDocid:2611620126063335265,imageDocid:10137898607477792547,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 12277.21,
               "parc": null,
               "estoque": true,
               "desconto_anunciado": false,
@@ -3913,13 +3992,46 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-17",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3689.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "bi-sipariş",
+              "vista": 3545.14,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:18105375185405542245,headlineOfferDocid:18105375185405542245,imageDocid:3420687161696726390,rds:PC_2875456284208472575|PROD_PC_2875456284208472575,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-18",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
-            "data": "2026-12-15",
+            "data": "2026-12-17",
             "fonte": "rodada",
-            "loja": "Mercado Livre",
-            "vista": 3599.0,
+            "loja": "Magalu",
+            "vista": 3689.1,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
@@ -3941,7 +4053,7 @@
           "selos": [
             {
               "tipo": "acima_min30",
-              "texto": "44% acima do menor de 30 dias"
+              "texto": "48% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
