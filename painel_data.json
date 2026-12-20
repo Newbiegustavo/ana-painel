@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-19",
+  "gerado_em": "2026-12-20",
   "ultima_rodada": "2026-12-17",
   "sentinela": {
-    "data": "2026-12-19",
+    "data": "2026-12-20",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 66
+      "2026-12": 70
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -471,17 +471,7 @@
               "via": null
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Fast Shop",
-            "vista": 4199.0,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": true,
-            "link": "https://site.fastshop.com.br/smart-tv-4k-lg-mini-rgb-evo-55%E2%80%9D-polegadas-processador-a8-ai-gen-3--super-upscaling--120hz-nativo---dolby-vision-e-hdr10---55mrgb85bsc-lg55mrgb85pto_prd-173916/p",
-            "via": null
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -496,8 +486,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -704,17 +694,7 @@
               "via": "Google Shopping"
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Loja TCL",
-            "vista": 4481.1,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": true,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -729,8 +709,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -948,17 +928,7 @@
               "via": "Google Shopping"
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Loja TCL",
-            "vista": 5498.1,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -973,8 +943,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -1559,19 +1529,34 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL A400M 55 polegadas&prds=productid:10729441197677504704,headlineOfferDocid:10729441197677504704,imageDocid:3808445641249365567,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-19",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Loja TCL",
+              "vista": 5159.0,
+              "parc": {
+                "n": 10,
+                "v": 515.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL A400M 55 polegadas&prds=productid:10729441197677504704,headlineOfferDocid:10729441197677504704,imageDocid:3808445641249365567,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Mercado Livre",
-            "vista": 3899.0,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55A400M",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -1586,8 +1571,8 @@
           "min30": 2699.9,
           "selos": [
             {
-              "tipo": "acima_min30",
-              "texto": "44% acima do menor de 30 dias"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -1944,22 +1929,34 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:53279872327716708,headlineOfferDocid:53279872327716708,imageDocid:18439499778082228598,rds:PC_2975984253917521676|PROD_PC_2975984253917521676,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 11063.01,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Casa & Video",
-            "vista": 5507.19,
-            "parc": {
-              "n": 10,
-              "v": 679.9
-            },
-            "estoque": true,
-            "desconto_anunciado": true,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=Smart+TV+LG+OLED+B5+55",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -1977,16 +1974,8 @@
           "min30": 4939.0,
           "selos": [
             {
-              "tipo": "promocao_falsa",
-              "texto": "promoção falsa"
-            },
-            {
-              "tipo": "acima_min30",
-              "texto": "12% acima do menor de 30 dias"
-            },
-            {
-              "tipo": "pix",
-              "texto": "Pix 19% mais barato"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -2802,19 +2791,53 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:4363313410852696258,headlineOfferDocid:4363313410852696258,imageDocid:11154958967624978115,rds:PC_11276182879648868733|PROD_PC_11276182879648868733,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-19",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Eletro JP",
+              "vista": 7738.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:11782210955815227706,headlineOfferDocid:11782210955815227706,imageDocid:18086878044632251572,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Frioteck",
+              "vista": 7738.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:7588905688381668400,headlineOfferDocid:7588905688381668400,imageDocid:9247543725539394679,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 12296.7,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:4363313410852696258,headlineOfferDocid:4363313410852696258,imageDocid:11154958967624978115,rds:PC_11276182879648868733|PROD_PC_11276182879648868733,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Amazon",
-            "vista": 6569.09,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=LG+OLED55C6PSA",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -2827,7 +2850,12 @@
             "via": "Google Shopping"
           },
           "min30": 6299.0,
-          "selos": [],
+          "selos": [
+            {
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
+            }
+          ],
           "nota_por_real": null,
           "dominada_por": null
         },
@@ -4119,19 +4147,31 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-19",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3914.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-20",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Magalu",
-            "vista": 3689.1,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+55C6K",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -4146,8 +4186,8 @@
           "min30": 2499.98,
           "selos": [
             {
-              "tipo": "acima_min30",
-              "texto": "48% acima do menor de 30 dias"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -4370,17 +4410,7 @@
               "via": "Google Shopping"
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "KaBuM",
-            "vista": 5979.93,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": true,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+Samsung+Micro+RGB+R85H+55",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -4395,8 +4425,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -4487,17 +4517,7 @@
               "via": "Google Shopping"
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Mercado Livre",
-            "vista": 6999.0,
-            "parc": null,
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=Samsung+OLED+S85F+55+QN55S85FAGXZD",
-            "via": "Google Shopping"
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -4512,8 +4532,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
@@ -4709,20 +4729,7 @@
               "via": "Google Shopping"
             }
           ],
-          "atual": {
-            "data": "2026-12-17",
-            "fonte": "rodada",
-            "loja": "Magalu",
-            "vista": 5451.3,
-            "parc": {
-              "n": 10,
-              "v": 605.7
-            },
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.magazineluiza.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/fhf5f6je3k/et/elit/?seller_id=fastshop2",
-            "via": null
-          },
+          "atual": null,
           "ultimo": {
             "data": "2026-12-17",
             "fonte": "rodada",
@@ -4737,12 +4744,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "sem_historico",
-              "texto": "sem histórico"
-            },
-            {
-              "tipo": "pix",
-              "texto": "Pix 10% mais barato"
+              "tipo": "ultimo_visto",
+              "texto": "último visto 17/12"
             }
           ],
           "nota_por_real": null,
