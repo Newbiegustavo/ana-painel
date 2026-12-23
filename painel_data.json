@@ -5,7 +5,7 @@
     "data": "2026-12-23",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 82
+      "2026-12": 86
     },
     "ultimo_email": null,
     "sinalizados": {}
@@ -250,8 +250,8 @@
       "nome": "TV 55\"+ para PS5",
       "modo": "preciso",
       "textos": {
-        "preco": null,
-        "rank": null,
+        "preco": "Em 23/12, a melhor compra é a TCL Q7D Pro 65\": R$ 5.498,10 no Pix na Loja TCL, ou R$ 5.538,41 com frete. C6K e A400M ainda estão caras perto do que já custaram: a próxima chance é a liquidação da Magalu, em 08/01. Na Loja TCL, o Pix sai 10% mais barato e só aparece no site, não no Google Shopping.",
+        "rank": "A numeração da lista ainda não é um ranking, porque falta definir a nota das TVs. Vereditos de 23/12: Compra para a TCL Q7D Pro 65\"; Espera para C6K 65\", C6K 55\" e A400M 55\". A Q7D Pro se destaca pelo controle de luz (646 zonas), pelo brilho para sala clara e pelo som com subwoofer. As OLED ainda ganham em sala escura, pelo preto perfeito.",
         "cb": null
       },
       "comparar": [
@@ -293,11 +293,14 @@
           "rank": 1,
           "nota": null,
           "notas": [],
-          "pros": [],
-          "contras": [],
-          "conferir": [
-            "Antes de pagar, confirme VRR e ALLM na ficha da LG Brasil"
+          "pros": [
+            "4 HDMI para console — LG Brasil",
+            "Input lag baixo; nota 8,3 em jogos — choose.tv"
           ],
+          "contras": [
+            "Luz pela borda, com 6 zonas medidas: halo e acende/apaga em cena escura — choose.tv"
+          ],
+          "conferir": [],
           "specs": {
             "hz_nativo": 120,
             "hdmi21_portas": 4,
@@ -581,10 +584,17 @@
           "rank": 2,
           "nota": null,
           "notas": [],
-          "pros": [],
-          "contras": [],
+          "pros": [
+            "Som 2.1 com subwoofer — Zoom",
+            "Mini LED de 65\" mais barata do catálogo — rodada de 23/12"
+          ],
+          "contras": [
+            "Custou R$ 3.975,70 na Black Friday — Antihype, 26/11",
+            "Lote de 2026 com chip mais fraco; alguns donos dizem ter conseguido troca ou estorno — relatos no Pelando, sem comunicado da TCL"
+          ],
           "conferir": [
-            "Antes de pagar, confirme que pelo menos 2 das 4 HDMI são 2.1"
+            "Na KaBuM quem vende é a Fast Shop, com nota 2,8 de 5 no site",
+            "Por R$ 1.017,00 a mais na Loja TCL, a Q7D Pro 65\" é melhor em brilho e em zonas"
           ],
           "specs": {
             "hz_nativo": 144,
@@ -934,10 +944,23 @@
           "rank": 3,
           "nota": null,
           "notas": [],
-          "pros": [],
-          "contras": [],
+          "pros": [
+            "Brilho para sala clara: 600 nits com a tela toda branca — EscolhaSegura (dez/2026)",
+            "Som de 40 W com subwoofer; a soundbar vira opcional — EscolhaSegura",
+            "646 zonas de escurecimento, Dolby Vision e HDR10+ — TCL e EscolhaSegura",
+            "Input lag de 15 ms e pico de 2.145 nits, medidos na de 75\" — Netzwelt",
+            "Fabricante com reputação Ótima, 8,4/10 em 6 meses — Reclame Aqui, 23/12"
+          ],
+          "contras": [
+            "Halo em volta de luzes e legendas em cena escura — EscolhaSegura",
+            "Só 2 das 4 HDMI servem para console, e uma delas é a da soundbar — Netzwelt",
+            "TCL não diz por quantos anos atualiza — EscolhaSegura"
+          ],
           "conferir": [
-            "Antes de pagar, confirme que pelo menos 2 das 4 HDMI são 2.1"
+            "Ligue o PS5 na HDMI 2; a HDMI 1 é a da soundbar (eARC)",
+            "Teste o cupom BEMVINDO5 antes de pagar (até 5%, anunciado pela TCL; não testado)",
+            "Entrega em até 12 dias úteis; teste imagem e som nos 7 dias de devolução",
+            "Se a C7L 65\" voltar perto de R$ 5.680, prefira a C7L"
           ],
           "specs": {
             "hz_nativo": 144,
@@ -1279,6 +1302,7 @@
             "Nota 4,5 em 32 avaliações — Amazon via Zoom"
           ],
           "contras": [
+            "Som sem subwoofer (20 W) e menos brilho que a C6K — Zoom e comparativos em vídeo",
             "Modelo novo, poucas avaliações — Zoom",
             "Uma unidade chegou com LED queimado (nov/2026) — relato na Amazon"
           ],
@@ -1930,6 +1954,17 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com/search?udm=28&q=TCL+A400M+55",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-22",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
             },
             {
               "data": "2026-12-23",
@@ -3487,6 +3522,17 @@
               "via": null
             },
             {
+              "data": "2026-12-22",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6549.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
               "data": "2026-12-23",
               "fonte": "rodada",
               "loja": "KaBuM",
@@ -3607,17 +3653,14 @@
             "4,7 estrelas em 449 avaliações — Buscapé (dados da Amazon)"
           ],
           "contras": [
-            "Preço 34% acima do menor de 40 dias — Zoom, 40 dias",
-            "Buscapé: R$ 667,99 acima do normal dos últimos 40 dias — Buscapé, 03/12",
-            "Lote 2026 pode vir com processador diferente do anunciado — relatos de nov/2026"
+            "Preço 49% acima do menor de 6 meses — histórico Zoom, 23/12",
+            "Lote de 2026 trocou o chip (Realtek); há relatos de rastro, lentidão e tela piscando — avaliações na Magalu e Pelando"
           ],
           "conferir": [
             "Garantia estendida: o vídeo Só Compra Certa recomenda; só vale se custar pouco perto do preço da TV",
             "Nem toda HDMI aceita 144 Hz: ligue o PS5 na porta indicada no manual (vídeo EscolhaSegura)",
             "Deixe o local dimming no mínimo: com poucas zonas, ele cria manchas (vídeo EscolhaSegura)",
-            "Antes de pagar, confira no anúncio quantas portas são HDMI 2.1",
-            "Cupom só vale se aparecer aplicado no carrinho",
-            "KaBuM e Magalu estão em 10x de R$ 384,90 sem juros; a Amazon estava R$ 365 mais barata em 02/12"
+            "Cupom só vale se aparecer aplicado no carrinho"
           ],
           "specs": {
             "hz_nativo": 144,
@@ -4973,6 +5016,17 @@
               "estoque": true,
               "desconto_anunciado": false,
               "link": "https://www.magazineluiza.com.br/smart-tv-55-tcl-4k-uhd-miniled-55c6k-120hz-google-tv-google-assistente-4-hdmi-2-usb/p/240162700/et/elit/",
+              "via": null
+            },
+            {
+              "data": "2026-12-22",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3689.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
               "via": null
             },
             {
