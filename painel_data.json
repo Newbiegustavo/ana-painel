@@ -1,19 +1,11 @@
 {
-  "gerado_em": "2026-12-26",
-  "ultima_rodada": "2026-12-23",
+  "gerado_em": "2026-12-27",
+  "ultima_rodada": "2026-12-27",
   "sentinela": {
-    "data": "2026-12-26",
-    "sinais": [
-      {
-        "opcao_id": "tv-a400m-55",
-        "preco": 2366.02,
-        "fonte": "google",
-        "loja": "Mercado Livre",
-        "min30": 2699.9
-      }
-    ],
+    "data": "2026-12-27",
+    "sinais": [],
     "serp_mes": {
-      "2026-12": 102
+      "2026-12": 108
     },
     "ultimo_email": "2026-12-26",
     "sinalizados": {
@@ -268,11 +260,11 @@
     },
     {
       "id": "tv-55-ps5",
-      "nome": "TV 55\"+ para PS5",
+      "nome": "TV 55\" para PS5",
       "modo": "preciso",
       "textos": {
-        "preco": "Em 23/12, a melhor compra é a TCL Q7D Pro 65\": R$ 5.498,10 no Pix na Loja TCL, ou R$ 5.538,41 com frete. C6K e A400M ainda estão caras perto do que já custaram: a próxima chance é a liquidação da Magalu, em 08/01. Na Loja TCL, o Pix sai 10% mais barato e só aparece no site, não no Google Shopping.",
-        "rank": "A numeração da lista ainda não é um ranking, porque falta definir a nota das TVs. Vereditos de 23/12: Compra para a TCL Q7D Pro 65\"; Espera para C6K 65\", C6K 55\" e A400M 55\". A Q7D Pro se destaca pelo controle de luz (646 zonas), pelo brilho para sala clara e pelo som com subwoofer. As OLED ainda ganham em sala escura, pelo preto perfeito.",
+        "preco": "Em 27/12, as OLED de 55\" que interessam: Samsung S85H por R$ 5.597,89 com frete (Pix, Magalu) e LG C6 por R$ 6.209,97 na KaBuM, sem frete. A C6 estava a R$ 5.984,15 na Amazon em 22/12. A Samsung R85H custa R$ 5.561,07 na KaBuM. No radar, as TCL: C6K por R$ 3.501,34 e A400M por R$ 3.399,99, as duas ainda caras perto do que já custaram. Próxima chance: liquidação da Magalu, em 08/01.",
+        "rank": "A melhor para esta sala é a LG C6: preto perfeito, mais brilho que a S85H, a B6 e a B5 e ficha completa para o PS5. Vale esperar que ela baixe de R$ 6.000. Para comprar hoje dentro do teto, a escolha é a Samsung S85H, que joga tão bem quanto, mas sofre mais com luz e reflexo. A R85H é a mais forte de dia, mas borra em movimento. Nenhuma das três tem som de destaque (7,0 a 7,2 no choose.tv): teste antes de decidir sobre a soundbar. As TCL ficam como segunda opção, por causa da troca de chip. A ordem da lista não é um ranking.",
         "cb": null
       },
       "comparar": [
@@ -565,704 +557,79 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 4084.05,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4128.04,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 4399.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4700.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/produto/1053703",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
-            "loja": "Fast Shop",
-            "vista": 4399.0,
+            "loja": "Amazon",
+            "vista": 4084.05,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
             "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
             "via": "Google Shopping"
           },
-          "min30": null,
-          "selos": [
-            {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
-            }
-          ],
-          "nota_por_real": null,
-          "dominada_por": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-c6k-65",
-          "modelo": "TCL C6K 65\" (QD-Mini LED, 144 Hz)",
-          "rank": 2,
-          "nota": null,
-          "notas": [],
-          "pros": [
-            "Som 2.1 com subwoofer — Zoom",
-            "Mini LED de 65\" mais barata do catálogo — rodada de 23/12"
-          ],
-          "contras": [
-            "Custou R$ 3.975,70 na Black Friday — Antihype, 26/11",
-            "Lote de 2026 com chip mais fraco; alguns donos dizem ter conseguido troca ou estorno — relatos no Pelando, sem comunicado da TCL"
-          ],
-          "conferir": [
-            "Na KaBuM quem vende é a Fast Shop, com nota 2,8 de 5 no site",
-            "Por R$ 1.017,00 a mais na Loja TCL, a Q7D Pro 65\" é melhor em brilho e em zonas"
-          ],
-          "specs": {
-            "hz_nativo": 144,
-            "hdmi21_portas": 2,
-            "vrr": true,
-            "allm": true,
-            "inferido": [
-              "hdmi21_portas"
-            ],
-            "polegadas": 65
-          },
-          "obs": [
-            {
-              "data": "2026-12-06",
-              "fonte": "antigo",
-              "loja": "kabum",
-              "vista": 5099.0,
-              "parc": {
-                "n": 10,
-                "v": 509.9
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "antigo",
-              "loja": "kabum",
-              "vista": 5099.0,
-              "parc": {
-                "n": 10,
-                "v": 509.9
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/938060/smart-tv-65-tcl-4k-uhd-miniled-65c6k-120hz-google-tv-aipq-google-assistente-4-hdmi-2-usb",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 4691.08,
-              "parc": {
-                "n": 10,
-                "v": 509.9
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
-              "via": "Zoom"
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "Mercado Livre",
-              "vista": 4699.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 5599.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/938060",
-              "via": null
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 4098.71,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 4167.31,
-              "parc": {
-                "n": 10,
-                "v": 452.96
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/911480",
-              "via": null
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 4177.26,
-              "parc": {
-                "n": 10,
-                "v": 464.14
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
-              "via": "Zoom"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 4299.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-65-tcl-4k-65c6k",
-              "via": "Zoom"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Mercado Livre",
-              "vista": 4699.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 4760.73,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5039.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Loja TCL",
-              "vista": 4481.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 4760.73,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5039.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TV+TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 4119.26,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.google.com/search?udm=28&q=TCL+C6K+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 4477.46,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&q=TCL+C6K+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 4599.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&q=TCL+C6K+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 4355.97,
-              "parc": {
-                "n": 10,
-                "v": 483.99
-              },
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.kabum.com.br/produto/911480",
-              "via": null
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Carrefour",
-              "vista": 4462.91,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Loja TCL",
-              "vista": 4481.1,
-              "parc": {
-                "n": 10,
-                "v": 497.9
-              },
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
-              "via": null
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 4511.04,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 4699.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65C6K",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5399.1,
-              "parc": {
-                "n": 10,
-                "v": 599.9
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65C6K",
-              "via": "Google Shopping"
-            }
-          ],
-          "atual": null,
           "ultimo": {
-            "data": "2026-12-23",
-            "fonte": "rodada",
-            "loja": "Magalu",
-            "vista": 5399.1,
-            "parc": {
-              "n": 10,
-              "v": 599.9
-            },
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65C6K",
-            "via": "Google Shopping"
-          },
-          "min30": null,
-          "selos": [
-            {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
-            }
-          ],
-          "nota_por_real": null,
-          "dominada_por": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-q7d-65",
-          "modelo": "TCL Q7D Pro 65\" (SQD-Mini LED, 144 Hz)",
-          "rank": 3,
-          "nota": null,
-          "notas": [],
-          "pros": [
-            "Brilho para sala clara: 600 nits com a tela toda branca — EscolhaSegura (dez/2026)",
-            "Som de 40 W com subwoofer; a soundbar vira opcional — EscolhaSegura",
-            "646 zonas de escurecimento, Dolby Vision e HDR10+ — TCL e EscolhaSegura",
-            "Input lag de 15 ms e pico de 2.145 nits, medidos na de 75\" — Netzwelt",
-            "Fabricante com reputação Ótima, 8,4/10 em 6 meses — Reclame Aqui, 23/12"
-          ],
-          "contras": [
-            "Halo em volta de luzes e legendas em cena escura — EscolhaSegura",
-            "Só 2 das 4 HDMI servem para console, e uma delas é a da soundbar — Netzwelt",
-            "TCL não diz por quantos anos atualiza — EscolhaSegura"
-          ],
-          "conferir": [
-            "Ligue o PS5 na HDMI 2; a HDMI 1 é a da soundbar (eARC)",
-            "Teste o cupom BEMVINDO5 antes de pagar (até 5%, anunciado pela TCL; não testado)",
-            "Entrega em até 12 dias úteis; teste imagem e som nos 7 dias de devolução",
-            "Se a C7L 65\" voltar perto de R$ 5.680, prefira a C7L"
-          ],
-          "specs": {
-            "hz_nativo": 144,
-            "hdmi21_portas": 2,
-            "vrr": true,
-            "allm": true,
-            "inferido": [],
-            "polegadas": 65
-          },
-          "obs": [
-            {
-              "data": "2026-12-06",
-              "fonte": "antigo",
-              "loja": "kabum",
-              "vista": 5497.2,
-              "parc": {
-                "n": 10,
-                "v": 610.8
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/1060886/smart-tv-tcl-65-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10-144-hz-65q7dpro",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "antigo",
-              "loja": "kabum",
-              "vista": 5497.2,
-              "parc": {
-                "n": 10,
-                "v": 610.8
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/1060886/smart-tv-tcl-65-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10-144-hz-65q7dpro",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 5497.2,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.kabum.com.br/produto/1060886",
-              "via": null
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5680.44,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
-              "via": "Zoom"
-            },
-            {
-              "data": "2026-12-07",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 5802.6,
-              "parc": {
-                "n": 8,
-                "v": 763.5
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.zoom.com.br/search?q=tcl+65q7d+pro",
-              "via": "Zoom"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5680.44,
-              "parc": {
-                "n": 10,
-                "v": 610.8
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-12",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 6108.0,
-              "parc": {
-                "n": 10,
-                "v": 610.79
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/1060886",
-              "via": null
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-15",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 6108.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Loja TCL",
-              "vista": 5498.1,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Amazon",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-17",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=TCL+65Q7D+Pro",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&q=TCL+Q7D+Pro+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 6108.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&q=TCL+Q7D+Pro+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-22",
-              "fonte": "rodada",
-              "loja": "Loja TCL",
-              "vista": 6109.0,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com/search?udm=28&q=TCL+Q7D+Pro+65",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Loja TCL",
-              "vista": 5498.1,
-              "parc": {
-                "n": 10,
-                "v": 610.9
-              },
-              "estoque": true,
-              "desconto_anunciado": true,
-              "link": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-65q7dpro-33490/p",
-              "via": null
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Magalu",
-              "vista": 5802.6,
-              "parc": {
-                "n": 10,
-                "v": 610.8
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.magazineluiza.com.br/smart-tv-tcl-65-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10-144-hz-65q7dpro/p/djga31b678/et/elit/",
-              "via": null
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "Fast Shop",
-              "vista": 5802.6,
-              "parc": null,
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+65Q7DPRO",
-              "via": "Google Shopping"
-            },
-            {
-              "data": "2026-12-23",
-              "fonte": "rodada",
-              "loja": "KaBuM",
-              "vista": 6108.0,
-              "parc": {
-                "n": 10,
-                "v": 610.79
-              },
-              "estoque": true,
-              "desconto_anunciado": false,
-              "link": "https://www.kabum.com.br/produto/1060886",
-              "via": null
-            }
-          ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+            "data": "2026-12-27",
             "fonte": "rodada",
             "loja": "KaBuM",
-            "vista": 6108.0,
-            "parc": {
-              "n": 10,
-              "v": 610.79
-            },
+            "vista": 4700.0,
+            "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.kabum.com.br/produto/1060886",
+            "link": "https://www.kabum.com.br/produto/1053703",
             "via": null
           },
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -1271,7 +638,7 @@
         {
           "id": "tv-a400m-55",
           "modelo": "TCL A400M 55\" (QD-Mini LED, 144 Hz)",
-          "rank": 4,
+          "rank": 2,
           "nota": null,
           "notas": [],
           "pros": [
@@ -1286,7 +653,8 @@
           "conferir": [
             "Teste a TV no dia da entrega",
             "Garantia estendida: o vídeo Só Compra Certa recomenda; só vale se custar pouco perto do preço da TV",
-            "Compre do Magalu ou da Amazon, não pelo \"desconto\" do Mercado Livre"
+            "Não compre o anúncio de R$ 2.366,02 do Mercado Livre: vem da China, o imposto estimado leva a R$ 4.354,99 e o vendedor tem 1 venda",
+            "Prefira a Amazon, a Loja TCL ou a Magalu"
           ],
           "specs": {
             "hz_nativo": 144,
@@ -2081,11 +1449,71 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL A400M 55 polegadas&prds=productid:10729441197677504704,headlineOfferDocid:10729441197677504704,imageDocid:3808445641249365567,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3399.99,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 3425.49,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Loja TCL",
+              "vista": 3716.1,
+              "parc": {
+                "n": 10,
+                "v": 412.9
+              },
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4122.0,
+              "parc": {
+                "n": 10,
+                "v": 412.2
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": "Zoom"
             }
           ],
-          "atual": null,
+          "atual": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Amazon",
+            "vista": 3399.99,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": true,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
+            "via": "Google Shopping"
+          },
           "ultimo": {
-            "data": "2026-12-23",
+            "data": "2026-12-27",
             "fonte": "rodada",
             "loja": "Magalu",
             "vista": 4122.0,
@@ -2101,8 +1529,12 @@
           "min30": 2699.9,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "promocao_falsa",
+              "texto": "promoção falsa"
+            },
+            {
+              "tipo": "acima_min30",
+              "texto": "26% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -2111,26 +1543,26 @@
         {
           "id": "tv-b5-55",
           "modelo": "LG OLED B5 55\" (2025)",
-          "rank": 5,
+          "rank": 3,
           "nota": null,
           "notas": [],
           "pros": [
-            "120 Hz nativo, VRR e 4 HDMI na ficha do Zoom — Zoom",
-            "Melhor imagem no escuro — veredito da Ana"
+            "Nota 9,2 para console e Dolby Vision em jogos — choose.tv",
+            "Preto perfeito — choose.tv"
           ],
           "contras": [
-            "Sem preço atual verificado — pendente",
-            "Geração anterior — veredito da Ana"
+            "A menos brilhante das OLED que vi medidas; sala clara 4,9 — choose.tv",
+            "Modelo de 2025 pelo preço da S85H, de 2026 — preços de 27/12"
           ],
           "conferir": [
-            "Só vale se o preço ficar bem abaixo do B6",
-            "Burn-in (marca permanente): evite jogar o mesmo jogo todo dia por horas, não desligue as proteções e não use brilho máximo (vídeo EscolhaSegura)"
+            "Só vale perto de R$ 4.939,00",
+            "Burn-in (marca permanente): evite o mesmo jogo por horas todo dia e não desligue as proteções (vídeo EscolhaSegura)"
           ],
           "specs": {
             "hz_nativo": 120,
-            "hdmi21_portas": null,
+            "hdmi21_portas": 4,
             "vrr": true,
-            "allm": null,
+            "allm": true,
             "inferido": [],
             "polegadas": 55
           },
@@ -2634,11 +2066,35 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+B5+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 11040.27,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-17",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
             "loja": "Casa & Video",
             "vista": 5507.19,
@@ -2647,15 +2103,33 @@
               "v": 679.9
             },
             "estoque": true,
-            "desconto_anunciado": true,
-            "link": "https://www.google.com/search?udm=28&gl=br&hl=pt-BR&q=Smart+TV+LG+OLED+B5+55",
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+B5+55",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Casa & Video",
+            "vista": 5507.19,
+            "parc": {
+              "n": 10,
+              "v": 679.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+B5+55",
             "via": "Google Shopping"
           },
           "min30": 4939.0,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 17/12"
+              "tipo": "acima_min30",
+              "texto": "12% acima do menor de 30 dias"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 19% mais barato"
             }
           ],
           "nota_por_real": null,
@@ -2663,26 +2137,33 @@
         },
         {
           "id": "tv-c6-55",
-          "modelo": "LG OLED evo C6 55\" (referência)",
-          "rank": 6,
+          "modelo": "LG OLED evo C6 55\" (OLED55C6PSA, 2026)",
+          "rank": 4,
           "nota": null,
           "notas": [],
           "pros": [
-            "Nota 4,8 em 84 avaliações — Amazon via Zoom",
-            "1º lugar para jogos no vídeo Só Compra Certa — vídeo"
+            "Nota geral 8,3, a maior entre as avaliadas; console 9,4 — choose.tv",
+            "Cerca de 1.500 nits em HDR, contra cerca de 800 da S85H — choose.tv",
+            "Melhor OLED da lista em sala clara: 6,6, contra 5,1 da S85H — choose.tv",
+            "Dolby Vision também em jogos — choose.tv"
           ],
           "contras": [
-            "Brilho menor em sala clara — veredito da Ana"
+            "Acima do teto de R$ 6.000 hoje — KaBuM, Magalu e LG",
+            "Reflexo ainda aparece em sala muito clara — choose.tv",
+            "Som de 40 W razoável, nota 7,0 — choose.tv"
           ],
           "conferir": [
-            "Garantia estendida: o vídeo Só Compra Certa recomenda; só vale se custar pouco perto do preço da TV",
-            "Se aparecer perto de R$ 5.400, compare direto com o B6 (R$ 5.851,05)"
+            "Na loja da LG custa R$ 6.569,10; o cupom CUPOMLG5 levaria a R$ 6.240,65 com frete grátis, segundo o Google (não testado no carrinho)",
+            "Na Magalu, R$ 6.365,07 com frete, entrega de 19 a 25 de janeiro",
+            "Na KaBuM quem vende é a Fast Shop, com nota 2,8 de 5 no site",
+            "Ignore o R$ 4.165,88 do Mercado Livre (25/12) na tabela: destoa de todas as lojas e não foi conferido",
+            "Burn-in (marca permanente): evite o mesmo jogo por horas todo dia e não desligue as proteções (vídeo EscolhaSegura)"
           ],
           "specs": {
-            "hz_nativo": 165,
-            "hdmi21_portas": null,
-            "vrr": null,
-            "allm": null,
+            "hz_nativo": 120,
+            "hdmi21_portas": 4,
+            "vrr": true,
+            "allm": true,
             "inferido": [],
             "polegadas": 55
           },
@@ -3818,25 +3299,118 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:10346479974584503085,headlineOfferDocid:10346479974584503085,imageDocid:11369603639727600452,rds:PC_4543766132909802916|PROD_PC_4543766132909802916,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 6209.97,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 6286.36,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 6491.33,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "LG",
+              "vista": 6569.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Bemol",
+              "vista": 6459.05,
+              "parc": {
+                "n": 10,
+                "v": 733.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED+evo+C6+55+OLED55C6PSA",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 12256.18,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=catalogid:9505404107681086585,productid:6889294606524535780,headlineOfferDocid:4363313410852696258,imageDocid:11154958967624978115,gpcid:4520687039693605873,mid:576462914128947249,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "google",
+              "loja": "desertcart.com.sa",
+              "vista": 14022.24,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:10346479974584503085,headlineOfferDocid:10346479974584503085,imageDocid:11369603639727600452,rds:PC_4543766132909802916|PROD_PC_4543766132909802916,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
-            "loja": "LG",
-            "vista": 6569.1,
+            "loja": "KaBuM",
+            "vista": 6209.97,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
             "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
             "via": "Google Shopping"
           },
+          "ultimo": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Bemol",
+            "vista": 6459.05,
+            "parc": {
+              "n": 10,
+              "v": 733.9
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED+evo+C6+55+OLED55C6PSA",
+            "via": "Google Shopping"
+          },
           "min30": 6299.0,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "queda_real",
+              "texto": "queda real"
             }
           ],
           "nota_por_real": null,
@@ -3845,7 +3419,7 @@
         {
           "id": "tv-c6k-55",
           "modelo": "TCL C6K 55\" (QD-Mini LED, 144 Hz)",
-          "rank": 7,
+          "rank": 5,
           "nota": null,
           "notas": [],
           "pros": [
@@ -3854,7 +3428,7 @@
             "4,7 estrelas em 449 avaliações — Buscapé (dados da Amazon)"
           ],
           "contras": [
-            "Preço 49% acima do menor de 6 meses — histórico Zoom, 23/12",
+            "Preço 46% acima do menor do histórico do Zoom — histórico Zoom, 27/12",
             "Lote de 2026 trocou o chip (Realtek); há relatos de rastro, lentidão e tela piscando — avaliações na Magalu e Pelando"
           ],
           "conferir": [
@@ -5384,14 +4958,113 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 3501.34,
+              "parc": {
+                "n": 10,
+                "v": 380.58
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.magazineluiza.com.br/busca/tcl%2055c6k/",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 3549.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": "Zoom"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Loja TCL",
+              "vista": 3572.1,
+              "parc": {
+                "n": 10,
+                "v": 396.9
+              },
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 3714.49,
+              "parc": {
+                "n": 10,
+                "v": 371.44
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.kabum.com.br/busca/tcl-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Carrefour",
+              "vista": 3903.9,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
-            "loja": "Mercado Livre",
-            "vista": 4199.0,
+            "loja": "Magalu",
+            "vista": 3501.34,
+            "parc": {
+              "n": 10,
+              "v": 380.58
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.magazineluiza.com.br/busca/tcl%2055c6k/",
+            "via": null
+          },
+          "ultimo": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Carrefour",
+            "vista": 3903.9,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
@@ -5401,8 +5074,12 @@
           "min30": 2904.05,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "acima_min30",
+              "texto": "21% acima do menor de 30 dias"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 8% mais barato"
             }
           ],
           "nota_por_real": null,
@@ -5411,24 +5088,27 @@
         {
           "id": "tv-r85h-55",
           "modelo": "Samsung Micro RGB R85H 55\" (2026)",
-          "rank": 8,
+          "rank": 6,
           "nota": null,
           "notas": [],
           "pros": [
-            "Ficha de jogo completa — RTINGS"
+            "A mais forte de dia: 7,3 em sala clara e o dobro do brilho da S85H em imagem comum — choose.tv",
+            "Menor preço já visto, igual ao de 23/12 — histórico próprio"
           ],
           "contras": [
-            "Preço de OLED — Amazon",
-            "Tecnologia nova, sem histórico de defeitos — veredito da Ana"
+            "Muito borrão em movimento para quem joga — RTINGS",
+            "Cores que vazam entre áreas da tela — RTINGS",
+            "Poucas zonas de escurecimento e sem Dolby Vision — choose.tv"
           ],
           "conferir": [
-            "Antes de pagar, confirme o ALLM na ficha da Samsung Brasil: até aqui só uma análise em vídeo o cita"
+            "Na KaBuM quem vende é a Fast Shop, com nota 2,8 de 5 no site",
+            "A garantia aparece como 12 meses e como 3 meses do fornecedor na mesma página; confirme antes"
           ],
           "specs": {
             "hz_nativo": 144,
             "hdmi21_portas": 4,
             "vrr": true,
-            "allm": null,
+            "allm": true,
             "inferido": [],
             "polegadas": 55
           },
@@ -5689,14 +5369,90 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 5561.07,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5750.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5813.03,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5999.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 6587.35,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Samsung",
+              "vista": 6469.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
-            "loja": "Fast Shop",
-            "vista": 5999.0,
+            "loja": "KaBuM",
+            "vista": 5561.07,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Samsung",
+            "vista": 6469.0,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
@@ -5706,8 +5462,8 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
             }
           ],
           "nota_por_real": null,
@@ -5716,7 +5472,7 @@
         {
           "id": "tv-s85f-55",
           "modelo": "Samsung OLED S85F 55\" (QN55S85FAGXZD, 2025)",
-          "rank": 9,
+          "rank": 7,
           "nota": null,
           "notas": [],
           "pros": [],
@@ -5833,20 +5589,30 @@
         },
         {
           "id": "tv-s85h-55",
-          "modelo": "Samsung OLED S85H 55\" (referência)",
-          "rank": 10,
+          "modelo": "Samsung OLED S85H 55\" (QN55S85HAGXZD, 2026)",
+          "rank": 8,
           "nota": null,
           "notas": [],
-          "pros": [],
-          "contras": [
-            "Fora do custo-benefício — veredito da Ana"
+          "pros": [
+            "Nota 9,6 para console; atraso de comando abaixo de 5 ms a 120 Hz — choose.tv",
+            "Preto perfeito e movimento muito nítido — RTINGS",
+            "Preço 4% acima do menor visto (R$ 5.303,23 em 12/12) — histórico próprio"
           ],
-          "conferir": [],
+          "contras": [
+            "Sala clara é o ponto fraco: nota 5,1, com reflexos — choose.tv",
+            "Som básico, nota 7,2; o teste sugere soundbar — choose.tv",
+            "Sem Dolby Vision — choose.tv e RTINGS"
+          ],
+          "conferir": [
+            "Entrega prevista de 13 a 18 de janeiro; a loja tem aviso de \"atrasos pontuais\" na Magalu",
+            "Teste imagem e som nos 7 dias de devolução",
+            "Burn-in (marca permanente): evite o mesmo jogo por horas todo dia e não desligue as proteções (vídeo EscolhaSegura)"
+          ],
           "specs": {
-            "hz_nativo": null,
-            "hdmi21_portas": null,
-            "vrr": null,
-            "allm": null,
+            "hz_nativo": 120,
+            "hdmi21_portas": 4,
+            "vrr": true,
+            "allm": true,
             "inferido": [],
             "polegadas": 55
           },
@@ -6085,14 +5851,88 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5524.88,
+              "parc": {
+                "n": 10,
+                "v": 600.53
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5567.83,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 5626.82,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "google",
+              "loja": "Shopee",
+              "vista": 6244.76,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=productid:3094983093483090010,headlineOfferDocid:3094983093483090010,imageDocid:4071484919264183151,rds:PC_15335978135289897800|PROD_PC_15335978135289897800,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "google",
+              "loja": "Amazon.com.br - Seller",
+              "vista": 7399.0,
+              "parc": {
+                "n": 12,
+                "v": 649.03
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=catalogid:12786168545276523112,productid:5798627014782752344,headlineOfferDocid:15611761232616445989,imageDocid:617496006755622413,gpcid:1395952569517554860,mid:576462913540894062,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
-          "atual": null,
-          "ultimo": {
-            "data": "2026-12-23",
+          "atual": {
+            "data": "2026-12-27",
             "fonte": "rodada",
-            "loja": "Amazon",
-            "vista": 5619.23,
+            "loja": "Magalu",
+            "vista": 5524.88,
+            "parc": {
+              "n": 10,
+              "v": 600.53
+            },
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
+            "via": "Google Shopping"
+          },
+          "ultimo": {
+            "data": "2026-12-27",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 5626.82,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
@@ -6102,8 +5942,12 @@
           "min30": null,
           "selos": [
             {
-              "tipo": "ultimo_visto",
-              "texto": "último visto 23/12"
+              "tipo": "sem_historico",
+              "texto": "sem histórico"
+            },
+            {
+              "tipo": "pix",
+              "texto": "Pix 8% mais barato"
             }
           ],
           "nota_por_real": null,
@@ -6176,30 +6020,6 @@
           "pedido": null
         },
         {
-          "id": "tv-55-ps5-samsung-m75h-65",
-          "modelo": "Samsung Smart TV 65\" Mini LED 4K M75H 2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de Atualização",
-          "origem": "busca Carrefour e KaBuM, lista parcial na KaBuM",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-philips-pug8100-65",
-          "modelo": "Smart Tv 65 \" Philips 4k Ambilight 65pug8100/78 Titan Os Hdr10+ Dolby Atmos",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-lg-qned70-65",
-          "modelo": "Smart Tv Lg Qned Mini LED Ai 4k 65\" \" Com Recurso Para Jogos, Google Assistente E Wi-fi - 65qned70bsa Bivolt",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
           "id": "tv-55-ps5-lg-qned70-55",
           "modelo": "Smart Tv Lg Qned Mini LED Ai 4k 55\" \" Com Recurso Para Jogos, Google Assistente E Wi-fi - 55qned70bsa Bivolt",
           "origem": "busca Carrefour e KaBuM, lista parcial na KaBuM",
@@ -6227,14 +6047,6 @@
           "id": "tv-55-ps5-hq-hqqled55sm-55",
           "modelo": "Smart TV HQ QLED 55 Polegadas HQ-QLED55SM 4K",
           "origem": "busca Zoom e KaBuM, lista parcial na KaBuM",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-hq-hqqled65sm-65",
-          "modelo": "Smart Tv Hq QLED 65 \" 4k Dolby Audio Wi-fi Bluetooth 3 HDMI 2 Usb Rj45 Netflix Hq-qLED65sm",
-          "origem": "busca KaBuM, lista parcial",
           "pendentes": [],
           "nao_atende": [],
           "pedido": null
@@ -6312,32 +6124,8 @@
           "pedido": null
         },
         {
-          "id": "tv-55-ps5-lg-qned82asg-65",
-          "modelo": "Smart TV 65\" LG 4K Ultra HD QNED 65QNED82ASG webOS 25 ?7 AI Processor Alexa 3 HDMI",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
           "id": "tv-55-ps5-a6nv-55",
           "modelo": "Smart Tv 4k 55 \" Com Dolby Vision, Hdr10, Hlg, Dolby Gaming, Dts Virtual X, 3 HDMI + 2 Usb, Compatibilidade Alexa E Google Home - 55a6nv",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-c7k-65",
-          "modelo": "Smart TV 65\" TCL 4K UHD MiniLED 65C7K 144Hz Google TV AiPQ Pro Google Assistente 4 HDMI",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-samsung-befh4g-65",
-          "modelo": "Smart Tv Samsung 65\" 4k Crystal Business HDMI - Lh65befh4ggxzd",
           "origem": "busca KaBuM, lista parcial",
           "pendentes": [],
           "nao_atende": [],
@@ -6368,57 +6156,9 @@
           "pedido": null
         },
         {
-          "id": "tv-55-ps5-l65mcsph-65",
-          "modelo": "Smart Tv 65 Xiaomi S Mini LED 2026 L65mc-sph 4k Ultra Hd Google Tv Wi-fi Bluetooth Cinza Bivolt",
-          "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
           "id": "tv-55-ps5-lg-un85c-55",
           "modelo": "Smart Tv Lg 55 \" 4k Ultra Hd Nano Ai LED Com Hdr 55un85cbpsa.bwz",
           "origem": "busca KaBuM, lista parcial",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-c7l-65",
-          "modelo": "TCL C7L 65\" (SQD-Mini LED, 144 Hz)",
-          "origem": "rodada 23/12",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-tcl-a400m-65",
-          "modelo": "TCL A400M 65\" (QD-Mini LED, 144 Hz)",
-          "origem": "rodada 23/12",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-lg-mrgb85-65",
-          "modelo": "LG Mini RGB MRGB85 65\" (65MRGB85BSC, 2026)",
-          "origem": "rodada 23/12",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-hisense-u7q-65",
-          "modelo": "Hisense U7Q 65\" (65U7QG, mini-LED 144 Hz)",
-          "origem": "rodada 23/12",
-          "pendentes": [],
-          "nao_atende": [],
-          "pedido": null
-        },
-        {
-          "id": "tv-55-ps5-toshiba-z870ms-65",
-          "modelo": "Toshiba Z870MS 65\" (65Z870MS, Mini LED)",
-          "origem": "rodada 23/12",
           "pendentes": [],
           "nao_atende": [],
           "pedido": null
@@ -6510,6 +6250,34 @@
           "por": "ana"
         },
         {
+          "id": "tv-55-ps5-samsung-m75h-65",
+          "modelo": "Samsung Smart TV 65\" Mini LED 4K M75H 2027, Vision AI Companion, Modo Futebol, Xbox Cloud Gaming, Canais Gratuitos, 7 Anos de Atualização",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-tcl-c6k-65",
+          "modelo": "TCL C6K 65\" (QD-Mini LED, 144 Hz)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-philips-pug8100-65",
+          "modelo": "Smart Tv 65 \" Philips 4k Ambilight 65pug8100/78 Titan Os Hdr10+ Dolby Atmos",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-lg-qned70-65",
+          "modelo": "Smart Tv Lg Qned Mini LED Ai 4k 65\" \" Com Recurso Para Jogos, Google Assistente E Wi-fi - 65qned70bsa Bivolt",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
           "id": "tv-55-ps5-philips-pug7300-55",
           "modelo": "Smart TV Philips 55\" 4K UHD 55PUG7300/78 LED 60Hz Wi-Fi",
           "motivo": "Reprova obrigatório: 120 Hz nativo: a loja diz «Frequência nativa: 60 Hz» (ficha na KaBuM)",
@@ -6538,6 +6306,13 @@
           "por": "ana"
         },
         {
+          "id": "tv-55-ps5-tcl-q7d-65",
+          "modelo": "TCL Q7D Pro 65\" (SQD-Mini LED, 144 Hz)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
           "id": "tv-55-ps5-lg-nu850-65",
           "modelo": "Smart Tv 4k Lg 65nu850bpsa 65\" Ultra Hd Lcd Preto Nano Uhd Ai Webos 26 Bivolt",
           "motivo": "Reprova obrigatório: 120 Hz nativo: a loja diz «Frequência Nativa: 60Hz» (ficha na KaBuM)",
@@ -6552,11 +6327,39 @@
           "por": "ana"
         },
         {
+          "id": "tv-55-ps5-hq-hqqled65sm-65",
+          "modelo": "Smart Tv Hq QLED 65 \" 4k Dolby Audio Wi-fi Bluetooth 3 HDMI 2 Usb Rj45 Netflix Hq-qLED65sm",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-lg-qned82asg-65",
+          "modelo": "Smart TV 65\" LG 4K Ultra HD QNED 65QNED82ASG webOS 25 ?7 AI Processor Alexa 3 HDMI",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-tcl-c7k-65",
+          "modelo": "Smart TV 65\" TCL 4K UHD MiniLED 65C7K 144Hz Google TV AiPQ Pro Google Assistente 4 HDMI",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
           "id": "tv-55-ps5-semp-s62-55",
           "modelo": "Smart TV Semp 55 Polegadas LED HVA 4K S62 WiFi Bluetooth Google TV 3 HDMI HDR10+ Dolby Audio 55S62",
           "motivo": "Reprova obrigatório: 120 Hz nativo: a loja diz «frequência real de 60Hz» (ficha na KaBuM)",
           "fonte": null,
           "por": "ana"
+        },
+        {
+          "id": "tv-55-ps5-samsung-befh4g-65",
+          "modelo": "Smart Tv Samsung 65\" 4k Crystal Business HDMI - Lh65befh4ggxzd",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
         },
         {
           "id": "tv-55-ps5-semp-s62r-65",
@@ -6566,11 +6369,53 @@
           "por": "ana"
         },
         {
+          "id": "tv-55-ps5-l65mcsph-65",
+          "modelo": "Smart Tv 65 Xiaomi S Mini LED 2026 L65mc-sph 4k Ultra Hd Google Tv Wi-fi Bluetooth Cinza Bivolt",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
           "id": "tv-55-ps5-tcl-t6c-65",
           "modelo": "Smart TV TCL 65 Polegadas QLED 4K T6C WiFi Bluetooth Google TV Tela HVA e HDR10+ 65T6C",
           "motivo": "Reprova obrigatório: 120 Hz nativo: a loja diz «Frequência Real: 60 Hz» (ficha na KaBuM)",
           "fonte": null,
           "por": "ana"
+        },
+        {
+          "id": "tv-55-ps5-tcl-c7l-65",
+          "modelo": "TCL C7L 65\" (SQD-Mini LED, 144 Hz)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-tcl-a400m-65",
+          "modelo": "TCL A400M 65\" (QD-Mini LED, 144 Hz)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-lg-mrgb85-65",
+          "modelo": "LG Mini RGB MRGB85 65\" (65MRGB85BSC, 2026)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-hisense-u7q-65",
+          "modelo": "Hisense U7Q 65\" (65U7QG, mini-LED 144 Hz)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
+        },
+        {
+          "id": "tv-55-ps5-toshiba-z870ms-65",
+          "modelo": "Toshiba Z870MS 65\" (65Z870MS, Mini LED)",
+          "motivo": "Tela de 65\": grande demais para a sala (decisão do Carrara em 27/12)",
+          "fonte": "Carrara, chat de 27/12",
+          "por": "carrara"
         }
       ]
     },
