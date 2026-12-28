@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-27",
-  "ultima_rodada": "2026-12-27",
+  "gerado_em": "2026-12-28",
+  "ultima_rodada": "2026-12-28",
   "sentinela": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 108
+      "2026-12": 114
     },
     "ultimo_email": "2026-12-26",
     "sinalizados": {
@@ -263,8 +263,8 @@
       "nome": "TV 55\" para PS5",
       "modo": "preciso",
       "textos": {
-        "preco": "Em 27/12, as OLED de 55\" que interessam: Samsung S85H por R$ 5.597,89 com frete (Pix, Magalu) e LG C6 por R$ 6.209,97 na KaBuM, sem frete. A C6 estava a R$ 5.984,15 na Amazon em 22/12. A Samsung R85H custa R$ 5.561,07 na KaBuM. No radar, as TCL: C6K por R$ 3.501,34 e A400M por R$ 3.399,99, as duas ainda caras perto do que já custaram. Próxima chance: liquidação da Magalu, em 08/01.",
-        "rank": "A melhor para esta sala é a LG C6: preto perfeito, mais brilho que a S85H, a B6 e a B5 e ficha completa para o PS5. Vale esperar que ela baixe de R$ 6.000. Para comprar hoje dentro do teto, a escolha é a Samsung S85H, que joga tão bem quanto, mas sofre mais com luz e reflexo. A R85H é a mais forte de dia, mas borra em movimento. Nenhuma das três tem som de destaque (7,0 a 7,2 no choose.tv): teste antes de decidir sobre a soundbar. As TCL ficam como segunda opção, por causa da troca de chip. A ordem da lista não é um ranking.",
+        "preco": "Em 28/12, nada caiu desde ontem: Samsung S85H por R$ 5.597,89 com frete (Pix, Magalu) e LG C6 por R$ 6.209,97 na KaBuM, sem frete. Em dezembro a C6 já apareceu quatro vezes abaixo de R$ 6.000 (menor: R$ 5.599,20 na Amazon, por volta de 13/12), sempre por pouco tempo. A Samsung R85H custa R$ 5.561,07 na KaBuM. Duas lojas de Manaus anunciam a S85H por menos de R$ 5.000, mas não servem: a Info Store não entrega na região e a Bemol cobra R$ 1.887,68 de frete. No radar, as TCL: C6K por R$ 3.501,34 e A400M por R$ 3.425,49, ainda caras perto do que já custaram. Próxima chance: liquidação da Magalu, em 08/01.",
+        "rank": "A melhor para esta sala é a LG C6: preto perfeito, mais brilho que a S85H, a B6 e a B5 e ficha completa para o PS5. Vale esperar que ela baixe de R$ 6.000, o que já aconteceu quatro vezes em dezembro. Para comprar hoje dentro do teto, a escolha é a Samsung S85H, que joga tão bem quanto, mas sofre mais com luz e reflexo. A R85H é a mais forte de dia, mas borra em movimento. Nenhuma das três tem som de destaque (7,0 a 7,2 no choose.tv): teste antes de decidir sobre a soundbar. A novidade de 28/12 é a Philips The Xtra, mais barata e com ficha completa, mas de 2023 e sem teste técnico. As TCL ficam como segunda opção, por causa da troca de chip. A ordem da lista não é um ranking.",
         "cb": null
       },
       "comparar": [
@@ -601,10 +601,65 @@
               "desconto_anunciado": false,
               "link": "https://www.kabum.com.br/produto/1053703",
               "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 4084.05,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 4128.04,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 4199.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Carrefour",
+              "vista": 4618.9,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 4700.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+              "via": "Google Shopping"
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Amazon",
             "vista": 4084.05,
@@ -615,15 +670,15 @@
             "via": "Google Shopping"
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 4700.0,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.kabum.com.br/produto/1053703",
-            "via": null
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+55MRGB85",
+            "via": "Google Shopping"
           },
           "min30": null,
           "selos": [
@@ -1451,6 +1506,17 @@
               "via": null
             },
             {
+              "data": "2026-12-26",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
+            },
+            {
               "data": "2026-12-27",
               "fonte": "rodada",
               "loja": "Amazon",
@@ -1499,42 +1565,79 @@
               "desconto_anunciado": false,
               "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
               "via": "Zoom"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3425.49,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 3451.18,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Loja TCL",
+              "vista": 3716.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
+              "via": null
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Amazon",
-            "vista": 3399.99,
+            "vista": 3425.49,
             "parc": null,
             "estoque": true,
-            "desconto_anunciado": true,
+            "desconto_anunciado": false,
             "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55A400M",
             "via": "Google Shopping"
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
-            "loja": "Magalu",
-            "vista": 4122.0,
-            "parc": {
-              "n": 10,
-              "v": 412.2
-            },
+            "loja": "Loja TCL",
+            "vista": 3716.1,
+            "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
-            "via": "Zoom"
+            "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
+            "via": null
           },
-          "min30": 2699.9,
+          "min30": 3553.02,
           "selos": [
             {
-              "tipo": "promocao_falsa",
-              "texto": "promoção falsa"
-            },
-            {
-              "tipo": "acima_min30",
-              "texto": "26% acima do menor de 30 dias"
+              "tipo": "queda_real",
+              "texto": "queda real"
             }
           ],
           "nota_por_real": null,
@@ -1552,7 +1655,7 @@
           ],
           "contras": [
             "A menos brilhante das OLED que vi medidas; sala clara 4,9 — choose.tv",
-            "Modelo de 2025 pelo preço da S85H, de 2026 — preços de 27/12"
+            "Modelo de 2025 pelo preço da S85H, de 2026 — preços de 28/12"
           ],
           "conferir": [
             "Só vale perto de R$ 4.939,00",
@@ -2091,10 +2194,24 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:14509836042005331698,headlineOfferDocid:14509836042005331698,imageDocid:4896519234037376563,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+55+B6+B5+OLED55B6PSA",
+              "via": "Google Shopping"
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Casa & Video",
             "vista": 5507.19,
@@ -2104,11 +2221,11 @@
             },
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+B5+55",
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+55+B6+B5+OLED55B6PSA",
             "via": "Google Shopping"
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Casa & Video",
             "vista": 5507.19,
@@ -2118,7 +2235,7 @@
             },
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+B5+55",
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TV+LG+OLED+55+B6+B5+OLED55B6PSA",
             "via": "Google Shopping"
           },
           "min30": 4939.0,
@@ -2145,7 +2262,8 @@
             "Nota geral 8,3, a maior entre as avaliadas; console 9,4 — choose.tv",
             "Cerca de 1.500 nits em HDR, contra cerca de 800 da S85H — choose.tv",
             "Melhor OLED da lista em sala clara: 6,6, contra 5,1 da S85H — choose.tv",
-            "Dolby Vision também em jogos — choose.tv"
+            "Dolby Vision também em jogos — choose.tv",
+            "Já ficou abaixo de R$ 6.000 quatro vezes em dezembro: R$ 5.693,22 na LG (por volta de 10 e 16/12), R$ 5.599,20 na Amazon (13/12) e R$ 5.984,15 na Amazon (22/12) — Promobit e histórico próprio"
           ],
           "contras": [
             "Acima do teto de R$ 6.000 hoje — KaBuM, Magalu e LG",
@@ -2154,7 +2272,7 @@
           ],
           "conferir": [
             "Na loja da LG custa R$ 6.569,10; o cupom CUPOMLG5 levaria a R$ 6.240,65 com frete grátis, segundo o Google (não testado no carrinho)",
-            "Na Magalu, R$ 6.365,07 com frete, entrega de 19 a 25 de janeiro",
+            "Na Magalu, R$ 6.365,07 com frete, entrega de 19 a 25 de janeiro (visto em 27/12)",
             "Na KaBuM quem vende é a Fast Shop, com nota 2,8 de 5 no site",
             "Ignore o R$ 4.165,88 do Mercado Livre (25/12) na tabela: destoa de todas as lojas e não foi conferido",
             "Burn-in (marca permanente): evite o mesmo jogo por horas todo dia e não desligue as proteções (vídeo EscolhaSegura)"
@@ -3301,6 +3419,17 @@
               "via": null
             },
             {
+              "data": "2026-12-26",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
               "data": "2026-12-27",
               "fonte": "rodada",
               "loja": "KaBuM",
@@ -3379,10 +3508,120 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:10346479974584503085,headlineOfferDocid:10346479974584503085,imageDocid:11369603639727600452,rds:PC_4543766132909802916|PROD_PC_4543766132909802916,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 6209.97,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 6286.36,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 6491.33,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "LG",
+              "vista": 6569.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c6psa/",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Carrefour",
+              "vista": 6581.35,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Americanas",
+              "vista": 7374.96,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "google",
+              "loja": "Desertcart.ae",
+              "vista": 12256.18,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=catalogid:9505404107681086585,productid:6889294606524535780,headlineOfferDocid:4363313410852696258,imageDocid:11154958967624978115,gpcid:4520687039693605873,mid:576462914128947249,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "google",
+              "loja": "desertcart.com.sa",
+              "vista": 14022.24,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:10346479974584503085,headlineOfferDocid:10346479974584503085,imageDocid:11369603639727600452,rds:PC_4543766132909802916|PROD_PC_4543766132909802916,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 6209.97,
@@ -3393,17 +3632,14 @@
             "via": "Google Shopping"
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
-            "loja": "Bemol",
-            "vista": 6459.05,
-            "parc": {
-              "n": 10,
-              "v": 733.9
-            },
+            "loja": "Americanas",
+            "vista": 7374.96,
+            "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED+evo+C6+55+OLED55C6PSA",
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=LG+OLED55C6",
             "via": "Google Shopping"
           },
           "min30": 6299.0,
@@ -4960,6 +5196,17 @@
               "via": null
             },
             {
+              "data": "2026-12-26",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3549.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
               "data": "2026-12-27",
               "fonte": "rodada",
               "loja": "Magalu",
@@ -5044,42 +5291,90 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-27",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3549.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 3501.34,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Loja TCL",
+              "vista": 3572.1,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.lojatcl.com.br/tvs/qd-mini-led",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 4199.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+              "via": "Google Shopping"
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Magalu",
             "vista": 3501.34,
-            "parc": {
-              "n": 10,
-              "v": 380.58
-            },
-            "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.magazineluiza.com.br/busca/tcl%2055c6k/",
-            "via": null
-          },
-          "ultimo": {
-            "data": "2026-12-27",
-            "fonte": "rodada",
-            "loja": "Carrefour",
-            "vista": 3903.9,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
             "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
             "via": "Google Shopping"
           },
-          "min30": 2904.05,
+          "ultimo": {
+            "data": "2026-12-28",
+            "fonte": "rodada",
+            "loja": "Mercado Livre",
+            "vista": 4199.0,
+            "parc": null,
+            "estoque": true,
+            "desconto_anunciado": false,
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
+            "via": "Google Shopping"
+          },
+          "min30": 3099.0,
           "selos": [
             {
               "tipo": "acima_min30",
-              "texto": "21% acima do menor de 30 dias"
-            },
-            {
-              "tipo": "pix",
-              "texto": "Pix 8% mais barato"
+              "texto": "13% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -5093,7 +5388,7 @@
           "notas": [],
           "pros": [
             "A mais forte de dia: 7,3 em sala clara e o dobro do brilho da S85H em imagem comum — choose.tv",
-            "Menor preço já visto, igual ao de 23/12 — histórico próprio"
+            "Menor preço já visto, igual ao de 23 e 27/12 — histórico próprio"
           ],
           "contras": [
             "Muito borrão em movimento para quem joga — RTINGS",
@@ -5435,10 +5730,87 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
               "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "KaBuM",
+              "vista": 5561.07,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5750.46,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5813.03,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5999.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Americanas",
+              "vista": 6067.06,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Samsung",
+              "vista": 6469.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 6587.35,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+R85H+55",
+              "via": "Google Shopping"
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "KaBuM",
             "vista": 5561.07,
@@ -5449,10 +5821,10 @@
             "via": "Google Shopping"
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
-            "loja": "Samsung",
-            "vista": 6469.0,
+            "loja": "Mercado Livre",
+            "vista": 6587.35,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
@@ -5605,6 +5977,7 @@
           ],
           "conferir": [
             "Entrega prevista de 13 a 18 de janeiro; a loja tem aviso de \"atrasos pontuais\" na Magalu",
+            "Ignore os anúncios de Manaus: a Info Store (R$ 4.731,09) não entrega na região; a Bemol (R$ 4.834,55) cobra R$ 1.887,68 de frete e o total vai a R$ 6.722,23",
             "Teste imagem e som nos 7 dias de devolução",
             "Burn-in (marca permanente): evite o mesmo jogo por horas todo dia e não desligue as proteções (vídeo EscolhaSegura)"
           ],
@@ -5912,10 +6285,115 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=catalogid:12786168545276523112,productid:5798627014782752344,headlineOfferDocid:15611761232616445989,imageDocid:617496006755622413,gpcid:1395952569517554860,mid:576462913540894062,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Magalu",
+              "vista": 5524.88,
+              "parc": {
+                "n": 10,
+                "v": 600.53
+              },
+              "estoque": true,
+              "desconto_anunciado": true,
+              "link": "https://www.magazineluiza.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/fhf5f6je3k/et/elit/?seller_id=fastshop2",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Amazon",
+              "vista": 5567.83,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Mercado Livre",
+              "vista": 5626.82,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Fast Shop",
+              "vista": 5699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Americanas",
+              "vista": 5829.04,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Carrefour",
+              "vista": 5948.08,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "rodada",
+              "loja": "Samsung",
+              "vista": 6109.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
+              "via": "Google Shopping"
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "google",
+              "loja": "Shopee",
+              "vista": 6244.76,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=productid:3094983093483090010,headlineOfferDocid:3094983093483090010,imageDocid:4071484919264183151,rds:PC_15335978135289897800|PROD_PC_15335978135289897800,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-28",
+              "fonte": "google",
+              "loja": "Amazon.com.br - Seller",
+              "vista": 7399.0,
+              "parc": {
+                "n": 12,
+                "v": 649.03
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=catalogid:12786168545276523112,productid:5798627014782752344,headlineOfferDocid:15611761232616445989,imageDocid:617496006755622413,gpcid:1395952569517554860,mid:576462913540894062,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
             "loja": "Magalu",
             "vista": 5524.88,
@@ -5924,19 +6402,19 @@
               "v": 600.53
             },
             "estoque": true,
-            "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
-            "via": "Google Shopping"
+            "desconto_anunciado": true,
+            "link": "https://www.magazineluiza.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/fhf5f6je3k/et/elit/?seller_id=fastshop2",
+            "via": null
           },
           "ultimo": {
-            "data": "2026-12-27",
+            "data": "2026-12-28",
             "fonte": "rodada",
-            "loja": "Mercado Livre",
-            "vista": 5626.82,
+            "loja": "Samsung",
+            "vista": 6109.0,
             "parc": null,
             "estoque": true,
             "desconto_anunciado": false,
-            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55",
+            "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=Samsung+S85H+55+QN55S85H",
             "via": "Google Shopping"
           },
           "min30": null,
@@ -6159,6 +6637,14 @@
           "id": "tv-55-ps5-lg-un85c-55",
           "modelo": "Smart Tv Lg 55 \" 4k Ultra Hd Nano Ai LED Com Hdr 55un85cbpsa.bwz",
           "origem": "busca KaBuM, lista parcial",
+          "pendentes": [],
+          "nao_atende": [],
+          "pedido": null
+        },
+        {
+          "id": "tv-55-ps5-philips-pml9118-55",
+          "modelo": "Philips The Xtra 55\" (55PML9118/78, Mini LED com Ambilight, 2023)",
+          "origem": "rodada da Ana, Google Shopping",
           "pendentes": [],
           "nao_atende": [],
           "pedido": null
