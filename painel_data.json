@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-29",
+  "gerado_em": "2026-12-30",
   "ultima_rodada": "2026-12-28",
   "sentinela": {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "sinais": [],
     "serp_mes": {
-      "2026-12": 120
+      "2026-12": 126
     },
     "ultimo_email": "2026-12-26",
     "sinalizados": {
@@ -1634,6 +1634,31 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL A400M 55 polegadas&prds=productid:10729441197677504704,headlineOfferDocid:10729441197677504704,imageDocid:3808445641249365567,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-29",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 4122.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-qd-mini-led-55-tcl-4k-55a400m",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
+              "fonte": "google",
+              "loja": "Loja TCL",
+              "vista": 5159.0,
+              "parc": {
+                "n": 10,
+                "v": 515.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL A400M 55 polegadas&prds=productid:10729441197677504704,headlineOfferDocid:10729441197677504704,imageDocid:3808445641249365567,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
@@ -2236,6 +2261,20 @@
             },
             {
               "data": "2026-12-29",
+              "fonte": "google",
+              "loja": "Casa & Video",
+              "vista": 5507.19,
+              "parc": {
+                "n": 10,
+                "v": 679.9
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED B5 55 polegadas&prds=productid:53279872327716708,headlineOfferDocid:53279872327716708,imageDocid:18439499778082228598,rds:PC_2975984253917521676|PROD_PC_2975984253917521676,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
               "fonte": "google",
               "loja": "Casa & Video",
               "vista": 5507.19,
@@ -3682,6 +3721,28 @@
             },
             {
               "data": "2026-12-29",
+              "fonte": "google",
+              "loja": "desertcart.com.sa",
+              "vista": 14022.24,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV LG OLED evo C6 55 polegadas&prds=productid:10346479974584503085,headlineOfferDocid:10346479974584503085,imageDocid:11369603639727600452,rds:PC_2104480169571254277|PROD_PC_2104480169571254277,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-29",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 6699.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-oled-evo-55-lg-4k-hdr-oled55c6psa",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
               "fonte": "google",
               "loja": "desertcart.com.sa",
               "vista": 14022.24,
@@ -5454,6 +5515,42 @@
               "desconto_anunciado": false,
               "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:4834937970000798610,headlineOfferDocid:4834937970000798610,imageDocid:11852718024584434051,rds:PC_2875456284208472575|PROD_PC_2875456284208472575,pvt:hg&hl=pt-br&gl=br&udm=28",
               "via": null
+            },
+            {
+              "data": "2026-12-29",
+              "fonte": "zoom",
+              "loja": "Zoom (histórico)",
+              "vista": 3599.0,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.zoom.com.br/tv/smart-tv-mini-led-55-tcl-4k-55c6k",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
+              "fonte": "google",
+              "loja": "Uau CAIXA",
+              "vista": 3998.98,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:7033048375612371854,headlineOfferDocid:7033048375612371854,imageDocid:17689682748144065721,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
+              "fonte": "google",
+              "loja": "Mercado Livre",
+              "vista": 5418.05,
+              "parc": {
+                "n": 10,
+                "v": 583.61
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV TCL C6K 55 polegadas&prds=productid:4834937970000798610,headlineOfferDocid:4834937970000798610,imageDocid:11852718024584434051,rds:PC_2875456284208472575|PROD_PC_2875456284208472575,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
             }
           ],
           "atual": {
@@ -5478,11 +5575,11 @@
             "link": "https://www.google.com.br/search?udm=28&hl=pt-br&gl=br&q=TCL+55C6K",
             "via": "Google Shopping"
           },
-          "min30": 3099.0,
+          "min30": 3229.05,
           "selos": [
             {
               "tipo": "acima_min30",
-              "texto": "13% acima do menor de 30 dias"
+              "texto": "8% acima do menor de 30 dias"
             }
           ],
           "nota_por_real": null,
@@ -6512,6 +6609,31 @@
             },
             {
               "data": "2026-12-29",
+              "fonte": "google",
+              "loja": "Amazon.com.br - Seller",
+              "vista": 7399.0,
+              "parc": {
+                "n": 12,
+                "v": 649.03
+              },
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=catalogid:12786168545276523112,productid:5798627014782752344,headlineOfferDocid:15611761232616445989,imageDocid:617496006755622413,gpcid:1395952569517554860,mid:576462913540894062,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
+              "fonte": "google",
+              "loja": "Shopee",
+              "vista": 6244.76,
+              "parc": null,
+              "estoque": true,
+              "desconto_anunciado": false,
+              "link": "https://www.google.com.br/search?ibp=oshop&q=TV Samsung OLED S85H 55 polegadas&prds=productid:3094983093483090010,headlineOfferDocid:3094983093483090010,imageDocid:4071484919264183151,rds:PC_15335978135289897800|PROD_PC_15335978135289897800,pvt:hg&hl=pt-br&gl=br&udm=28",
+              "via": null
+            },
+            {
+              "data": "2026-12-30",
               "fonte": "google",
               "loja": "Amazon.com.br - Seller",
               "vista": 7399.0,
